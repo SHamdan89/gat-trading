@@ -1,58 +1,38 @@
 {
- "date": "2026-11-29",
- "generated_utc": "2026-11-29T06:07:40Z",
+ "date": "2026-11-30",
+ "generated_utc": "2026-11-30T06:07:50Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Nvidia reportedly tells server partners to stop shipping chip-equipped servers to four Southeast Asian countries",
-     "why": "If confirmed, new US export rules are now being enforced down the supply chain to Malaysia, Singapore, Thailand and Indonesia, cutting off a common route for AI hardware and putting pressure on server makers' regional sales.",
+     "headline": "Nvidia's board reinstated its founder as CEO on Nov 23; the stock jumped 31%, its biggest one-day gain since 2003",
+     "why": "A leadership question that had hung over the largest AI-chip supplier was settled in one vote, and the move was big enough to drag the whole index complex with it.",
      "sources": [
       {
-       "title": "This Week in AI (Nov 23 - Nov 27, 2026)",
-       "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
+       "title": "Everything That Happened in AI Today, Tuesday, November 24",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/"
       }
      ]
     },
     {
-     "headline": "US Commerce Department blacklists Megaspeed amid scrutiny of AI chip export controls",
-     "why": "Adding a named company to the entity list signals Washington is policing diversion of advanced chips, not just writing rules, which raises compliance risk for anyone selling into grey-market channels.",
+     "headline": "Chip stocks gave back ground on Nov 24: Nvidia -6%, Analog Devices -17%, Micron about -10%, the semiconductor ETF -8%",
+     "why": "The reversal one day after the surge shows the rally was not yet a confirmed trend in semiconductors, and it hit server-hardware names too (Dell -11%, HPE -16%).",
      "sources": [
       {
-       "title": "Everything That Happened in AI Today, Wednesday, November 25",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/"
+       "title": "Markets News, Nov. 24, 2026: S&P 500, Nasdaq Fall After Massive Rally",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132051241.html"
       }
      ]
     },
     {
-     "headline": "Nvidia's board reinstates its chief executive less than two weeks after he stepped down",
-     "why": "The reversal, reportedly prompted by input from senior US government levels, shows how tightly the chip leader's leadership is now tied to export-policy politics.",
+     "headline": "Amazon reportedly agreed to acquire Decart's AI optimization technology and research team in a deal reported at $7.5 billion",
+     "why": "Big cloud providers are paying up to own inference-efficiency know-how, since cheaper compute per query is now a core competitive lever. This is a press report, not a company filing.",
      "sources": [
       {
-       "title": "This Week in AI (Nov 23 - Nov 27, 2026)",
-       "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Amazon to pay $7.5 billion for Decart's technology that helps AI workloads run across different chips",
-     "why": "Buying chip-portability software ahead of selling its own Trainium chips is a direct play to reduce customers' dependence on Nvidia.",
-     "sources": [
-      {
-       "title": "This Week in AI (Nov 23 - Nov 27, 2026)",
-       "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
-      }
-     ]
-    },
-    {
-     "headline": "OpenAI countersues Apple in federal court in San Jose, alleging Apple pressured suppliers not to work with it",
-     "why": "The dispute extends the fight between the two companies into hardware supply chains, a sign of how contested the AI-device market is becoming.",
-     "sources": [
-      {
-       "title": "This Week in AI (Nov 23 - Nov 27, 2026)",
-       "url": "https://warigonganga.substack.com/p/ai-this-week-nov-27-2026"
+       "title": "Everything That Happened in AI Today, Tuesday, November 24",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-24-2026/"
       }
      ]
     }
@@ -62,50 +42,26 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "US spot bitcoin ETFs post a record $5.39 billion net outflow for November, with bitcoin down about 22% on the month to near $60,000",
-     "why": "It is the largest monthly outflow since these funds launched in January 2024, so the main source of marginal demand has turned into a seller.",
+     "headline": "US spot Bitcoin ETFs lost $389M on Nov 27, an eighth straight outflow session; November outflows of about $5.5B are a monthly record",
+     "why": "The prior record was $4.51B (June 2026), and fund assets have fallen to about $76.2B from over $100B in October, so the main institutional bid for Bitcoin has reversed.",
      "sources": [
       {
-       "title": "Bitcoin ETFs Record $5.39 Billion November Outflow Amid Fed Rate Concerns",
-       "url": "https://finscans.com/news/2026/11/26/bitcoin-etfs-record-539-billion-november-outflow-amid-fed"
+       "title": "US spot Bitcoin ETFs lose about $5.5B in November, a monthly record",
+       "url": "https://piqmarkets.com/story/us-spot-bitcoin-etfs-lose-about-5-5b-in-november-a-monthly-record"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin slipped below $60,000 on Nov 27 as roughly $6.8B of options expired, and sat near $59,300 over the weekend",
+     "why": "Sub-$60K with ETF money leaving removes the level many holders treated as support, and one research house withdrew its call that the bear market was over.",
+     "sources": [
+      {
+       "title": "US spot Bitcoin ETFs lose about $5.5B in November, a monthly record",
+       "url": "https://piqmarkets.com/story/us-spot-bitcoin-etfs-lose-about-5-5b-in-november-a-monthly-record"
       },
       {
-       "title": "Daily Crypto Report, 26 Nov 2026",
-       "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-26-nov-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "Bitcoin dips to about $57,300 on Wednesday, then recovers to roughly $60,900 as ETF outflows hit a seventh straight day",
-     "why": "Buyers defended the high-$57,000s but the bounce came while fund flows were still negative, so the recovery lacks institutional confirmation.",
-     "sources": [
-      {
-       "title": "Daily Crypto Report, 26 Nov 2026",
-       "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-26-nov-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "Ether ETFs lose about $1.3 billion in November, the third-largest monthly outflow on record; ether trades near $1,700",
-     "why": "Ether is seeing the same institutional exit as bitcoin and has less room before it tests its July lows.",
-     "sources": [
-      {
-       "title": "Bitcoin ETFs Record $5.39 Billion November Outflow Amid Fed Rate Concerns",
-       "url": "https://finscans.com/news/2026/11/26/bitcoin-etfs-record-539-billion-november-outflow-amid-fed"
-      },
-      {
-       "title": "Daily Crypto Report, 26 Nov 2026",
-       "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-26-nov-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "A House bill that would bar the federal government from selling its bitcoin for 20 years advances toward a full House vote",
-     "why": "It would remove a possible source of government selling, though the report is a secondary summary and the bill still needs to pass the full chamber.",
-     "sources": [
-      {
-       "title": "Bitcoin ETFs Record $5.39 Billion November Outflow Amid Fed Rate Concerns",
-       "url": "https://finscans.com/news/2026/11/26/bitcoin-etfs-record-539-billion-november-outflow-amid-fed"
+       "title": "Markets News, Nov. 24, 2026: S&P 500, Nasdaq Fall After Massive Rally",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132051241.html"
       }
      ]
     }
@@ -115,54 +71,32 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "October PCE inflation prints 3.8% year over year, in line with consensus; core reported at 3.3% against 3.2% expected",
-     "why": "Inflation is running well above target going into the December meeting, which keeps the Fed's next move a hike rather than a pause.",
+     "headline": "Futures price a Fed rate rise at the Dec 9 meeting at 100% as the blackout period begins; October PCE inflation ran 3.8% (core 3.3%)",
+     "why": "The policy rate is 3.75%-4.00% after a 10-2 hold in October with two votes for a hike, so the next move is up, and futures give 64% odds of at least 50bp more by late January.",
      "sources": [
       {
-       "title": "Fed Sees Inflation Pressure Ahead of December Rate Vote",
-       "url": "https://journalarta.com/en/2026/11/26/fed-inflation-treasury-yields-december-rate-vote/"
-      },
-      {
-       "title": "Daily Crypto Report, 26 Nov 2026",
-       "url": "https://www.capitalstreetfx.com/market-analysis/daily-crypto-report-26-nov-2026/"
+       "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
+       "url": "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/"
       }
      ]
     },
     {
-     "headline": "Futures price a roughly 97-98% chance of a quarter-point Fed hike on Dec 8-9, with about 58% odds of 50 basis points cumulative by January",
-     "why": "A hike is already in prices, so the market risk is the guidance on how many more follow, not the December move itself.",
+     "headline": "Ships hit mines in the Strait of Hormuz and Houthi forces claimed attacks on Saudi Arabian energy sites; Brent held near $94.70 on Nov 26",
+     "why": "Tanker losses in a chokepoint and strikes on Saudi infrastructure hit oil supply directly, which is why the geopolitics moved a price and not just headlines. OPEC+ was due to meet Nov 29 on 2027 output; the outcome is unverified here.",
      "sources": [
       {
-       "title": "Fed rate hike bets deliver fresh blow to your holiday budget",
-       "url": "https://www.thestreet.com/fed/fed-rate-hike-bets-deliver-fresh-blow-to-your-holiday-budget"
-      },
-      {
-       "title": "Fed Sees Inflation Pressure Ahead of December Rate Vote",
-       "url": "https://journalarta.com/en/2026/11/26/fed-inflation-treasury-yields-december-rate-vote/"
+       "title": "Oil rises on supply concerns as Iran claims mine strikes on ships",
+       "url": "https://www.irishtimes.com/business/markets/2026/11/26/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships/"
       }
      ]
     },
     {
-     "headline": "Third-quarter US GDP revised up to 4.3% annualized, the fastest pace since late 2023",
-     "why": "Strong growth removes the case for the Fed to ease and supports the view that tightening will not tip the economy into recession soon.",
+     "headline": "The US goods trade deficit widened to $149.5B against $133B expected, while the 10-year Treasury yield rose to 4.94%",
+     "why": "A wider deficit alongside rising long yields and a firmer dollar index (104.03) tightens financial conditions just as the Fed prepares to hike.",
      "sources": [
       {
-       "title": "Fed rate hike bets deliver fresh blow to your holiday budget",
-       "url": "https://www.thestreet.com/fed/fed-rate-hike-bets-deliver-fresh-blow-to-your-holiday-budget"
-      },
-      {
-       "title": "Fed Sees Inflation Pressure Ahead of December Rate Vote",
-       "url": "https://journalarta.com/en/2026/11/26/fed-inflation-treasury-yields-december-rate-vote/"
-      }
-     ]
-    },
-    {
-     "headline": "US trade representative's proposed tariffs carry maximum rates of 20% to 40% on 14 trading partners",
-     "why": "New tariff layers add to goods-price pressure at the same time inflation is already above target, complicating the Fed's path.",
-     "sources": [
-      {
-       "title": "Fed rate hike bets deliver fresh blow to your holiday budget",
-       "url": "https://www.thestreet.com/fed/fed-rate-hike-bets-deliver-fresh-blow-to-your-holiday-budget"
+       "title": "Gold Rises 1.94% to US$3,637 as Silver Slips",
+       "url": "https://www.riotimesonline.com/gold-silver-precious-metals-friday-november-27-2026/"
       }
      ]
     }
@@ -172,40 +106,22 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold rebounds above $3,650 an ounce and silver jumps more than 5% on Friday after gold hit a 14-month low earlier in the week",
-     "why": "A sharp reversal off a multi-month low alongside a weaker dollar suggests the selloff in metals has paused, though it is one day of price action.",
+     "headline": "Gold futures settled at $3,668.50 on Nov 27, up 3.5% on the week, after spot touched $3,426.35 on Nov 25, its lowest since late August 2025",
+     "why": "Gold bounced hard off a 15-month low even with a Fed hike priced in, which suggests the selling was running out as equity risk appetite returned.",
      "sources": [
       {
-       "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-       "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
+       "title": "Gold futures post 3.5% weekly gain as gold miners rally",
+       "url": "https://mugglehead.com/gold-futures-weekly-gain-gold-miners-rally-november-27-2026/"
       }
      ]
     },
     {
-     "headline": "January Brent settles at $95.44, up about 3.1% on the week; January WTI settles at $83.08",
-     "why": "Brent is holding the mid-$90s ahead of the OPEC+ meeting, and the wide gap to WTI shows the supply tightness is concentrated in seaborne crude.",
+     "headline": "Brent rose for a third straight session to about $94.71 and was up about 5% on the week, after falling roughly a quarter in the three weeks from early November",
+     "why": "The bounce is small against the prior drop, so oil is still well below early-November levels; US crude stocks rose 1.1M barrels to 418.9M in the week to Nov 20.",
      "sources": [
       {
-       "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
-       "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
-      },
-      {
-       "title": "Gold climbs above $3,650, silver surges as Wall Street rebounds sharply - Kitco PM Report",
-       "url": "https://www.kitco.com/news/article/2026-11-27/gold-climbs-above-3650-silver-surges-wall-street-rebounds-sharply-kitco-pm"
-      }
-     ]
-    },
-    {
-     "headline": "OPEC+ meets Sunday Nov 29 to set 2027 policy; sources say members agreed in principle to hold first-quarter output targets unchanged",
-     "why": "An unchanged quota supports prices, but the decision is unofficial and Iraq and Kazakhstan are producing above their quotas, so compliance is the swing factor.",
-     "sources": [
-      {
-       "title": "Brent Crude Price $95.44: OPEC+ Sets 2027 Quotas Sunday",
-       "url": "https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/"
-      },
-      {
-       "title": "Brent Climbs to $96.61 as OPEC+ Meets Sunday",
-       "url": "https://wisevoter.com/world/2026/11/27/brent-rises-ahead-of-opec-meeting"
+       "title": "Oil rises on supply concerns as Iran claims mine strikes on ships",
+       "url": "https://www.irishtimes.com/business/markets/2026/11/26/oil-rises-on-supply-concerns-as-iran-claims-mine-strikes-on-ships/"
       }
      ]
     }
@@ -215,45 +131,41 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes Friday's half-day at 7,297.49 (+1.60%), Dow at 50,774.94 (+1.18%) and Nasdaq Composite at 24,129.50 (+2.31%) after the prior week's S&P drop of 8.61%",
-     "why": "Equities bounced hard after a sharp one-week washout, but a single holiday-shortened session is not yet a confirmed trend change.",
+     "headline": "US stocks closed the week at 7,297.49 (S&P 500), 50,774.94 (Dow) and 24,129.50 (Nasdaq); the S&P gained 5.6% on the week, its best since April 2025",
+     "why": "A weekly gain that size from a holiday-shortened week reset the trend, with small caps (Russell 2000 +6.5% to 2,750.30) confirming the move was broad.",
      "sources": [
       {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
-      },
-      {
-       "title": "The Stock Market Is Still on Track for Its Best Thanksgiving Week Since 2008",
-       "url": "https://247wallst.com/investing/2026/11/26/the-stock-market-is-still-on-track-for-its-best-thanksgiving-week-since-2008/"
+       "title": "How major US stock indexes fared Friday 11/27/2026",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html"
       }
      ]
     },
     {
-     "headline": "VIX falls to 23.81 on Friday from a 35.89 peak on Nov 20",
-     "why": "Volatility has retraced about a third from its spike but remains elevated, so hedging demand has eased without disappearing.",
+     "headline": "The Nov 23 surge (S&P 500 +4.7%, its second-largest point gain on record) was partly reversed on Nov 24 (Nasdaq -1.5%, S&P -0.5%), then recovered on Nov 27",
+     "why": "Friday's 1.6% S&P gain more than recovered Tuesday's loss, so the surge was not retraced, and the VIX fell to about 23.8 by Friday.",
      "sources": [
       {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+       "title": "Markets News, Nov. 24, 2026: S&P 500, Nasdaq Fall After Massive Rally",
+       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nasdaq-p-132051241.html"
       },
       {
-       "title": "The Stock Market Is Still on Track for Its Best Thanksgiving Week Since 2008",
-       "url": "https://247wallst.com/investing/2026/11/26/the-stock-market-is-still-on-track-for-its-best-thanksgiving-week-since-2008/"
+       "title": "How major US stock indexes fared Friday 11/27/2026",
+       "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-184551517.html"
       }
      ]
     },
     {
-     "headline": "Semiconductor index jumps nearly 5% Friday but still closes the week lower; 10-year Treasury yield sits near 4.92%",
-     "why": "Chips led the bounce yet have not recovered the week's losses, and a yield near 4.9% remains a ceiling on equity valuations.",
+     "headline": "The 10-year Treasury yield closed at 4.94% on Nov 27, its biggest one-day rise since Nov 12 and still below the 5.15% high set on Nov 13",
+     "why": "The 5.15% high is the level that capped yields this month, and the long bond (TLT, $81.27) is still down 3.1% for the year.",
      "sources": [
       {
-       "title": "Stock market today: Dow, S&P 500, Nasdaq end holiday week with gains as AI stocks rebound",
-       "url": "https://finance.yahoo.com/markets/live/stock-market-today-firday-november-27-dow-sp-500-nasdaq-black-friday-holiday-091152065.html"
+       "title": "The Fed Enters Its Blackout Period This Weekend With a December Rate Hike 100% Priced In",
+       "url": "https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-11-29T06:11:20Z"
+ "published_utc": "2026-11-30T06:16:24Z"
 }
