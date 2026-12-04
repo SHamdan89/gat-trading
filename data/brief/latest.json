@@ -1,52 +1,42 @@
 {
- "date": "2026-12-03",
- "generated_utc": "2026-12-03T06:07:57Z",
+ "date": "2026-12-04",
+ "generated_utc": "2026-12-04T06:08:15Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Apple expands its lawsuit against OpenAI, alleging at least 481 trade secrets were taken through employee recruiting",
-     "why": "If the claims survive in court they could constrain how AI labs hire from device makers; the allegations are untested so far.",
+     "headline": "Nvidia's CEO tells House committees some of its chips were diverted to China",
+     "why": "An admission under oath, after Commerce put Megaspeed and six affiliates on the Entity List on Nov. 23, raises the odds of tighter export controls on the largest AI chip supplier's China business.",
      "sources": [
       {
-       "title": "Tech News: Apple, Nvidia, Tesla and AI Developments (Plus500)",
-       "url": "https://us.plus500.com/en/newsandmarketinsights/ai-risks-apples-lawsuit-and-tesla-merger-talks"
+       "title": "Fortune: Nvidia chief admits some chips ended up in China after 11-hour congressional session",
+       "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
       },
       {
-       "title": "Everything That Happened in AI Today, December 2 (The Neuron)",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
+       "title": "TechCrunch: Nvidia's chief defends China chip strategy, denies national security violations",
+       "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
       }
      ]
     },
     {
-     "headline": "OpenAI reportedly struggles to close a $20 billion private fundraising round",
-     "why": "Data-center lenders lean on OpenAI's growth story, so a shortfall would tighten financing across AI infrastructure; this rests on a single press report of a Financial Times story.",
+     "headline": "Alphabet jumps 7.35% to $295.16 on volume about 109% above its three-month average",
+     "why": "The move off a 52-week low of $262.73 set Nov. 25 shows money rotating back into AI-linked mega-caps after a weak month for the group.",
      "sources": [
       {
-       "title": "This is the worst time for OpenAI fundraising to slow down (The Tech Capital)",
-       "url": "https://thetechcapital.com/openai-fundraising-slowdown-ai-infrastructure/"
+       "title": "Motley Fool: Stock Market Today, Nov. 30 - Alphabet jumps 7.35%",
+       "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
       }
      ]
     },
     {
-     "headline": "Nvidia and SpaceX unveil an orbital AI computing system, with a first launch planned for 2027",
-     "why": "It signals that chip makers are pitching space-based compute as an answer to power and land limits on the ground, though it is years from revenue.",
+     "headline": "Salesforce falls about 10% on weak guidance while Nvidia slips about 3% to roughly $147",
+     "why": "Software guidance misses and a pullback in the AI chip leader on the same day show the tech rebound is narrow, not broad.",
      "sources": [
       {
-       "title": "Everything That Happened in AI Today, December 2 (The Neuron)",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-2-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "Nvidia adds GPU location verification aimed at non-US cloud providers",
-     "why": "Verification tied to where chips physically sit turns export-control compliance into a product feature, which affects who can buy top-end GPUs offshore.",
-     "sources": [
-      {
-       "title": "AI Daily Digest, December 1, 2026 (DEV Community)",
-       "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-1-2026-anthropic-hits-the-brakes-openai-proposes-a-superintelligence-3oj4"
+       "title": "24/7 Wall St.: Dow Jones Today, Dec. 3",
+       "url": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/"
       }
      ]
     }
@@ -56,36 +46,36 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "US spot bitcoin ETFs post a tenth straight day of outflows: $314M on Dec 1, about $4.18B since Nov 17",
-     "why": "Persistent ETF selling removes the main marginal buyer from the market, and it follows a record outflow month in November.",
+     "headline": "Bitcoin drops 10.4% on Dec. 3, dipping to $50,855 with daily RSI near 18",
+     "why": "A single-day break back toward $50,000, with U.S. spot ETFs shedding $6.20 billion net in November, shows the bounce earlier in the week had no fund-flow support.",
      "sources": [
       {
-       "title": "Bitcoin ETFs Open December With $314M Exit, Extend 10-Session Slump (Bitcoin.com News)",
-       "url": "https://news.bitcoin.com/bitcoin-etf/bitcoin-etfs-open-december-314m-exit-extend-10-session-slump/"
+       "title": "crypto.news: Bitcoin drops to $50,855 after record ETF outflows",
+       "url": "https://crypto.news/bitcoin-price-50000-selloff-december-3/"
+      }
+     ]
+    },
+    {
+     "headline": "U.S. spot Bitcoin ETFs record $716 million of net outflows on Dec. 3",
+     "why": "Outflows concentrated in the largest fund (IBIT, $420 million out) mean the selling is coming from core holders, not just short-term traders.",
+     "sources": [
+      {
+       "title": "TokenPost: U.S. Spot Bitcoin ETFs Record $716 Million Outflow on Dec. 3",
+       "url": "https://www.tokenpost.com/news/investing/68117"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin's Dec. 1 rebound to $61,419 followed its worst month in four years and a $55,000 low on Nov. 21",
+     "why": "The $55,000 to $58,000 zone was defended twice in November and then lost within two days of the bounce, so it no longer counts as proven support.",
+     "sources": [
+      {
+       "title": "Bloomberg Government: Bitcoin Bounces Above $60,000 After Worst Month in Four Years",
+       "url": "https://news.bgov.com/capital-markets/bitcoin-holds-above-60-000-as-tech-shares-rally-on-ai-trade"
       },
       {
-       "title": "Bitcoin at $59,734, Ether at $1,677: crypto prices today, December 2, 2026 (The Company Chronicle)",
-       "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Bitcoin rebounds to about $61,000 from an overnight low near $57,800 as $58,000 put options unwind; sentiment stays at extreme fear",
-     "why": "The bounce came from derivatives positioning rather than fresh spot demand, so it is fragile while ETF flows stay negative.",
-     "sources": [
-      {
-       "title": "Crypto news: Bitcoin back at $61,000, Ether up 4% (CryptoTicker)",
-       "url": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
-      }
-     ]
-    },
-    {
-     "headline": "Bitcoin is down about 21% over a month and 29% over a year, against an all-time high of $126,198 set Oct 6, 2025",
-     "why": "A drawdown of roughly half from the peak frames every other crypto headline this week as part of a bear phase, not a dip.",
-     "sources": [
-      {
-       "title": "Current price of Bitcoin for Dec. 1, 2026 (Fortune)",
-       "url": "https://fortune.com/article/price-of-bitcoin-12-01-2026"
+       "title": "Mitrade: 5 Critical Insights About the Crypto Market Before Christmas 2026",
+       "url": "https://www.mitrade.com/insights/news/live-news/article-3-2285423-20261130"
       }
      ]
     }
@@ -95,54 +85,44 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "10-year Treasury yield jumps about 10 basis points to roughly 5.06% on strong job openings and factory data",
-     "why": "October job openings of 7.74M (forecast 7.40M) and ISM manufacturing of 55.4 raise the odds of further Fed tightening, which pressures long-duration assets.",
+     "headline": "Futures price roughly a 92% to 94% chance of a quarter-point Fed hike at the Dec. 8-9 meeting",
+     "why": "With October PCE inflation at 3.8% year over year, up from 3.6%, the market treats a rate increase, not a cut, as the base case, so any hold would be the surprise.",
      "sources": [
       {
-       "title": "Stocks Climb as AI Trade Revival Spurs Bond Losses: Markets Wrap (Swissinfo/Bloomberg)",
-       "url": "https://www.swissinfo.ch/eng/tech-stocks-rebound-slows-as-oil-and-yields-rise:-markets-wrap/92464882"
+       "title": "ABC News: Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
+       "url": "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
       },
       {
-       "title": "Financial & Forex Market Recap: Dec. 1, 2026 (Finwire)",
-       "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-1-2026"
+       "title": "Unusual Whales: November jobs report preview and Fed hike odds",
+       "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
       }
      ]
     },
     {
-     "headline": "A quarter-point Fed rate hike is widely expected at the Dec 8-9 meeting; the monthly jobs report lands Friday",
-     "why": "A hike is priced in, so the surprise risk sits in the statement's guidance and in Friday's payrolls.",
+     "headline": "November payrolls due Dec. 4 with consensus near 80,000 to 86,000, against 165,000 a month earlier",
+     "why": "Initial jobless claims hit 181,000, the lowest since 1969, so a weak payroll print would collide with a tight labor signal and complicate the hike case.",
      "sources": [
       {
-       "title": "Financial & Forex Market Recap: Dec. 1, 2026 (Finwire)",
-       "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-1-2026"
+       "title": "Unusual Whales: November jobs report preview and Fed hike odds",
+       "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
       },
       {
-       "title": "Closing Look, Tuesday, December 1, 2026 (Capp Notes)",
-       "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"
+       "title": "24/7 Wall St.: Dow Jones Today, Dec. 3",
+       "url": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/"
       }
      ]
     },
     {
-     "headline": "Iran says three tankers hit mines near the Strait of Hormuz; the claim is unconfirmed",
-     "why": "Any real disruption to Hormuz shipping hits oil and inflation expectations directly, which is why crude jumped on the report.",
+     "headline": "The 10-year Treasury yield pushes above 5%, touching about 5.1% on Dec. 3",
+     "why": "A 5% long rate raises the discount rate on every risk asset and is the main headwind behind the equity and crypto weakness this week.",
      "sources": [
       {
-       "title": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries (APAC News Network)",
-       "url": "https://apacnewsnetwork.com/2026/12/brent-crude-holds-near-95-hormuz-mine-strikes/"
+       "title": "Verified Investing: Trading the Close, Dec. 1, 2026",
+       "url": "https://verifiedinvesting.com/blogs/live-show-recap/trading-the-close-market-recap-12-01-2026-low-volume-stock-rally-amid-spiking-yields-and-dollar-tech-parabolic-risks"
       },
       {
-       "title": "Financial & Forex Market Recap: Dec. 1, 2026 (Finwire)",
-       "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-1-2026"
-      }
-     ]
-    },
-    {
-     "headline": "Dollar-yen climbs to about 160.9 as US yields rise",
-     "why": "A move this far past 160 raises the odds of Japanese intervention, which can trigger sudden swings across currencies and rates.",
-     "sources": [
-      {
-       "title": "Financial & Forex Market Recap: Dec. 1, 2026 (Finwire)",
-       "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-1-2026"
+       "title": "24/7 Wall St.: Dow Jones Today, Dec. 3",
+       "url": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/"
       }
      ]
     }
@@ -152,44 +132,40 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Brent settles up 4.8% at $94.79 and touches $95.10 early Wednesday; WTI settles at $86.41",
-     "why": "It was the largest one-day gain in this window and it is a geopolitical risk premium, not a change in supply or demand.",
+     "headline": "Gold ends November lower near $3,626, then rebounds to about $3,654 on Dec. 1",
+     "why": "Gold fell in a month when yields rose and Fed hike odds climbed, so the metal is trading as a rate-sensitive asset, not as a safe haven, for now.",
      "sources": [
       {
-       "title": "Brent up 4.8% to $94.79, GIFT Nifty at 25,871 (EQMint)",
-       "url": "https://eqmint.com/pre-market-update-2-december-2026/"
+       "title": "Kitco PM Report, Nov. 30: Gold, silver end November lower despite Hormuz tensions",
+       "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
       },
       {
-       "title": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries (APAC News Network)",
-       "url": "https://apacnewsnetwork.com/2026/12/brent-crude-holds-near-95-hormuz-mine-strikes/"
+       "title": "Kitco AM Report, Dec. 1: Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data",
+       "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
       }
      ]
     },
     {
-     "headline": "OPEC cuts its 2026 oil demand growth forecast to 400,000 bpd from 1.4M; Rystad warns of a possible 5M bpd surplus next year",
-     "why": "Weak demand and a looming glut cap how long a Hormuz-driven rally can hold without a real supply loss.",
+     "headline": "Brent falls about 19% and WTI about 21% in November; January Brent settles at $95.66",
+     "why": "OPEC+ postponed new quota talks until June and left limits unchanged, so supply policy offers no new support after the steepest monthly drop in this move.",
      "sources": [
       {
-       "title": "Brent Crude Oil Holds Near $95 as Hormuz Mine Strikes Offset Glut Worries (APAC News Network)",
-       "url": "https://apacnewsnetwork.com/2026/12/brent-crude-holds-near-95-hormuz-mine-strikes/"
+       "title": "Kitco PM Report, Nov. 30: Gold, silver end November lower despite Hormuz tensions",
+       "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
       },
       {
-       "title": "Brent Hits $95.03 as Iranian Mine Attacks Disrupt Gulf Oil Shipments (FinScans)",
-       "url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil"
+       "title": "OPIS via Morningstar: NYMEX overview, crude futures making modest moves",
+       "url": "https://www.morningstar.com/news/dow-jones/202611306570/nymex-overview-crude-futures-making-modest-moves-as-end-of-the-month-approaches-opis"
       }
      ]
     },
     {
-     "headline": "Gold trades around $3,600-3,660 an ounce, up about 2% on the week but roughly 7% below a month ago",
-     "why": "Gold is not rallying despite higher oil and geopolitical stress, because rising real yields are the stronger force right now.",
+     "headline": "Silver rises 2.7% to about $44.01 on Dec. 1 after closing November near $42.86",
+     "why": "Silver moved about three times as far as gold on the same dollar dip, which is typical of a bounce that traders still treat as tentative.",
      "sources": [
       {
-       "title": "Current price of gold: December 2, 2026 (Fortune)",
-       "url": "https://fortune.com/article/current-price-of-gold-12-02-2026"
-      },
-      {
-       "title": "Gold price today, Wednesday, December 2, 2026 (Yahoo Finance)",
-       "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-2-2026-gold-prices-hold-onto-weekly-gains-for-third-straight-day-123444305.html"
+       "title": "Kitco AM Report, Dec. 1: Gold rises, silver rallies as dollar eases ahead of key U.S. jobs data",
+       "url": "https://www.kitco.com/news/article/2026-12-01/gold-rises-silver-rallies-dollar-eases-ahead-key-us-jobs-data-kitco-am"
       }
      ]
     }
@@ -199,49 +175,45 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes at 7,404 (+0.8%) after testing its 200-day average near 7,360 and holding it; VIX falls back below 20",
-     "why": "A held 200-day line with falling volatility keeps the broader uptrend intact, but it is one day of evidence.",
+     "headline": "S&P 500 stalls at its 200-day average near 7,356 after closing Nov. 30 at 7,344.73",
+     "why": "The index has not yet closed above that average; 7,300 is the first level below to watch and 7,000 the deeper one, with the November low holding near the 61.8% retracement at about 6,890.",
      "sources": [
       {
-       "title": "Market Review: December 01, 2026 (Investrade)",
-       "url": "https://investrade.com/market-review-december-01-2026/"
+       "title": "InvestingLive: S&P 500 rebound runs into a familiar wall",
+       "url": "https://investinglive.com/technical-analysis/stocks-chart-of-the-day-s-p-500-rebound-runs-into-a-familiar-wall-as-buyers-face-their-next-big-test/"
       },
       {
-       "title": "Closing Look, Tuesday, December 1, 2026 (Capp Notes)",
-       "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"
+       "title": "Kitco PM Report, Nov. 30: Gold, silver end November lower despite Hormuz tensions",
+       "url": "https://www.kitco.com/news/article/2026-11-30/gold-silver-end-november-lower-despite-hormuz-tensions-technology-led-stock"
       }
      ]
     },
     {
-     "headline": "S&P 500 posts its first three-day winning streak since before Halloween; Nasdaq 100 gains 1.7% but remains below its 200-day average",
-     "why": "The Nasdaq 100 sitting below its long-term average, roughly 10% above its November low, means tech leadership has bounced but not yet repaired its trend.",
+     "headline": "SPY closes at $739.18 on Dec. 3, between trendline support near $733 and resistance at $749.60",
+     "why": "A reclaimed rising trendline from the April 2025 lows is the line that matters; holding above it keeps the range intact and a close below it would break the structure.",
      "sources": [
       {
-       "title": "Closing Look, Tuesday, December 1, 2026 (Capp Notes)",
-       "url": "https://cappnotes.substack.com/p/closing-look-tuesday-december-1-2026"
+       "title": "Verified Investing: Trading the Close, Dec. 1, 2026",
+       "url": "https://verifiedinvesting.com/blogs/live-show-recap/trading-the-close-market-recap-12-01-2026-low-volume-stock-rally-amid-spiking-yields-and-dollar-tech-parabolic-risks"
       },
       {
-       "title": "Market Review: December 01, 2026 (Investrade)",
-       "url": "https://investrade.com/market-review-december-01-2026/"
+       "title": "Unusual Whales: November jobs report preview and Fed hike odds",
+       "url": "https://unusualwhales.com/news/november-jobs-report-preview-fed-hike-odds-2026-12-03"
       }
      ]
     },
     {
-     "headline": "Bitcoin's roughly $58,000 level held on a Dec 1 overnight test (low near $57,800) before a bounce to about $61,000",
-     "why": "That level is the nearest line separating a range from a break toward the Nov 21 low near $55,000.",
+     "headline": "S&P 500 fell 3.1% in November, its largest monthly drop since March 2026",
+     "why": "The loss came with poor breadth even as the Nasdaq Composite gained 1.5% on Nov. 30, so the late-month rebound rested on a few large tech names.",
      "sources": [
       {
-       "title": "Crypto news: Bitcoin back at $61,000, Ether up 4% (CryptoTicker)",
-       "url": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
-      },
-      {
-       "title": "Bitcoin at $59,734, Ether at $1,677: crypto prices today, December 2, 2026 (The Company Chronicle)",
-       "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026"
+       "title": "InvestingLive: November ends, US stocks gain again as tech rebound gains steam",
+       "url": "https://investinglive.com/stock-market-update/november-ends-us-stocks-gain-again-as-tech-rebound-gains-steam/"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-03T06:11:33Z"
+ "published_utc": "2026-12-04T06:16:37Z"
 }
