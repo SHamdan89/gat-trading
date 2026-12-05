@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "week": "2026-W48",
- "forecast_week": "2026-W49",
- "review_friday": "2026-11-27",
- "generated_utc": "2026-11-28T02:07:42Z",
+ "week": "2026-W49",
+ "forecast_week": "2026-W50",
+ "review_friday": "2026-12-04",
+ "generated_utc": "2026-12-05T02:00:24Z",
  "vintage": {
-  "asof": "2026-11-28",
+  "asof": "2026-12-05",
   "note": null
  },
  "params_version": 3,
@@ -14,26 +14,10 @@
   "calendar_schema": 2,
   "calendar_updated": "2026-08-23",
   "sha256": "7c30990fad0abb0083848754e6b19fdc2ff69b8ad6519f740e3d0f3850411329",
-  "frozen_utc": "2026-11-28T02:07:42Z",
+  "frozen_utc": "2026-12-05T02:00:24Z",
   "gate_window_days": 7,
   "horizon_days": 28,
   "events": [
-   {
-    "date": "2026-12-04",
-    "name": "US Employment Situation (November data)",
-    "kind": "Payrolls",
-    "scope": "market_wide",
-    "primary": "spx",
-    "instruments": [
-     "spx",
-     "ndx",
-     "dxy",
-     "gold"
-    ],
-    "time_local": "08:30 America/New_York",
-    "confirmed": "official",
-    "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
-   },
    {
     "date": "2026-12-08",
     "name": "FOMC meeting (day 1 of 2)",
@@ -142,101 +126,106 @@
   {
    "id": "gold",
    "name": "Gold (front-month)",
-   "price": 3668.5,
-   "price_date": "2026-11-27",
-   "week_change_pct": 4.355,
+   "price": 3820.100098,
+   "price_date": "2026-12-04",
+   "week_change_pct": 4.959,
    "signals": {
-    "trend_score": -1.0557,
+    "trend_score": -0.7511,
     "trend_components": {
-     "21": -0.9323,
-     "63": -1.6425,
-     "126": -1.2366,
-     "252": -0.4115
+     "21": -0.6565,
+     "63": -1.2569,
+     "126": -0.742,
+     "252": -0.349
     },
-    "z21": -0.9323,
-    "range_pos_252d": 0.0849,
-    "sigma_daily": 0.02204,
+    "z21": -0.6565,
+    "range_pos_252d": 0.169,
+    "sigma_daily": 0.019903,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:GC=F",
    "price_basis_note": "COMEX front-month futures price, not spot - the same quote as the Markets tab; level and volatility from one series",
    "forecast": {
     "next_week": {
-     "target_date": "2026-12-04",
-     "base": 3668.5,
-     "lo": 3469.768089,
-     "hi": 3927.433153,
+     "target_date": "2026-12-11",
+     "base": 3820.100098,
+     "lo": 3632.718027,
+     "hi": 4062.780422,
      "steps": 5,
      "coverage": 0.8
     },
     "next_month": {
-     "target_date": "2026-12-25",
-     "base": 3668.5,
-     "lo": 3321.046019,
-     "hi": 4394.124468,
+     "target_date": "2027-01-01",
+     "base": 3820.100098,
+     "lo": 3491.81038,
+     "hi": 4496.341646,
      "steps": 20,
      "coverage": 0.8
     },
     "eoy": {
      "target_date": "2026-12-31",
-     "base": 3668.5,
-     "steps": 24,
+     "base": 3820.100098,
+     "steps": 19,
      "central": {
-      "lo": 3509.904902,
-      "hi": 4020.08058,
+      "lo": 3686.830079,
+      "hi": 4111.598014,
       "prob": 0.5
      },
      "upside": {
-      "above": 4020.08058,
+      "above": 4111.598014,
       "prob": 0.25
      },
      "downside": {
-      "below": 3509.904902,
+      "below": 3686.830079,
       "prob": 0.25
      },
      "envelope_80": {
-      "lo": 3289.655073,
-      "hi": 4470.475389
+      "lo": 3499.764034,
+      "hi": 4477.823774
      },
-     "lo": 3289.655073,
-     "hi": 4470.475389,
+     "lo": 3499.764034,
+     "hi": 4477.823774,
      "note": "scenarios, not a forecast; excluded from the headline record"
     }
    },
    "state": "Wait",
    "stance": {
     "state": "Wait",
-    "flip_level": 3985.79903,
+    "flip_level": 4013.065619,
     "flip_to": "Flat",
     "confidence": 0.4458,
     "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
    },
    "last_week": {
-    "week": "2026-W47",
+    "week": "2026-W48",
     "stance": "Wait",
     "stance_hit": false,
     "range_hit": true,
-    "realized_pct": 3.659
+    "realized_pct": 4.132
    },
    "words": {
-    "technical": "Gold's trend score is clearly negative at about -1.06, and all four lookback windows (21, 63, 126 and 252 days) agree, with the 63-day window weakest. The price sits in the bottom tenth of its 252-day range, so the 4.4% bounce this week left it near the low end of the year's range. Daily volatility is about 2.2%, which sets the width of next week's range. The trend reading is why the stance is Wait rather than Flat.",
-    "macro": "Gold broke below $3,500 during the Thanksgiving-shortened week before easing into the weekend just above $3,650 per ounce. Selling intensified on Wednesday after October PCE inflation rose 3.8% annually, strengthening expectations that the Fed would raise rates again in December. Markets stayed heavily tilted toward another Fed rate increase, with the dollar comparatively firm and pressuring gold.",
-    "long_term": "Gold sits near the bottom of its year's range, yet the 252-day trend reading is only mildly negative, so the structural picture is a pullback rather than a collapse. The path from here is tied to the Fed's rate path and the dollar.",
+    "technical": "Gold's trend score is negative at about -0.75, and all four lookback windows (21, 63, 126 and 252 days) agree, with the 63-day window weakest at about -1.26. The price sits in the bottom fifth of its 252-day range, so this week's roughly 5% rebound has not lifted it far off the low end. Daily volatility is about 2%, which sets the width of next week's range. The negative trend is why the stance is Wait rather than Flat.",
+    "macro": "Spot gold last traded at $3,782 an ounce on Friday, up 3.5% on the week. The U.S. economy shed 6,000 jobs in November, well short of the roughly 90,000 gain economists expected. Traders are still fully pricing in a quarter-point Fed rate hike.",
+    "long_term": "Gold is in the lower part of its yearly range after a sharp autumn decline, and the 252-day trend reading is only mildly negative, so the structural picture is a deep pullback rather than a collapse. The path from here is tied to the Fed's rate path and the dollar.",
     "eoy_scenarios": {
-     "central": "Gold finishes the year inside the central band of roughly 3,510 to 4,020, with the Fed's December decision and the November inflation prints setting the pace but neither forcing a break.",
-     "upside": "Gold rises above 4,020 if inflation data soften enough to cool rate-increase expectations and the dollar loses its bid, drawing back the buyers who stepped away during this month's selling.",
-     "downside": "Gold falls below 3,510 if rate-increase expectations harden further and the dollar stays firm, extending the pressure that took it to this month's lows."
+     "central": "Gold finishes the year inside the central band of roughly 3,687 to 4,112, with the Fed decision on 9 December and the November inflation data on 10 December setting the pace without forcing a break.",
+     "upside": "Gold rises above 4,112 if the weak jobs data cool rate-increase expectations and the dollar loses its bid, drawing back the buyers who stepped away during the autumn decline.",
+     "downside": "Gold falls below 3,687 if the Fed raises rates and signals more, and inflation data keep rate expectations firm, pushing the metal back toward its recent lows."
     },
     "citations": [
      {
-      "title": "Gold Rebounds From 15-Month Low in Thanksgiving-Shortened Week - IndexBox",
-      "url": "https://www.indexbox.io/blog/gold-rebounds-from-15-month-low-in-thanksgiving-shortened-week/",
-      "date": "2026-11-28"
+      "title": "Gold's recovery faces a critical test as the Fed and inflation take center stage - Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
+      "date": "2026-12-04"
      },
      {
-      "title": "Gold slips, silver gains as Fed rate hike expectations persist in holiday trading - Kitco PM Report",
-      "url": "https://www.kitco.com/news/article/2026-11-26/gold-slips-silver-gains-fed-rate-hike-expectations-persist-holiday-trading",
-      "date": "2026-11-26"
+      "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+      "date": "2026-12-04"
+     },
+     {
+      "title": "Nonfarm Payrolls Unexpectedly Turn Negative; Gold Stages V-Shaped Rebound Back Above $3,800 as Wall Street Bears Nearly Vanish - BigGo Finance",
+      "url": "https://finance.biggo.com/news/6ca9cc0d-83f6-4bcd-af15-bcf116e666b9",
+      "date": "2026-12-05"
      }
     ]
    }
@@ -244,101 +233,101 @@
   {
    "id": "silver",
    "name": "Silver (front-month)",
-   "price": 43.702,
-   "price_date": "2026-11-27",
-   "week_change_pct": 6.499,
+   "price": 46.5,
+   "price_date": "2026-12-04",
+   "week_change_pct": 7.721,
    "signals": {
-    "trend_score": -1.2052,
+    "trend_score": -0.9351,
     "trend_components": {
-     "21": -1.0647,
-     "63": -1.8329,
-     "126": -1.7059,
-     "252": -0.2174
+     "21": -0.6683,
+     "63": -1.512,
+     "126": -1.2465,
+     "252": -0.3137
     },
-    "z21": -1.0647,
-    "range_pos_252d": 0.0486,
-    "sigma_daily": 0.040519,
+    "z21": -0.6683,
+    "range_pos_252d": 0.0859,
+    "sigma_daily": 0.035572,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:SI=F",
    "price_basis_note": "COMEX front-month futures price, not spot - the same quote as the Markets tab; level and volatility from one series",
    "forecast": {
     "next_week": {
-     "target_date": "2026-12-04",
-     "base": 43.702,
-     "lo": 38.934621,
-     "hi": 49.593402,
+     "target_date": "2026-12-11",
+     "base": 46.5,
+     "lo": 42.01577,
+     "hi": 51.960102,
      "steps": 5,
      "coverage": 0.8
     },
     "next_month": {
-     "target_date": "2026-12-25",
-     "base": 43.702,
-     "lo": 35.718072,
-     "hi": 56.966453,
+     "target_date": "2027-01-01",
+     "base": 46.5,
+     "lo": 38.952599,
+     "hi": 58.683496,
      "steps": 20,
      "coverage": 0.8
     },
     "eoy": {
      "target_date": "2026-12-31",
-     "base": 43.702,
-     "steps": 24,
+     "base": 46.5,
+     "steps": 19,
      "central": {
-      "lo": 38.940105,
-      "hi": 50.972802,
+      "lo": 42.492795,
+      "hi": 52.439818,
       "prob": 0.5
      },
      "upside": {
-      "above": 50.972802,
+      "above": 52.439818,
       "prob": 0.25
      },
      "downside": {
-      "below": 38.940105,
+      "below": 42.492795,
       "prob": 0.25
      },
      "envelope_80": {
-      "lo": 35.036906,
-      "hi": 58.426063
+      "lo": 39.127672,
+      "hi": 58.338735
      },
-     "lo": 35.036906,
-     "hi": 58.426063,
+     "lo": 39.127672,
+     "hi": 58.338735,
      "note": "scenarios, not a forecast; excluded from the headline record"
     }
    },
    "state": "Wait",
    "stance": {
     "state": "Wait",
-    "flip_level": 52.957,
+    "flip_level": 53.028457,
     "flip_to": "Flat",
     "confidence": 0.4458,
     "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
    },
    "last_week": {
-    "week": "2026-W47",
+    "week": "2026-W48",
     "stance": "Wait",
     "stance_hit": false,
     "range_hit": true,
-    "realized_pct": 6.383
+    "realized_pct": 6.402
    },
    "words": {
-    "technical": "Silver's trend score is about -1.21, negative in every lookback window and weakest over 63 days. The price is in the bottom 5% of its 252-day range, so the 6.5% rebound this week is small against the damage already done. Daily volatility of about 4.1% is roughly double gold's, which is why its percentage range is the widest in the set.",
-    "macro": "Silver was quoted at $42.27, up 1.12%. Traders leaned heavily toward another Fed rate increase, and reduced holiday liquidity could amplify price movements.",
-    "long_term": "Silver trades with gold's rate and dollar drivers but with about twice the volatility, so the structural picture is the same pullback delivered in larger swings. A durable recovery needs gold to stabilise first.",
+    "technical": "Silver's trend score is about -0.94, negative in every lookback window and weakest over 63 days at about -1.51. The price is in the bottom tenth of its 252-day range, so the 7.7% rebound this week is small against the damage already done. Daily volatility of about 3.6% is nearly double gold's, which is why silver's percentage range is the widest among the metals.",
+    "macro": "Spot silver last traded at $46.31 an ounce on Friday, up more than 6% on the week. Both gold and silver are moving further away from their recent 15-month lows. Silver slipped 1.2% to near $45.36 an ounce in early U.S. trading on Friday.",
+    "long_term": "Silver trades with gold's rate and dollar drivers but with about twice the volatility, so the structural picture is the same pullback delivered in larger swings. A durable recovery needs gold to hold its gains first.",
     "eoy_scenarios": {
-     "central": "Silver ends the year between roughly 38.94 and 50.97, moving with gold and with the rate path rather than on industrial news.",
-     "upside": "Silver climbs above 50.97 if gold recovers and rate-increase expectations ease, with silver's higher volatility amplifying the move.",
-     "downside": "Silver drops below 38.94 if gold resumes falling and the dollar holds firm, with thin year-end liquidity adding to the swings."
+     "central": "Silver ends the year between roughly 42.49 and 52.44, moving with gold and the Fed's rate path rather than on industrial news.",
+     "upside": "Silver climbs above 52.44 if gold extends its rebound and rate-increase expectations ease, with silver's higher volatility amplifying the move.",
+     "downside": "Silver drops below 42.49 if gold gives back this week's gains and the dollar firms, with thin year-end liquidity adding to the swings."
     },
     "citations": [
      {
-      "title": "Gold Holds Near $3,579 as Silver Extends Recovery in Thanksgiving Trading - MarketReview",
-      "url": "https://www.marketreview.com/news/gold-silver-thanksgiving-recovery/",
-      "date": "2026-11-26"
+      "title": "Gold's recovery faces a critical test as the Fed and inflation take center stage - Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-04/golds-recovery-faces-critical-test-fed-and-inflation-take-center-stage",
+      "date": "2026-12-04"
      },
      {
-      "title": "Gold slips, silver gains as Fed rate hike expectations persist in holiday trading - Kitco PM Report",
-      "url": "https://www.kitco.com/news/article/2026-11-26/gold-slips-silver-gains-fed-rate-hike-expectations-persist-holiday-trading",
-      "date": "2026-11-26"
+      "title": "Gold, silver retreat as U.S. payrolls unexpectedly decline - Kitco AM Report",
+      "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report",
+      "date": "2026-12-04"
      }
     ]
    }
@@ -346,105 +335,100 @@
   {
    "id": "wti",
    "name": "Oil (WTI)",
-   "price": 83.080002,
-   "price_date": "2026-11-27",
-   "week_change_pct": -1.072,
+   "price": 83.07,
+   "price_date": "2026-12-04",
+   "week_change_pct": -0.012,
    "signals": {
-    "trend_score": -0.2467,
+    "trend_score": -0.149,
     "trend_components": {
-     "21": -1.4495,
-     "63": -0.0166,
-     "126": -0.1454,
-     "252": 0.6246
+     "21": -0.5207,
+     "63": -0.4158,
+     "126": -0.2514,
+     "252": 0.592
     },
-    "z21": -1.4495,
-    "range_pos_252d": 0.4821,
-    "sigma_daily": 0.028656,
+    "z21": -0.5207,
+    "range_pos_252d": 0.482,
+    "sigma_daily": 0.028074,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:CL=F",
    "forecast": {
     "next_week": {
-     "target_date": "2026-12-04",
-     "base": 83.080002,
-     "lo": 76.473653,
-     "hi": 89.876157,
+     "target_date": "2026-12-11",
+     "base": 83.07,
+     "lo": 76.593338,
+     "hi": 89.721823,
      "steps": 5,
      "coverage": 0.8
     },
     "next_month": {
-     "target_date": "2026-12-25",
-     "base": 83.080002,
-     "lo": 70.856934,
-     "hi": 98.296937,
+     "target_date": "2027-01-01",
+     "base": 83.07,
+     "lo": 71.077955,
+     "hi": 97.949667,
      "steps": 20,
      "coverage": 0.8
     },
     "eoy": {
      "target_date": "2026-12-31",
-     "base": 83.080002,
-     "steps": 24,
+     "base": 83.07,
+     "steps": 19,
      "central": {
-      "lo": 76.055213,
-      "hi": 91.516149,
+      "lo": 76.91311,
+      "hi": 90.376487,
       "prob": 0.5
      },
      "upside": {
-      "above": 91.516149,
+      "above": 90.376487,
       "prob": 0.25
      },
      "downside": {
-      "below": 76.055213,
+      "below": 76.91311,
       "prob": 0.25
      },
      "envelope_80": {
-      "lo": 69.788802,
-      "hi": 99.887612
+      "lo": 71.3591,
+      "hi": 97.541865
      },
-     "lo": 69.788802,
-     "hi": 99.887612,
+     "lo": 71.3591,
+     "hi": 97.541865,
      "note": "scenarios, not a forecast; excluded from the headline record"
     }
    },
    "state": "Flat",
    "stance": {
     "state": "Flat",
-    "flip_level": 81.149752,
+    "flip_level": 80.043295,
     "flip_to": "Wait",
     "confidence": 0.8038,
     "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
    },
    "last_week": {
-    "week": "2026-W47",
+    "week": "2026-W48",
     "stance": "Flat",
     "stance_hit": true,
     "range_hit": true,
-    "realized_pct": -0.646
+    "realized_pct": -0.012
    },
    "words": {
-    "technical": "Oil's trend score is only mildly negative at about -0.25 because the windows disagree: the 21-day reading is sharply negative while the 252-day reading is still positive. The price sits near the middle of its 252-day range, with daily volatility of about 2.9%. A mixed trend with no extreme in range position is why the stance is Flat, the stance that expects the week to close inside the published range.",
-    "macro": "Crude prices fell to around $83 per barrel on Friday. Brent rose about 3.1 per cent across the week, its first weekly gain of November, after a projectile struck Saudi Aramco's Jazan refinery on Thursday. OPEC+ ministers meet online on Sunday, November 29, and are set to keep first-quarter 2027 output targets unchanged.",
-    "long_term": "Oil is in a mid-range holding pattern after this month's sell-off, with the price set by Gulf supply security and producer-group quota decisions more than by demand. The longer trend is still positive.",
+    "technical": "Oil's trend score is only mildly negative at about -0.15 because the windows disagree: the 21, 63 and 126-day readings are negative while the 252-day reading is still clearly positive at about +0.59. The price sits near the middle of its 252-day range, and the week ended essentially unchanged. Daily volatility is about 2.8%. A mixed trend with no extreme range position is why the stance is Flat, which expects the week to close inside the published range.",
+    "macro": "Rising U.S. crude and product inventories, thin trading and weakening Chinese demand pushed prices lower. WTI traded at $83.03 per barrel and Brent at $91.37 on Friday. OPEC+ deferred a decision on 2027 oil production targets at its ministerial meeting on 29 November. Expectations of a global oil surplus in 2027 have pressured crude prices.",
+    "long_term": "Oil is in a mid-range holding pattern, with the price set by surplus expectations and producer-group quota decisions more than by demand growth. The 252-day trend remains positive even as the shorter trends have turned down.",
     "eoy_scenarios": {
-     "central": "WTI finishes the year in the central band of roughly 76 to 91.5, with the producer group's quotas unchanged and Gulf shipping largely intact.",
-     "upside": "WTI rises above 91.5 if attacks on tankers or Saudi facilities escalate into real supply loss, or if the producer group tightens output.",
-     "downside": "WTI falls below 76 if Gulf shipments keep recovering and demand softens, extending the month's sell-off into year-end."
+     "central": "WTI finishes the year in the central band of roughly 76.9 to 90.4, with producer quotas unchanged for now and inventories building only gradually.",
+     "upside": "WTI rises above 90.4 if supply disruptions return or the producer group signals tighter output, outweighing the surplus expectations.",
+     "downside": "WTI falls below 76.9 if inventories keep building and demand softens further, extending the pressure that has weighed on crude through the autumn."
     },
     "citations": [
      {
-      "title": "Oil Prices Slide for Fourth Straight Week - Wisevoter",
-      "url": "https://wisevoter.com/world/2026/11/28/oil-prices-fall-fourth-straight-week",
-      "date": "2026-11-28"
+      "title": "Oil Falls Toward Weekly Loss on Glut Fears - Wisevoter",
+      "url": "https://wisevoter.com/world/2026/12/04/oil-falls-toward-weekly-loss-global-glut",
+      "date": "2026-12-04"
      },
      {
-      "title": "Brent Settles Lower at 95.44 Dollars but Posts First Weekly Gain of November - QNC News",
-      "url": "https://qncnews.com/2026/11/28/brent-settles-lower-at-95-44-dollars-but-posts-first-weekly-gain-of-november-ahead-of-opec-plus-meeting/",
-      "date": "2026-11-28"
-     },
-     {
-      "title": "Oil Posts First Weekly Gain of November as Attacks on Tankers and Saudi Facilities Revive Supply Fears - Political.org",
-      "url": "https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/",
-      "date": "2026-11-27"
+      "title": "OPEC+ defers 2027 output decision amid production capacity disputes - Oil & Gas Journal",
+      "url": "https://ogj.com/general-interest/economics-markets/news/55421942/opec-defers-2027-output-decision-amid-production-capacity-disputes",
+      "date": "2026-11-30"
      }
     ]
    }
@@ -452,105 +436,100 @@
   {
    "id": "btc",
    "name": "Bitcoin",
-   "price": 60093.851562,
-   "price_date": "2026-11-28",
-   "week_change_pct": 2.202,
+   "price": 43343.871094,
+   "price_date": "2026-12-05",
+   "week_change_pct": -27.599,
    "signals": {
-    "trend_score": -1.2603,
+    "trend_score": -1.6771,
     "trend_components": {
-     "21": -2.1472,
-     "63": -2.1302,
-     "126": -0.268,
-     "252": -0.4959
+     "21": -1.9632,
+     "63": -2.5063,
+     "126": -1.1372,
+     "252": -1.1016
     },
-    "z21": -2.1472,
-    "range_pos_252d": 0.0547,
-    "sigma_daily": 0.023633,
+    "z21": -1.9632,
+    "range_pos_252d": 0.0,
+    "sigma_daily": 0.058138,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:BTC-USD",
    "forecast": {
     "next_week": {
-     "target_date": "2026-12-04",
-     "base": 60093.851562,
-     "lo": 56148.457052,
-     "hi": 65126.8576,
+     "target_date": "2026-12-11",
+     "base": 43343.871094,
+     "lo": 36675.383691,
+     "hi": 52827.284878,
      "steps": 6,
      "coverage": 0.8
     },
     "next_month": {
-     "target_date": "2026-12-25",
-     "base": 60093.851562,
-     "lo": 50923.554214,
-     "hi": 74737.800911,
+     "target_date": "2027-01-01",
+     "base": 43343.871094,
+     "lo": 28841.675833,
+     "hi": 74117.709451,
      "steps": 27,
      "coverage": 0.8
     },
     "eoy": {
      "target_date": "2026-12-31",
-     "base": 60093.851562,
-     "steps": 33,
+     "base": 43343.871094,
+     "steps": 26,
      "central": {
-      "lo": 56444.319013,
-      "hi": 67276.090688,
+      "lo": 37801.733394,
+      "hi": 55461.592196,
       "prob": 0.5
      },
      "upside": {
-      "above": 67276.090688,
+      "above": 55461.592196,
       "prob": 0.25
      },
      "downside": {
-      "below": 56444.319013,
+      "below": 37801.733394,
       "prob": 0.25
      },
      "envelope_80": {
-      "lo": 50041.356152,
-      "hi": 76477.941292
+      "lo": 29062.131237,
+      "hi": 73378.118503
      },
-     "lo": 50041.356152,
-     "hi": 76477.941292,
+     "lo": 29062.131237,
+     "hi": 73378.118503,
      "note": "scenarios, not a forecast; excluded from the headline record"
     }
    },
    "state": "Wait",
    "stance": {
     "state": "Wait",
-    "flip_level": 67746.566615,
+    "flip_level": 58282.771668,
     "flip_to": "Flat",
     "confidence": 0.4458,
     "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
    },
    "last_week": {
-    "week": "2026-W47",
+    "week": "2026-W48",
     "stance": "Wait",
-    "stance_hit": false,
-    "range_hit": true,
-    "realized_pct": 2.649
+    "stance_hit": true,
+    "range_hit": false,
+    "realized_pct": -12.203
    },
    "words": {
-    "technical": "Bitcoin's trend score is about -1.26, driven by very negative 21-day and 63-day readings of about -2.1 each, while the 126-day and 252-day readings are only mildly negative. The price is in the bottom 6% of its 252-day range, so the 2.2% gain this week is a bounce off the lows. Daily volatility of about 2.4% is the basis of next week's range, which runs from about 56,100 to 65,100.",
-    "macro": "Bitcoin fell 26.3% over the month to November 27, closing just below $60,000. November withdrawals from spot Bitcoin ETFs reached $5.78 billion. November is already the worst month for spot Bitcoin ETFs since their January 2024 launch. Spot Bitcoin ETFs extended their withdrawal streak to seven sessions by November 26.",
-    "long_term": "Bitcoin has dropped from the middle of its yearly range to near the bottom within weeks, and the long-run trend readings have turned negative. Flows into and out of spot funds are currently the clearest sign of marginal demand.",
+    "technical": "Bitcoin's trend score is about -1.68, with every lookback window negative and the 21-day and 63-day readings very weak at about -1.96 and -2.51. The price is at the very bottom of its 252-day range, after a drop of roughly 28% this week. Daily volatility of about 5.8% is the widest in the set and sets next week's range, which runs from about 36,700 to 52,800.",
+    "macro": "Bitcoin fell 24.75% over seven days to around $44,610.86, according to CoinGecko. U.S. spot Bitcoin ETFs recorded $536 million in net outflows on December 4. Spot Bitcoin funds in the U.S. recorded $715.6 million in net outflows on 3 December. CoinGlass reported approximately $1.56 billion in rolling 24-hour Bitcoin futures liquidations on Dec. 4.",
+    "long_term": "Bitcoin has fallen from the middle of its yearly range to its floor within weeks, and the long-run trend readings have turned negative. Fund flows and forced liquidations are currently the clearest sign of marginal demand.",
     "eoy_scenarios": {
-     "central": "Bitcoin ends the year between roughly 56,400 and 67,300, stabilising as fund outflows slow without a clear return of buyers.",
-     "upside": "Bitcoin rises above 67,300 if the record fund outflows reverse into inflows and risk appetite from the equity rally carries over.",
-     "downside": "Bitcoin falls below 56,400 if fund outflows continue at November's pace and a break of the recent lows forces further selling."
+     "central": "Bitcoin ends the year between roughly 37,800 and 55,500, stabilising as forced selling fades without a clear return of buyers.",
+     "upside": "Bitcoin rises above 55,500 if fund outflows reverse into inflows and the washout proves a capitulation low.",
+     "downside": "Bitcoin falls below 37,800 if outflows and liquidations continue at this week's pace and a break of the recent lows forces further selling."
     },
     "citations": [
      {
-      "title": "Bitcoin falls 26% in a month as ETF outflows hit $5.78B - crypto.news",
-      "url": "https://crypto.news/bitcoin-monthly-price-etf-outflows-november-2026/",
-      "date": "2026-11-28"
+      "title": "Bitcoin ETF Outflows Hit $536M as BTC Price Falls 24.75% in a Week - Blockonomi",
+      "url": "https://blockonomi.com/bitcoin-etf-outflows-hit-536m-as-btc-price-falls-24-75-in-a-week/",
+      "date": "2026-12-05"
      },
      {
-      "title": "Bitcoin Price Slips To $60,000 As November ETF Outflows Hit Record - Bitcoin Magazine",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-slips-60000-etf-outflows",
-      "date": "2026-11-24"
-     },
-     {
-      "title": "Bitcoin Price Reclaims $60K as ETF Outflows Hit Record $5.39B - The Coin Republic",
-      "url": "https://www.thecoinrepublic.com/2026/11/26/bitcoin-price-reclaims-60k-as-etf-outflows-hit-record-539b/",
-      "date": "2026-11-26"
+      "title": "Bitcoin ETFs Bleed $716M as BTC Price Crashes 10%, What's Next? - The Coin Republic",
+      "url": "https://www.thecoinrepublic.com/2026/12/04/bitcoin-etfs-bleed-716m-as-btc-price-crashes-10-whats-next/",
+      "date": "2026-12-04"
      }
     ]
    }
@@ -558,138 +537,195 @@
   {
    "id": "spx",
    "name": "S&P 500",
-   "price": 7297.490234,
-   "price_date": "2026-11-27",
-   "week_change_pct": 5.602,
+   "price": 7297.069824,
+   "price_date": "2026-12-04",
+   "week_change_pct": -0.006,
    "signals": {
-    "trend_score": -0.2541,
+    "trend_score": -0.2056,
     "trend_components": {
-     "21": -0.6501,
-     "63": -0.5538,
-     "126": -0.3166,
-     "252": 0.5041
+     "21": -0.582,
+     "63": -0.5599,
+     "126": -0.1,
+     "252": 0.4196
     },
-    "z21": -0.6501,
-    "range_pos_252d": 0.6465,
-    "sigma_daily": 0.017839,
+    "z21": -0.582,
+    "range_pos_252d": 0.6462,
+    "sigma_daily": 0.015873,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:^GSPC",
-   "state": "No read",
-   "no_read": {
-    "name": "US Employment Situation (November data)",
-    "date": "2026-12-04",
-    "kind": "Payrolls",
-    "source": "https://www.bls.gov/schedule/news_release/empsit.htm"
-   },
-   "last_week": {
-    "week": "2026-W47",
-    "stance": "Wait",
-    "stance_hit": false,
-    "range_hit": false,
-    "realized_pct": 5.602
-   },
-   "words": {
-    "note": "No read this week: the November payrolls report on 2026-12-04 falls inside the forecast window, so no stance is published for the S&P 500."
-   }
-  },
-  {
-   "id": "ndx",
-   "name": "Nasdaq 100",
-   "price": 26726.388672,
-   "price_date": "2026-11-27",
-   "week_change_pct": 6.782,
-   "signals": {
-    "trend_score": -0.4471,
-    "trend_components": {
-     "21": -0.8028,
-     "63": -0.6297,
-     "126": -0.6394,
-     "252": 0.2834
-    },
-    "z21": -0.8028,
-    "range_pos_252d": 0.4562,
-    "sigma_daily": 0.02689,
-    "trend_weight_in_numbers": 0.0
-   },
-   "source": "yahoo:^NDX",
    "forecast": {
     "next_week": {
-     "target_date": "2026-12-04",
-     "base": 26726.388672,
-     "lo": 24963.868427,
-     "hi": 29027.511455,
+     "target_date": "2026-12-11",
+     "base": 7297.069824,
+     "lo": 6993.102194,
+     "hi": 7637.147463,
      "steps": 5,
      "coverage": 0.8
     },
     "next_month": {
-     "target_date": "2026-12-25",
-     "base": 26726.388672,
-     "lo": 23327.116693,
-     "hi": 31542.307491,
+     "target_date": "2027-01-01",
+     "base": 7297.069824,
+     "lo": 6692.526372,
+     "hi": 7975.561142,
      "steps": 20,
      "coverage": 0.8
     },
     "eoy": {
      "target_date": "2026-12-31",
-     "base": 26726.388672,
-     "steps": 24,
+     "base": 7297.069824,
+     "steps": 19,
      "central": {
-      "lo": 25727.662804,
-      "hi": 29849.77206,
+      "lo": 7199.929022,
+      "hi": 7756.929622,
       "prob": 0.5
      },
      "upside": {
-      "above": 29849.77206,
+      "above": 7756.929622,
       "prob": 0.25
      },
      "downside": {
-      "below": 25727.662804,
+      "below": 7199.929022,
       "prob": 0.25
      },
      "envelope_80": {
-      "lo": 23026.198231,
-      "hi": 32045.056438
+      "lo": 6707.197448,
+      "hi": 7957.626518
      },
-     "lo": 23026.198231,
-     "hi": 32045.056438,
+     "lo": 6707.197448,
+     "hi": 7957.626518,
      "note": "scenarios, not a forecast; excluded from the headline record"
     }
    },
-   "state": "Wait",
+   "state": "Flat",
    "stance": {
-    "state": "Wait",
-    "flip_level": 26908.067187,
-    "flip_to": "Flat",
-    "confidence": 0.4458,
+    "state": "Flat",
+    "flip_level": 7030.674304,
+    "flip_to": "Wait",
+    "confidence": 0.8038,
     "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
    },
-   "last_week": {
-    "week": "2026-W47",
-    "stance": "Wait",
-    "stance_hit": false,
-    "range_hit": true,
-    "realized_pct": 6.782
-   },
+   "last_week": null,
    "words": {
-    "technical": "The Nasdaq 100's trend score is about -0.45, still negative even after a gain of roughly 6.8% this week, because the 21, 63 and 126-day readings are all negative and only the 252-day reading is positive. The price is just under the middle of its 252-day range and daily volatility is about 2.7%. One strong week has not yet reversed the shorter trends, which is why the stance is Wait.",
-    "macro": "The S&P 500 gained 5.6% for the week, its strongest since April 2025. Buying was concentrated in semiconductor and AI infrastructure stocks during the holiday-shortened Friday session.",
-    "long_term": "The yearly trend is still modestly positive, but the shorter trends are negative, so one rally week has not changed the structure.",
+    "technical": "The S&P 500's trend score is mildly negative at about -0.21: the 21, 63 and 126-day readings are negative while the 252-day reading is positive at about +0.42. The price sits in the upper-middle of its 252-day range after a week that ended almost exactly unchanged. Daily volatility is about 1.6%. A mild, mixed trend with no extreme range position is why the stance is Flat.",
+    "macro": "Friday's losses left the Dow and S&P 500 effectively unchanged from the preceding Friday. U.S. employers shed 6,000 payroll jobs in November. Semiconductor and memory stocks, including Nvidia, AMD, Micron and Sandisk, suffered the most. Derivatives traders still anticipate a 25-basis-point hike next week.",
+    "long_term": "The yearly trend is still modestly positive, but the shorter trends are negative and this week's gain was fully given back, so the structure is a market treading water below its recent highs while it waits on the Fed.",
     "eoy_scenarios": {
-     "central": "The Nasdaq 100 ends the year between roughly 25,730 and 29,850, with AI-linked leadership holding but the payrolls and Fed dates keeping swings large.",
-     "upside": "The Nasdaq 100 rises above 29,850 if the AI rebound broadens and rate-increase worries fade after the payrolls and inflation data.",
-     "downside": "The Nasdaq 100 drops below 25,730 if the AI rally proves a holiday-thinned squeeze and a firmer Fed pushes yields higher."
+     "central": "The S&P 500 ends the year between roughly 7,200 and 7,757, with the Fed decision on 9 December and the November inflation data on 10 December keeping swings large but not decisive.",
+     "upside": "The S&P 500 rises above 7,757 if the weak jobs data ease rate worries and the technology sell-off proves a one-day shakeout.",
+     "downside": "The S&P 500 falls below 7,200 if the Fed raises rates and signals more while the weakness in chip stocks spreads to the wider market."
     },
     "citations": [
      {
-      "title": "Stocks jump to end an erratic week that was Wall Street's best in over a year - Spectrum News",
-      "url": "https://spectrumlocalnews.com/nys/rochester/business/2026/11/27/stocks-rally-wall-street-best-week-in-over-a-year",
-      "date": "2026-11-27"
+      "title": "Stock Market Closing Report - STL.News",
+      "url": "https://www.stl.news/stock-market-closing-report-december-4-2026/",
+      "date": "2026-12-04"
      },
      {
-      "title": "Stocks Post Best Week Since April on Tech Rally - Wisevoter",
-      "url": "https://wisevoter.com/world/us/2026/11/27/stocks-best-week-since-april-tech-rally",
-      "date": "2026-11-27"
+      "title": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields - Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
+      "date": "2026-12-04"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ndx",
+   "name": "Nasdaq 100",
+   "price": 26895.386719,
+   "price_date": "2026-12-04",
+   "week_change_pct": 0.632,
+   "signals": {
+    "trend_score": -0.2954,
+    "trend_components": {
+     "21": -0.4105,
+     "63": -0.601,
+     "126": -0.3788,
+     "252": 0.2088
+    },
+    "z21": -0.4105,
+    "range_pos_252d": 0.4766,
+    "sigma_daily": 0.024489,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:^NDX",
+   "forecast": {
+    "next_week": {
+     "target_date": "2026-12-11",
+     "base": 26895.386719,
+     "lo": 25275.266582,
+     "hi": 28996.36294,
+     "steps": 5,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-01",
+     "base": 26895.386719,
+     "lo": 23761.58508,
+     "hi": 31275.500329,
+     "steps": 20,
+     "coverage": 0.8
+    },
+    "eoy": {
+     "target_date": "2026-12-31",
+     "base": 26895.386719,
+     "steps": 19,
+     "central": {
+      "lo": 26078.086333,
+      "hi": 29415.219097,
+      "prob": 0.5
+     },
+     "upside": {
+      "above": 29415.219097,
+      "prob": 0.25
+     },
+     "downside": {
+      "below": 26078.086333,
+      "prob": 0.25
+     },
+     "envelope_80": {
+      "lo": 23836.238096,
+      "hi": 31156.244167
+     },
+     "lo": 23836.238096,
+     "hi": 31156.244167,
+     "note": "scenarios, not a forecast; excluded from the headline record"
+    }
+   },
+   "state": "Flat",
+   "stance": {
+    "state": "Flat",
+    "flip_level": 25933.085312,
+    "flip_to": "Wait",
+    "confidence": 0.8038,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": {
+    "week": "2026-W48",
+    "stance": "Wait",
+    "stance_hit": false,
+    "range_hit": true,
+    "realized_pct": 0.632
+   },
+   "words": {
+    "technical": "The Nasdaq 100's trend score is about -0.30: the 21, 63 and 126-day readings are negative and only the 252-day reading is positive at about +0.21. The price sits near the middle of its 252-day range and the index finished the week up about 0.6% despite a heavy Friday drop. Daily volatility is about 2.4%. A mixed trend with a mid-range position is why the stance is Flat.",
+    "macro": "The Nasdaq preserved a small weekly gain. Semiconductor and memory stocks, including Nvidia, AMD, Micron and Sandisk, suffered the most. Market participants continued to anticipate a rate increase next week.",
+    "long_term": "The yearly trend is still modestly positive, but the shorter trends are negative, and the concentration of this week's losses in chip stocks shows how much the index leans on one theme.",
+    "eoy_scenarios": {
+     "central": "The Nasdaq 100 ends the year between roughly 26,078 and 29,415, with chip leadership wobbling but intact and the Fed dates keeping swings large.",
+     "upside": "The Nasdaq 100 rises above 29,415 if the chip sell-off proves a shakeout and the weak jobs data ease worries about further rate increases.",
+     "downside": "The Nasdaq 100 drops below 26,078 if doubts about technology earnings deepen and a firmer Fed pushes yields higher."
+    },
+    "citations": [
+     {
+      "title": "Stock Market Closing Report - STL.News",
+      "url": "https://www.stl.news/stock-market-closing-report-december-4-2026/",
+      "date": "2026-12-04"
+     },
+     {
+      "title": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields - Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
+      "date": "2026-12-04"
      }
     ]
    }
@@ -697,102 +733,39 @@
   {
    "id": "dxy",
    "name": "US Dollar Index",
-   "price": 104.014,
-   "price_date": "2026-11-27",
-   "week_change_pct": 0.197,
+   "price": 104.945,
+   "price_date": "2026-12-04",
+   "week_change_pct": 0.899,
    "signals": {
-    "trend_score": 1.2575,
+    "trend_score": 1.7518,
     "trend_components": {
-     "21": 1.0608,
-     "63": 1.6918,
-     "126": 1.4612,
-     "252": 0.8162
+     "21": 2.1155,
+     "63": 2.3471,
+     "126": 1.401,
+     "252": 1.1437
     },
-    "z21": 1.0608,
-    "range_pos_252d": 0.9622,
-    "sigma_daily": 0.003401,
+    "z21": 2.1155,
+    "range_pos_252d": 0.9892,
+    "sigma_daily": 0.00315,
     "trend_weight_in_numbers": 0.0
    },
    "source": "yahoo:DX-Y.NYB",
-   "forecast": {
-    "next_week": {
-     "target_date": "2026-12-04",
-     "base": 104.014,
-     "lo": 103.066583,
-     "hi": 105.000463,
-     "steps": 5,
-     "coverage": 0.8
-    },
-    "next_month": {
-     "target_date": "2026-12-25",
-     "base": 104.014,
-     "lo": 102.167256,
-     "hi": 106.040944,
-     "steps": 20,
-     "coverage": 0.8
-    },
-    "eoy": {
-     "target_date": "2026-12-31",
-     "base": 104.014,
-     "steps": 24,
-     "central": {
-      "lo": 102.95611,
-      "hi": 105.290599,
-      "prob": 0.5
-     },
-     "upside": {
-      "above": 105.290599,
-      "prob": 0.25
-     },
-     "downside": {
-      "below": 102.95611,
-      "prob": 0.25
-     },
-     "envelope_80": {
-      "lo": 101.992716,
-      "hi": 106.236459
-     },
-     "lo": 101.992716,
-     "hi": 106.236459,
-     "note": "scenarios, not a forecast; excluded from the headline record"
-    }
-   },
-   "state": "Hold",
-   "stance": {
-    "state": "Hold",
-    "flip_level": 101.766149,
-    "flip_to": "Flat",
-    "confidence": 0.5688,
-    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   "state": "No read",
+   "no_read": {
+    "name": "FOMC meeting (day 1 of 2)",
+    "date": "2026-12-08",
+    "kind": "FOMC",
+    "source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
    },
    "last_week": {
-    "week": "2026-W47",
+    "week": "2026-W48",
     "stance": "Hold",
     "stance_hit": true,
     "range_hit": true,
-    "realized_pct": 0.168
+    "realized_pct": 0.895
    },
    "words": {
-    "technical": "The dollar index has the strongest positive trend in the set, with a score of about +1.26 and all four lookback windows positive. The price is in the top 4% of its 252-day range, with very low daily volatility of about 0.34%, so even small moves matter for next week's narrow range. Strong trend plus a high range position is why the stance is Hold.",
-    "macro": "The dollar index gained 0.36% to 104.035. The US 10-year yield rose to 4.936%. The DXY was pinned around 103.75, below 104.00 resistance, after retreating from 20-month highs at 104.53.",
-    "long_term": "The dollar is near 20-month highs, supported by a Fed that markets expect to raise rates. Because it sits near the top of its range, the risk is a reversal if rate expectations soften.",
-    "eoy_scenarios": {
-     "central": "The dollar index ends the year between roughly 102.96 and 105.29, with the Fed's December decision largely priced in.",
-     "upside": "The dollar index rises above 105.29 if the Fed raises rates and signals more, and inflation data keep yields climbing.",
-     "downside": "The dollar index falls below 102.96 if the Fed disappoints rate-increase expectations or payrolls come in weak enough to pull yields lower."
-    },
-    "citations": [
-     {
-      "title": "Global Markets: Wall Street Rallies, Yields Hit 4.936% - Rio Times",
-      "url": "https://www.riotimesonline.com/global-economy-briefing-november-28-2026/",
-      "date": "2026-11-28"
-     },
-     {
-      "title": "US Dollar Index Stalls at 103.75 as Treasury Yields Drop to 4.80% - FinScans",
-      "url": "https://finscans.com/news/2026/11/26/us-dollar-index-stalls-at-10375-as-treasury-yields-drop-to",
-      "date": "2026-11-26"
-     }
-    ]
+    "note": "No read this week: the Fed meeting begins on 2026-12-08 and falls inside the forecast window, so no stance is published for the US Dollar Index."
    }
   }
  ],
@@ -808,23 +781,23 @@
   "params_version": 3,
   "note": "Headline = parameters v3 only; versions are never pooled (signed 2026-10-05). Each version's own figures: by_version.",
   "weekly": {
-   "weeks": 7,
+   "weeks": 8,
    "directional": {
-    "n": 31,
-    "hit": 14,
-    "rate": 0.4516
+    "n": 36,
+    "hit": 16,
+    "rate": 0.4444
    },
    "flat": {
-    "n": 15,
-    "hit": 8,
-    "rate": 0.5333
+    "n": 16,
+    "hit": 9,
+    "rate": 0.5625
    },
    "range_1w": {
-    "n": 46,
-    "hit": 27,
-    "coverage": 0.587
+    "n": 52,
+    "hit": 32,
+    "coverage": 0.6154
    },
-   "avg_width_pct": 10.16,
+   "avg_width_pct": 10.62,
    "best_read": {
     "week": "2026-W46",
     "asset": "silver",
@@ -839,23 +812,23 @@
    }
   },
   "rolling_12w": {
-   "weeks": 7,
+   "weeks": 8,
    "directional": {
-    "n": 31,
-    "hit": 14,
-    "rate": 0.4516
+    "n": 36,
+    "hit": 16,
+    "rate": 0.4444
    },
    "flat": {
-    "n": 15,
-    "hit": 8,
-    "rate": 0.5333
+    "n": 16,
+    "hit": 9,
+    "rate": 0.5625
    },
    "range_1w": {
-    "n": 46,
-    "hit": 27,
-    "coverage": 0.587
+    "n": 52,
+    "hit": 32,
+    "coverage": 0.6154
    },
-   "avg_width_pct": 10.16,
+   "avg_width_pct": 10.62,
    "best_read": {
     "week": "2026-W46",
     "asset": "silver",
@@ -936,23 +909,23 @@
    },
    "3": {
     "weekly": {
-     "weeks": 7,
+     "weeks": 8,
      "directional": {
-      "n": 31,
-      "hit": 14,
-      "rate": 0.4516
+      "n": 36,
+      "hit": 16,
+      "rate": 0.4444
      },
      "flat": {
-      "n": 15,
-      "hit": 8,
-      "rate": 0.5333
+      "n": 16,
+      "hit": 9,
+      "rate": 0.5625
      },
      "range_1w": {
-      "n": 46,
-      "hit": 27,
-      "coverage": 0.587
+      "n": 52,
+      "hit": 32,
+      "coverage": 0.6154
      },
-     "avg_width_pct": 10.16,
+     "avg_width_pct": 10.62,
      "best_read": {
       "week": "2026-W46",
       "asset": "silver",
@@ -967,23 +940,23 @@
      }
     },
     "rolling_12w": {
-     "weeks": 7,
+     "weeks": 8,
      "directional": {
-      "n": 31,
-      "hit": 14,
-      "rate": 0.4516
+      "n": 36,
+      "hit": 16,
+      "rate": 0.4444
      },
      "flat": {
-      "n": 15,
-      "hit": 8,
-      "rate": 0.5333
+      "n": 16,
+      "hit": 9,
+      "rate": 0.5625
      },
      "range_1w": {
-      "n": 46,
-      "hit": 27,
-      "coverage": 0.587
+      "n": 52,
+      "hit": 32,
+      "coverage": 0.6154
      },
-     "avg_width_pct": 10.16,
+     "avg_width_pct": 10.62,
      "best_read": {
       "week": "2026-W46",
       "asset": "silver",
@@ -1000,17 +973,17 @@
    }
   },
   "declines_all_time": {
-   "no_read": 6,
+   "no_read": 7,
    "no_data": 2
   }
  },
  "calibration": {
   "pooled": {
-   "n": 46,
-   "coverage": 0.587
+   "n": 52,
+   "coverage": 0.6154
   },
   "flag": "COVERAGE-DRIFT"
  },
- "week_summary": "Equities led a sharp rebound in a holiday-shortened week, with the Nasdaq 100 up more than 6%, while precious metals bounced from lows and bitcoin stayed near 60,000. The dollar index kept its high range position as markets leaned toward a Fed rate increase on 9 December. Five of seven instruments carry a Wait or Hold stance because the shorter trends have not turned despite the bounces; oil is Flat, and the S&P 500 is a No read ahead of the payrolls report.",
- "published_utc": "2026-11-28T10:27:40Z"
+ "week_summary": "A sharp Friday sell-off in chip and AI stocks erased the week's equity gains, leaving the S&P 500 flat and the Nasdaq 100 up about 0.6%, while bitcoin fell about 28% and now sits at the bottom of its yearly range. Gold and silver rebounded about 5% and 7.7% after a surprise drop in November payrolls, yet both remain in the lower part of their yearly ranges. Oil was flat on the week. Gold, silver and bitcoin carry a Wait stance because their trends are still negative; oil and both equity indexes are Flat; the dollar index is a No read because the Fed meeting begins on 8 December.",
+ "published_utc": "2026-12-05T10:13:57Z"
 }
