@@ -1,38 +1,38 @@
 {
- "date": "2026-12-05",
- "generated_utc": "2026-12-05T06:08:27Z",
+ "date": "2026-12-06",
+ "generated_utc": "2026-12-06T06:07:20Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Nvidia's CEO testified in open session before the Senate Banking Committee on 3 December at an export-controls oversight hearing, as the sole witness.",
-     "why": "Chip-export enforcement is now being driven from the Senate floor, so the rules governing the AI hardware supply chain's largest customer market can tighten with little warning.",
+     "headline": "OpenAI's annualized revenue reportedly stalls near $50B, short of quarterly projections",
+     "why": "Flat growth at the sector's flagship name challenges the revenue assumptions underneath AI infrastructure spending and valuations.",
      "sources": [
       {
-       "title": "Senate Banking Committee: Protecting America's AI Advantage, Oversight of U.S. Export Controls",
-       "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+       "title": "OpenAI's annualized revenue reportedly hovers at $50B (TechCrunch)",
+       "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
       }
      ]
     },
     {
-     "headline": "Nvidia rose about 3% on 1 December after a report that the US president floated a government stake in the chipmaker (unconfirmed, relayed secondhand).",
-     "why": "A state equity stake in the sector's key supplier would blur the line between regulator and shareholder, and the market priced that as a positive before anything was official.",
+     "headline": "Nvidia falls 7.8% and Oracle 9.4% as the AI trade sells off; Nvidia delays its quarterly filing",
+     "why": "A delayed filing from the sector's largest chipmaker adds disclosure risk to an AI trade already worried about revenue, and it hit the Nasdaq 100 for 2.6% in one session.",
      "sources": [
       {
-       "title": "FXEmpire: Reaction to manufacturing PMI and JOLTS",
-       "url": "https://fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
+       "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap (Bloomberg via Swissinfo)",
+       "url": "https://www.swissinfo.ch/eng/stocks-fall-as-openai-report-revives-payoff-fears%3a-markets-wrap/92485213"
       }
      ]
     },
     {
-     "headline": "US security agencies issued a joint statement on 2 December urging faster adoption of post-quantum cryptography; the statement did not name bitcoin.",
-     "why": "It moves cryptography-migration timelines onto the agenda for any system secured by today's signature schemes, and crypto markets sold off hard the next day, though no direct causal link has been established.",
+     "headline": "AI-led selloff erases the week's gains in US indexes: Nasdaq Composite -2.4% on Friday",
+     "why": "Tech leadership reversed in a single session, so the week's index gains now rest on smaller-cap breadth rather than AI names.",
      "sources": [
       {
-       "title": "FinanceFeeds: Bitcoin rebounds from 2024 low after quantum sell-off",
-       "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
+       "title": "How major US stock indexes fared Friday 12/4/2026 (La Nacion)",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
       }
      ]
     }
@@ -42,49 +42,31 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin fell 10.4% on 3 December, from about $58,868 to about $52,761, then touched roughly $50,094 on 4 December, its lowest since 2024.",
-     "why": "A move of this size in one session, with about $1.56 billion of futures liquidations (mostly longs) in a rolling 24 hours, shows leverage was the accelerant, not new information.",
+     "headline": "Bitcoin falls about 9.7% on Friday to its lowest in almost three years",
+     "why": "A break to multi-year lows alongside the equity selloff shows crypto still trading as a high-beta risk asset, not a hedge against the weak jobs print.",
      "sources": [
       {
-       "title": "FinanceFeeds: Bitcoin rebounds from 2024 low after quantum sell-off",
-       "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
-      },
-      {
-       "title": "The Coin Republic: Bitcoin ETFs bleed $716M as BTC price crashes 10%",
-       "url": "https://www.thecoinrepublic.com/2026/12/04/bitcoin-etfs-bleed-716m-as-btc-price-crashes-10-whats-next/"
+       "title": "Stocks Pare Losses, Bonds Jump on Weak Jobs Data: Markets Wrap (Bloomberg via Swissinfo)",
+       "url": "https://www.swissinfo.ch/eng/stocks-pare-losses%2C-bonds-jump-on-weak-jobs-data%3A-markets-wrap/92485213"
       }
      ]
     },
     {
-     "headline": "US spot bitcoin ETFs lost about $715.6 million on 3 December (IBIT $420.4M, FBTC $203.6M), the largest outflow since 27 May, a day after a $190.2 million inflow.",
-     "why": "The marginal buyer of the past two years is now a seller, and ETF flow is the cleanest daily read on whether that persists.",
+     "headline": "US spot Bitcoin ETFs log a ninth straight day of outflows; November outflows reach $6.2B, a monthly record",
+     "why": "Persistent institutional redemptions remove the main marginal buyer that carried the market in 2025, so rebounds lack follow-through.",
      "sources": [
       {
-       "title": "The Coin Republic: Bitcoin ETFs bleed $716M as BTC price crashes 10%",
-       "url": "https://www.thecoinrepublic.com/2026/12/04/bitcoin-etfs-bleed-716m-as-btc-price-crashes-10-whats-next/"
-      },
-      {
-       "title": "FinScans: Bitcoin slips below $50,000 as exchange inflows hit $6.9 billion",
-       "url": "https://finscans.com/news/2026/12/04/bitcoin-slips-below-50000-as-exchange-inflows-hit-69-billion"
+       "title": "Crypto news: Bitcoin back above $61,000, Ether up 4 percent (CryptoTicker, Dec 1)",
+       "url": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
       }
      ]
     },
     {
-     "headline": "Per an on-chain data summary, about 133,000 BTC (roughly $6.9 billion) moved to exchanges by 4 December, the largest daily inflow since 2022, alongside a record $4 billion of realized losses on 3 December.",
-     "why": "Coins moving onto exchanges at a loss are the supply that sets the next leg, and the reported losses sit mostly with buyers from the past two years.",
+     "headline": "Bitcoin sits 51.6% below its October 2025 record; Ether near $1,700, 65.6% below its peak; Fear & Greed at 12",
+     "why": "Extreme-fear readings and deep drawdowns mark capitulation-style conditions, which historically precede volatility in both directions.",
      "sources": [
       {
-       "title": "FinScans: Bitcoin slips below $50,000 as exchange inflows hit $6.9 billion",
-       "url": "https://finscans.com/news/2026/12/04/bitcoin-slips-below-50000-as-exchange-inflows-hit-69-billion"
-      }
-     ]
-    },
-    {
-     "headline": "Bitcoin lost about 23% in November, its worst month since June 2022; the Fear & Greed Index read 12 (extreme fear) on 1 December.",
-     "why": "The 3 December break came from an already depressed base, so it extends a month-long drawdown rather than starting a new one.",
-     "sources": [
-      {
-       "title": "CryptoTicker: Bitcoin back above $61,000, Ether up 4 percent",
+       "title": "Crypto news: Bitcoin back above $61,000, Ether up 4 percent (CryptoTicker, Dec 1)",
        "url": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
       }
      ]
@@ -95,44 +77,42 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "US payrolls fell by 6,000 in November against a consensus near +86,000; unemployment dipped to 4.0% only because the labor force shrank by nearly 180,000.",
-     "why": "A negative print with 3.8% October inflation puts the Fed's expected 25 bp hike on 8-9 December in direct conflict with a weakening labor market.",
+     "headline": "US November payrolls fall 6,000 versus +90,000 expected; prior two months revised down 78,000",
+     "why": "A negative print against a positive consensus, with unemployment at 4.0%, shows hiring weakness the Fed has to weigh against its tightening stance.",
      "sources": [
       {
-       "title": "Deseret News: November jobs report revisions drag down prior months",
-       "url": "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/"
-      },
-      {
-       "title": "Kitco: Gold climbs toward $3,800 as weak US jobs data lifts metals",
-       "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+       "title": "US payrolls fall by 6,000 in November (MarketPulse)",
+       "url": "https://www.marketpulse.com/markets/us-payrolls-fall-by-6000-in-november-weakening-the-case-for-rapid-fed-hikes/"
       }
      ]
     },
     {
-     "headline": "The US 10-year Treasury yield closed 4 December at 5.02% and the 30-year at 5.38%; the 10-year first pushed above 5% on 1 December after October job openings of 7.739 million and a November ISM manufacturing reading of 55.4.",
-     "why": "Long yields above 5% while jobs data turns negative is a tightening of financial conditions the Fed has not yet had to choose, and it pressures every long-duration asset.",
+     "headline": "A 25bp Fed hike is still the base case for the December 9 meeting despite the jobs miss; dollar softens",
+     "why": "Markets still price tightening into falling payrolls, so any pause or dovish tilt on Wednesday would be a large repricing event for the dollar and yields.",
      "sources": [
       {
-       "title": "Globicus: Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
-      },
-      {
-       "title": "FXEmpire: Reaction to manufacturing PMI and JOLTS",
-       "url": "https://fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
+       "title": "US FX Wrap: Dollar hit by weak jobs report as risk events await (Newsquawk)",
+       "url": "https://www.newsquawk.com/headlines/us-fx-wrap-dollar-hit-by-weak-jobs-report-as-risk-events-await"
       }
      ]
     },
     {
-     "headline": "As of 30 November, futures priced a December Fed hike as fully certain, with a 69% chance of back-to-back hikes in December and January; after the jobs report, futures still showed high odds of a 25 bp hike.",
-     "why": "A rate hike that is already priced has little room to surprise on the upside, so the risk skews to the guidance and the vote count at the 8-9 December meeting.",
+     "headline": "US 10-year yield drops 7bp to about 5%; Germany's 10-year falls 7bp to 3.23%",
+     "why": "A yield level near 5% keeps financing costs and equity discount rates elevated even after a drop on weak data.",
      "sources": [
       {
-       "title": "TheStreet: Stocks build on best week since April 2025 but close out the worst November since 2008",
-       "url": "https://pro.thestreet.com/market-commentary/stocks-build-on-best-week-since-april-2025-but-still-close-out-the-worst-november-since-2008"
-      },
+       "title": "Stocks Pare Losses, Bonds Jump on Weak Jobs Data: Markets Wrap (Bloomberg via Swissinfo)",
+       "url": "https://www.swissinfo.ch/eng/stocks-pare-losses%2C-bonds-jump-on-weak-jobs-data%3A-markets-wrap/92485213"
+      }
+     ]
+    },
+    {
+     "headline": "Attacks on shipping in the Strait of Hormuz area persist; flows there at 53% of pre-war levels",
+     "why": "Constrained Hormuz transit is the main geopolitical support under oil prices, even as supply elsewhere is rising.",
+     "sources": [
       {
-       "title": "Kitco: Gold climbs toward $3,800 as weak US jobs data lifts metals",
-       "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+       "title": "Oil Prices Extend Losses as Global Supply Concerns Ease (Dow Jones via Morningstar)",
+       "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
       }
      ]
     }
@@ -142,30 +122,32 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold rose 1.3% to about $3,820 on 4 December and gained about 5% on the week; spot traded near $3,793 after dipping below $3,650 intraday, with silver near $46.24.",
-     "why": "Gold rallying with the 10-year at 5% shows buyers are pricing growth damage from the jobs miss ahead of rate pain, which is a different regime from a plain real-yield trade.",
+     "headline": "Gold rallies about 1.6% to near $3,793 after the jobs miss; silver near $46.24",
+     "why": "Weak payrolls pulled yields down and lifted metals, though gold had traded below $3,650 earlier in the same session, so the move was a sharp reversal, not a trend.",
      "sources": [
       {
-       "title": "Globicus: Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
-      },
-      {
-       "title": "Kitco: Gold climbs toward $3,800 as weak US jobs data lifts metals",
+       "title": "Gold climbs toward $3,800, silver gains as weak US jobs data lifts metals (Kitco)",
        "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
       }
      ]
     },
     {
-     "headline": "WTI settled at $83.15 and Brent at $91.63 on 4 December, down about 1.4%, as US crude stocks rose 3.3 million barrels (fourth straight weekly build) and US output hit a record for a sixth week.",
-     "why": "Oversupply is outweighing Gulf risk for now: flows from the Gulf were still above 80% of pre-war levels in November, so the geopolitical premium is fading unless that changes.",
+     "headline": "Oil extends losses: WTI settled at $83.15 and Brent at $91.63 Friday; US crude stocks rose 3.3M barrels to 422.2M",
+     "why": "A fourth straight weekly stock build, well above the +0.1M expected, points to supply outrunning demand despite Gulf shipping risk.",
      "sources": [
       {
-       "title": "Kitco: Gold climbs toward $3,800 as weak US jobs data lifts metals",
-       "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
-      },
+       "title": "Oil Prices Extend Losses as Global Supply Concerns Ease (Dow Jones via Morningstar)",
+       "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+      }
+     ]
+    },
+    {
+     "headline": "US crude output hits a record 14.09M barrels a day; the Strategic Petroleum Reserve falls to its lowest since 1982",
+     "why": "Record production caps oil rallies, while a depleted reserve leaves less buffer if Gulf supply is disrupted.",
+     "sources": [
       {
-       "title": "JournalArta: Brent slips to $91.99 as US stockpiles rise despite Gulf attacks",
-       "url": "https://journalarta.com/en/2026/12/04/brent-slips-to-91-99-as-us-stockpiles-rise-despite-gulf-attacks/"
+       "title": "Brent falls 2.5% on Dec 3 as US oil output hits a record (The Nation)",
+       "url": "https://www.nationthailand.com/news/world/40074244"
       }
      ]
     }
@@ -175,71 +157,47 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "The S&P 500 closed 4 December at 7,297, down 1.47% on the day and flat on the week, just under the 7,300 support area; it had tested 7,415 on 1 December.",
-     "why": "Giving back the entire week's gain in two sessions, with 7,300 failing on a close, leaves 7,000 as the next level cited.",
+     "headline": "S&P 500 closes at 7,297.07 (-1.5%), finishing the week essentially flat after giving back all of its gains",
+     "why": "The index gave back the week in one session and ended where it started, so the prior week's range is the reference for whether buyers defend it.",
      "sources": [
       {
-       "title": "Globicus: Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
-      },
-      {
-       "title": "FXEmpire: Reaction to manufacturing PMI and JOLTS",
-       "url": "https://fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
-      },
-      {
-       "title": "investingLive: S&P 500 rebound runs into a familiar wall",
-       "url": "https://investinglive.com/technical-analysis/stocks-chart-of-the-day-s-p-500-rebound-runs-into-a-familiar-wall-as-buyers-face-their-next-big-test/"
+       "title": "How major US stock indexes fared Friday 12/4/2026 (La Nacion)",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
       }
      ]
     },
     {
-     "headline": "The 200-day moving average, about 7,356-7,360, capped the S&P 500 rebound; the November low stalled near the 61.8% retracement of the March-to-October rally, around 6,890.",
-     "why": "Two levels bracket the range: 6,890 held as the floor and the 200-day rejected the bounce, so 6,890 to 7,360 is the structure to watch.",
+     "headline": "Nasdaq Composite closes at 24,186.78 (-2.4% on the day, +0.2% on the week); Dow at 50,760.79 (-0.8%)",
+     "why": "The Nasdaq held a marginal weekly gain only because of earlier strength, showing how much of the week's structure was lost in the final session.",
      "sources": [
       {
-       "title": "investingLive: S&P 500 rebound runs into a familiar wall",
-       "url": "https://investinglive.com/technical-analysis/stocks-chart-of-the-day-s-p-500-rebound-runs-into-a-familiar-wall-as-buyers-face-their-next-big-test/"
-      },
-      {
-       "title": "FXEmpire: Reaction to manufacturing PMI and JOLTS",
-       "url": "https://fxempire.com/forecasts/article/reaction-manufacturing-pmi-and-jolts-1648866"
+       "title": "How major US stock indexes fared Friday 12/4/2026 (La Nacion)",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
       }
      ]
     },
     {
-     "headline": "The Nasdaq Composite fell 2.37% to 24,187 on 4 December, below its 30 November close of 24,479; the S&P 500 fell 3.1% in November, its worst November since 2008, then posted its best week since April 2025.",
-     "why": "The tech-led bounce that carried the best week in over a year has been retraced in two sessions, which says the rebound lacked follow-through.",
+     "headline": "Russell 2000 ends at 2,772.90, up 0.8% on the week and 11.7% year to date, outperforming the large-cap indexes",
+     "why": "Small caps holding weekly gains while mega-cap tech fell points to rotation away from AI names rather than a broad risk-off move.",
      "sources": [
       {
-       "title": "Globicus: Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
-      },
-      {
-       "title": "TheStreet: Stocks build on best week since April 2025 but close out the worst November since 2008",
-       "url": "https://pro.thestreet.com/market-commentary/stocks-build-on-best-week-since-april-2025-but-still-close-out-the-worst-november-since-2008"
-      },
-      {
-       "title": "investingLive: November ends, US stocks gain again as tech rebound gains steam",
-       "url": "https://investinglive.com/stock-market-update/november-ends-us-stocks-gain-again-as-tech-rebound-gains-steam/"
+       "title": "How major US stock indexes fared Friday 12/4/2026 (La Nacion)",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/"
       }
      ]
     },
     {
-     "headline": "Bitcoin held above $50,000 on a daily close on 3 December (close about $52,761) but traded as low as roughly $50,094 on 4 December, with one report showing a print near $49,906; the 3 December open of $58,868 is the cited upper reference.",
-     "why": "$50,000 is the round-number floor being tested intraday without a confirmed daily close below it as of the sources cited.",
+     "headline": "Gold recovers from below $3,650 to trade near $3,793 in late Friday trading",
+     "why": "A reversal of roughly $140 intraday on a data release marks the $3,650 area as the level buyers defended this week.",
      "sources": [
       {
-       "title": "FinanceFeeds: Bitcoin rebounds from 2024 low after quantum sell-off",
-       "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
-      },
-      {
-       "title": "FinScans: Bitcoin slips below $50,000 as exchange inflows hit $6.9 billion",
-       "url": "https://finscans.com/news/2026/12/04/bitcoin-slips-below-50000-as-exchange-inflows-hit-69-billion"
+       "title": "Gold climbs toward $3,800, silver gains as weak US jobs data lifts metals (Kitco)",
+       "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-05T06:11:53Z"
+ "published_utc": "2026-12-06T06:08:20Z"
 }
