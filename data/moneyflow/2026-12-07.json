@@ -1,0 +1,488 @@
+{
+ "schema": 1,
+ "kind": "moneyflow-daily",
+ "date": "2026-12-07",
+ "fired_utc": "2026-12-08T01:01:34Z",
+ "window_days": 82,
+ "window_target": 90,
+ "window_floor": 30,
+ "warming_up": false,
+ "signals_absent": [
+  "cross_asset",
+  "futures_positioning"
+ ],
+ "headline": "No clear rotation this week",
+ "rotation": null,
+ "buckets": [
+  {
+   "id": "gold",
+   "label": "Gold",
+   "direction": "accumulating",
+   "agreement": 2,
+   "n_signals": 3,
+   "signals": [
+    {
+     "name": "etf_flow",
+     "value": 205105173.10399702,
+     "unit": "usd",
+     "inputs": {
+      "shares": {
+       "GLD": 362903486.67
+      },
+      "nav": {
+       "GLD": 341.3
+      },
+      "as_of": {
+       "GLD": "2026-12-04"
+      },
+      "issuer": {
+       "GLD": "ssga"
+      },
+      "members_used": [
+       "GLD"
+      ],
+      "members_unreachable": [],
+      "fresh_as_of": [
+       "GLD"
+      ],
+      "priced_against": [
+       "GLD"
+      ],
+      "moved": [
+       "GLD"
+      ]
+     },
+     "backfilled": false,
+     "z": 0.6381,
+     "window_days": 89,
+     "direction": 1
+    },
+    {
+     "name": "futures_positioning",
+     "value": -9117.0,
+     "unit": "contracts",
+     "backfilled": true,
+     "inputs": {
+      "report_date": "2026-12-01",
+      "net_position": 92294.0,
+      "previous_net_position": 101411.0
+     },
+     "z": -1.2315,
+     "window_days": 90,
+     "direction": -1
+    },
+    {
+     "name": "options_hedging",
+     "value": 0.4691814453237826,
+     "unit": "ratio",
+     "backfilled": false,
+     "inputs": {
+      "symbols_used": [
+       "GLD"
+      ],
+      "upside_volume": 17311.0,
+      "downside_volume": 8122.0,
+      "expiry_used": {
+       "GLD": "2026-12-08"
+      },
+      "source_stamp": "2026-12-08T01:01:44Z"
+     },
+     "z": 0.5959,
+     "window_days": 90,
+     "direction": 1
+    },
+    {
+     "name": "cross_asset",
+     "absent": true,
+     "reason": "no_close_reading",
+     "z": null,
+     "direction": 0,
+     "window_days": 0
+    }
+   ]
+  },
+  {
+   "id": "btc",
+   "label": "BTC",
+   "direction": "distributing",
+   "agreement": 2,
+   "n_signals": 3,
+   "signals": [
+    {
+     "name": "etf_flow",
+     "value": -388631048.07238185,
+     "unit": "usd",
+     "inputs": {
+      "shares": {
+       "IBIT": 1273360007.6
+      },
+      "nav": {
+       "IBIT": 27.291492
+      },
+      "as_of": {
+       "IBIT": "2026-12-04"
+      },
+      "issuer": {
+       "IBIT": "ishares"
+      },
+      "members_used": [
+       "IBIT"
+      ],
+      "members_unreachable": [],
+      "fresh_as_of": [
+       "IBIT"
+      ],
+      "priced_against": [
+       "IBIT"
+      ],
+      "moved": [
+       "IBIT"
+      ]
+     },
+     "backfilled": false,
+     "z": -1.3035,
+     "window_days": 90,
+     "direction": -1
+    },
+    {
+     "name": "futures_positioning",
+     "value": 73.0,
+     "unit": "contracts",
+     "backfilled": true,
+     "inputs": {
+      "report_date": "2026-12-01",
+      "net_position": -868.0,
+      "previous_net_position": -941.0
+     },
+     "z": -0.6431,
+     "window_days": 90,
+     "direction": -1
+    },
+    {
+     "name": "options_hedging",
+     "value": 0.8152432575356954,
+     "unit": "ratio",
+     "backfilled": false,
+     "inputs": {
+      "symbols_used": [
+       "IBIT"
+      ],
+      "upside_volume": 30256.0,
+      "downside_volume": 24666.0,
+      "expiry_used": {
+       "IBIT": "2026-12-08"
+      },
+      "source_stamp": "2026-12-08T01:01:44Z"
+     },
+     "z": 0.4303,
+     "window_days": 90,
+     "direction": 0
+    },
+    {
+     "name": "cross_asset",
+     "absent": true,
+     "reason": "no_close_reading",
+     "z": null,
+     "direction": 0,
+     "window_days": 0
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "label": "AI/Semis",
+   "direction": "accumulating",
+   "agreement": 1,
+   "n_signals": 3,
+   "signals": [
+    {
+     "name": "etf_flow",
+     "value": 714338073.9009743,
+     "unit": "usd",
+     "inputs": {
+      "shares": {
+       "XLK": 686679246.46,
+       "SOXX": 270849999.81
+      },
+      "nav": {
+       "XLK": 160.84,
+       "SOXX": 131.85646
+      },
+      "as_of": {
+       "XLK": "2026-12-04",
+       "SOXX": "2026-12-07"
+      },
+      "issuer": {
+       "XLK": "ssga",
+       "SOXX": "ishares"
+      },
+      "members_used": [
+       "XLK",
+       "SOXX"
+      ],
+      "members_unreachable": [
+       "SMH"
+      ],
+      "fresh_as_of": [
+       "XLK",
+       "SOXX"
+      ],
+      "priced_against": [
+       "SOXX",
+       "XLK"
+      ],
+      "moved": [
+       "XLK",
+       "SOXX"
+      ]
+     },
+     "backfilled": false,
+     "z": 0.0069,
+     "window_days": 82,
+     "direction": 0
+    },
+    {
+     "name": "futures_positioning",
+     "absent": true,
+     "reason": "no_futures_contract",
+     "z": null,
+     "direction": 0,
+     "window_days": 0
+    },
+    {
+     "name": "options_hedging",
+     "value": 0.8514975041597338,
+     "unit": "ratio",
+     "backfilled": false,
+     "inputs": {
+      "symbols_used": [
+       "XLK"
+      ],
+      "upside_volume": 2404.0,
+      "downside_volume": 2047.0,
+      "expiry_used": {
+       "XLK": "2026-12-11"
+      },
+      "source_stamp": "2026-12-08T01:01:44Z"
+     },
+     "z": 0.3314,
+     "window_days": 90,
+     "direction": 0
+    },
+    {
+     "name": "cross_asset",
+     "value": 2.689591632423842,
+     "unit": "pct_points",
+     "backfilled": true,
+     "inputs": {
+      "window_days": 5,
+      "readings": 246,
+      "first_reading": "2025-12-15"
+     },
+     "z": 0.66,
+     "window_days": 90,
+     "direction": 1
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "label": "Energy",
+   "direction": "accumulating",
+   "agreement": 2,
+   "n_signals": 3,
+   "signals": [
+    {
+     "name": "etf_flow",
+     "value": -40048996.94559905,
+     "unit": "usd",
+     "inputs": {
+      "shares": {
+       "XLE": 630463360.36
+      },
+      "nav": {
+       "XLE": 62.91
+      },
+      "as_of": {
+       "XLE": "2026-12-04"
+      },
+      "issuer": {
+       "XLE": "ssga"
+      },
+      "members_used": [
+       "XLE"
+      ],
+      "members_unreachable": [],
+      "fresh_as_of": [
+       "XLE"
+      ],
+      "priced_against": [
+       "XLE"
+      ],
+      "moved": [
+       "XLE"
+      ]
+     },
+     "backfilled": false,
+     "z": -0.062,
+     "window_days": 90,
+     "direction": 0
+    },
+    {
+     "name": "futures_positioning",
+     "value": 48.0,
+     "unit": "contracts",
+     "backfilled": true,
+     "inputs": {
+      "report_date": "2026-12-01",
+      "net_position": 11962.0,
+      "previous_net_position": 11914.0
+     },
+     "z": 1.1078,
+     "window_days": 90,
+     "direction": 1
+    },
+    {
+     "name": "options_hedging",
+     "value": 0.11098901098901098,
+     "unit": "ratio",
+     "backfilled": false,
+     "inputs": {
+      "symbols_used": [
+       "XLE"
+      ],
+      "upside_volume": 1820.0,
+      "downside_volume": 202.0,
+      "expiry_used": {
+       "XLE": "2026-12-09"
+      },
+      "source_stamp": "2026-12-08T01:01:44Z"
+     },
+     "z": 0.9671,
+     "window_days": 90,
+     "direction": 1
+    },
+    {
+     "name": "cross_asset",
+     "absent": true,
+     "reason": "no_close_reading",
+     "z": null,
+     "direction": 0,
+     "window_days": 0
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "label": "Cash",
+   "direction": "flat",
+   "agreement": 0,
+   "n_signals": 3,
+   "signals": [
+    {
+     "name": "etf_flow",
+     "value": -4321642270.173326,
+     "unit": "usd",
+     "inputs": {
+      "shares": {
+       "SPY": 1062731869.04,
+       "BIL": 564604396.81,
+       "SGOV": 1214149997.41
+      },
+      "nav": {
+       "SPY": 728.45,
+       "BIL": 91.43,
+       "SGOV": 100.461946
+      },
+      "as_of": {
+       "SPY": "2026-12-04",
+       "BIL": "2026-12-04",
+       "SGOV": "2026-12-04"
+      },
+      "issuer": {
+       "SPY": "ssga",
+       "BIL": "ssga",
+       "SGOV": "ishares"
+      },
+      "members_used": [
+       "SPY",
+       "BIL",
+       "SGOV"
+      ],
+      "members_unreachable": [],
+      "fresh_as_of": [
+       "SPY",
+       "BIL",
+       "SGOV"
+      ],
+      "priced_against": [
+       "BIL",
+       "SGOV",
+       "SPY"
+      ],
+      "moved": [
+       "SPY",
+       "BIL",
+       "SGOV"
+      ]
+     },
+     "backfilled": false,
+     "z": -0.9928,
+     "window_days": 90,
+     "direction": -1
+    },
+    {
+     "name": "futures_positioning",
+     "absent": true,
+     "reason": "no_futures_contract",
+     "z": null,
+     "direction": 0,
+     "window_days": 0
+    },
+    {
+     "name": "options_hedging",
+     "value": 1.1493937792651958,
+     "unit": "ratio",
+     "backfilled": false,
+     "inputs": {
+      "symbols_used": [
+       "SPY"
+      ],
+      "upside_volume": 545016.0,
+      "downside_volume": 626438.0,
+      "expiry_used": {
+       "SPY": "2026-12-08"
+      },
+      "source_stamp": "2026-12-08T01:01:44Z"
+     },
+     "z": -0.0014,
+     "window_days": 90,
+     "direction": 0
+    },
+    {
+     "name": "cross_asset",
+     "value": 3.433042330966683,
+     "unit": "pct_points",
+     "backfilled": true,
+     "inputs": {
+      "window_days": 5,
+      "readings": 246,
+      "first_reading": "2025-12-15"
+     },
+     "z": 1.3188,
+     "window_days": 90,
+     "direction": 1
+    }
+   ]
+  }
+ ],
+ "hard_asset_flag": null,
+ "bucket_line": "Gold ▲ accumulating (2/3) · BTC ▼ distributing (2/3) · AI/Semis ▲ accumulating (1/3) · Energy ▲ accumulating (2/3) · Cash — flat (0/3)",
+ "footer": "ETF flows, futures positioning, options hedging, cross-asset correlation · vs own trailing history · window 82 days · not a forecast",
+ "sources": [
+  "ETF flows · issuer-published fund assets and net asset value, shares outstanding derived; these funds are not in the site's price feed",
+  "futures positioning · CFTC Commitments of Traders, weekly, futures only",
+  "options hedging · exchange-reported options volume, delayed feed",
+  "cross-asset · daily closes from the same sources as the site's price feed"
+ ]
+}
