@@ -1,46 +1,48 @@
 {
- "date": "2026-12-07",
- "generated_utc": "2026-12-07T06:08:31Z",
+ "date": "2026-12-08",
+ "generated_utc": "2026-12-08T06:07:10Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "OpenAI's annualized revenue reportedly stalled near $50bn, about 20% under its internal target; Nvidia and Broadcom each fell about 7.8% Friday",
-     "why": "AI chip valuations rest on AI-lab spending growth, so a revenue stall at the biggest customer hits the supply chain first.",
+     "headline": "Nvidia falls about 6% after delaying its quarterly filing; chip index down 4%",
+     "why": "A late 10-Q is a governance red flag at the sector's bellwether, and it dragged the Philadelphia Semiconductor index and the Nasdaq (now more than 13% below its October high) with it; the filing is reportedly expected December 9.",
      "sources": [
       {
-       "title": "US stock market weekly recap, 4 December 2026",
-       "url": "https://www.openbookanalytics.com/news/insights/us-stock-market-weekly-recap-2026-12-04"
-      },
-      {
-       "title": "Stock Market Close December 4, 2026",
-       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+       "title": "Techmeme front page, Dec 8 2026",
+       "url": "https://www.techmeme.com/m/?nab=05we9k"
       }
      ]
     },
     {
-     "headline": "Amazon released Ergo, an open-weights coding model priced at $1 per million input tokens and $3 per million output tokens",
-     "why": "Cheap open-weights coding models pressure per-token pricing at closed-model vendors and widen who can run agents at scale.",
+     "headline": "Tesla ends merger talks with SpaceX over valuation; Tesla shares drop about 10%",
+     "why": "A failed deal removes a large governance and financing overhang but shows the market was pricing the combination, so the unwind hit the stock hard.",
      "sources": [
       {
-       "title": "Everything That Happened in AI Today, Thursday December 3",
-       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-3-2026/"
+       "title": "Techmeme front page, Dec 8 2026",
+       "url": "https://www.techmeme.com/m/?nab=05we9k"
       }
      ]
     },
     {
-     "headline": "Nvidia's general counsel testified to Congress, with that account reportedly conflicting with the CEO's earlier testimony; shares fell about 3% Wednesday",
-     "why": "Conflicting congressional accounts raise the odds of tougher scrutiny of the sector's largest company, an overhang that did not exist a week ago.",
+     "headline": "Broadcom reports fiscal Q4 on December 9; consensus EPS $3.82 on $34.9B revenue",
+     "why": "Options imply roughly a 10% move, so this print is the week's main test of whether AI-infrastructure demand still justifies sector valuations after the recent selloff.",
      "sources": [
       {
-       "title": "Daily Comment (December 3, 2026)",
-       "url": "https://www.confluenceinvestment.com/daily-comment-dec-3-2026/"
-      },
+       "title": "CMC Markets: The Week Ahead - Fed meeting, US CPI, Broadcom earnings",
+       "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+      }
+     ]
+    },
+    {
+     "headline": "Arista Networks and Marvell rally 7.5% and 6.0% into earnings on December 1",
+     "why": "Networking and custom-silicon names led a three-day equity rebound, showing AI data-centre spending remained the market's preferred trade before the later selloff.",
+     "sources": [
       {
-       "title": "US stock market weekly recap, 4 December 2026",
-       "url": "https://www.openbookanalytics.com/news/insights/us-stock-market-weekly-recap-2026-12-04"
+       "title": "JournalArta: S&P 500 rebound faces 7,688.62 test as Marvell and MongoDB report",
+       "url": "https://journalarta.com/en/2026/12/02/sp-500-rebound-faces-7688-62-test-as-marvell-and-mongodb-report/"
       }
      ]
     }
@@ -50,36 +52,32 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "US spot bitcoin ETFs recorded $6.2B of net outflows in November, the largest month on record, pushing total net assets below $70B",
-     "why": "Sustained institutional redemptions remove the main marginal buyer that carried the previous leg up.",
+     "headline": "Bitcoin bounces above $60,000 after its worst month in four years",
+     "why": "The bounce came after weeks of selling and record withdrawals from US-listed Bitcoin funds, so it reads as relief rather than a change in flows.",
      "sources": [
       {
-       "title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows",
-       "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
-      },
-      {
-       "title": "Bitcoin ETF November worst month, $6.2 billion outflow",
-       "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow"
+       "title": "Bloomberg Government: Bitcoin Bounces Above $60,000 After Worst Month in Four Years",
+       "url": "https://news.bgov.com/capital-markets/bitcoin-holds-above-60-000-as-tech-shares-rally-on-ai-trade"
       }
      ]
     },
     {
-     "headline": "Crypto sold off hard after a December 2 NSA warning on cryptography: Ether fell 19.1% in 24 hours to about $1,284 and Tether overtook it as the No. 2 asset by market value",
-     "why": "A security-policy headline, not a macro one, triggered the move, which shows how thin conviction is and how fast leveraged positions unwind.",
+     "headline": "Bitcoin drops as much as 14% to below $50,800, its lowest in over two years",
+     "why": "The break below $60,000 within days of the bounce shows that level did not hold as support and that the weekly liquidation is still running.",
      "sources": [
       {
-       "title": "This Stablecoin Is Now Worth More Than Ethereum Following the Crypto Crash",
-       "url": "https://247wallst.com/investing/cryptocurrency/2026/12/05/this-stablecoin-is-now-worth-more-than-ethereum-following-the-crypto-crash/"
+       "title": "Saxo Bank: Commodities weekly - Mounting headwinds test resilience as year-end approaches",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026"
       }
      ]
     },
     {
-     "headline": "Solana core developers target March 31, 2027 for post-quantum asset protection on mainnet; Ethereum's internal target is December 2029",
-     "why": "Chains now have dated upgrade timelines, and the gap between them is the concrete variable the market is starting to price.",
+     "headline": "Binance reportedly moved about $15B of bitcoin to fresh wallets over the weekend",
+     "why": "Large exchange wallet reshuffles are often read as reserve or custody housekeeping, but they add to uncertainty while prices are near multi-year lows; the report is a headline only and the purpose is unconfirmed.",
      "sources": [
       {
-       "title": "Solana and TRON target Q1 2027 for quantum security upgrades",
-       "url": "https://crypto.news/solana-tron-post-quantum-security-upgrade-2027/"
+       "title": "Techmeme front page, Dec 8 2026",
+       "url": "https://www.techmeme.com/m/?nab=05we9k"
       }
      ]
     }
@@ -89,44 +87,46 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "US November payrolls fell 6,000 against a forecast gain of roughly 90,000, unemployment 4.0%; a 25bp Fed hike on Dec 8-9 is still priced at about 94%",
-     "why": "A jobs contraction alongside a priced-in hike is a stagflation-style setup, and the Fed's tone on Wednesday matters more than the move itself.",
+     "headline": "Fed expected to raise rates 25bp to 4.00-4.25% on December 9 after November payrolls fell 6,000",
+     "why": "Hiking into a negative payrolls print (unemployment 4.0%) shows the Fed is prioritising inflation, and futures price two to three more hikes in 2027.",
      "sources": [
       {
-       "title": "Precious Metals Daily Briefing, Dec 5, 2026",
-       "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-seals-a-second-weekly-gain-at-3795-into-the-fed-week-dec-5-2026/"
+       "title": "Newsquawk: Week in Focus, December 7-11th 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
       },
       {
-       "title": "10-year T-note futures react as yields fall 7 bps on jobs data",
-       "url": "https://www.cmegroup.com/videos/2026/12/04/10-year-t-note-futures-react-as-yields-fall-7-bps-on-jobs-data-.html"
+       "title": "CMC Markets: The Week Ahead - Fed meeting, US CPI, Broadcom earnings",
+       "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
       }
      ]
     },
     {
-     "headline": "Iran's naval force claimed three tankers hit mines in the Strait of Hormuz (unconfirmed); a maritime advisory counts 207 incidents since March 1",
-     "why": "Hormuz risk moved Brent to a $95.33 settle on Dec 2 before a 2027 surplus narrative pulled it back, so headlines move oil only until supply data overrides them.",
+     "headline": "US November CPI due December 10: headline expected 3.7% y/y, core 2.9%",
+     "why": "Core is forecast up from 2.6% in the prior reading, so a hot print would validate further hikes and pressure rate-sensitive assets.",
      "sources": [
       {
-       "title": "Morning Highlights: Brent heads for near 5% weekly drop",
-       "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-heads-for-near-5-weekly-drop-as-surplus-talk-outweighs-fresh-irgc-mine-cl"
-      },
-      {
-       "title": "Oil Monitor Weekly Summary",
-       "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-shipping"
+       "title": "Trading Economics: Week Ahead - Dec 7th",
+       "url": "https://tradingeconomics.com/articles/12042026175734.htm"
       }
      ]
     },
     {
-     "headline": "EU naval forces boarded sanctioned Russian shadow-fleet tankers on Dec 1 and in the Arabian Sea; the Kremlin called the boardings banditry",
-     "why": "Physical enforcement of oil sanctions raises the risk of retaliation at sea and tightens Russian export logistics.",
+     "headline": "RBI surprises with a 50bp hike to 6.00%; Bank of Canada and RBNZ priced for 25bp hikes this week",
+     "why": "Central banks outside the US are also tightening, which keeps global rates high and supports the dollar.",
      "sources": [
       {
-       "title": "Daily Comment (December 3, 2026)",
-       "url": "https://www.confluenceinvestment.com/daily-comment-dec-3-2026/"
-      },
+       "title": "Newsquawk: Week in Focus, December 7-11th 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      }
+     ]
+    },
+    {
+     "headline": "Dollar index hits a 20-month high; US 10-year real yield 2.91%, near an 18-year high",
+     "why": "Rising real yields and a stronger dollar are the common pressure on equities, crypto and commodities this week.",
+     "sources": [
       {
-       "title": "Oil Monitor Weekly Summary",
-       "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-shipping"
+       "title": "Saxo Bank: Commodities weekly - Mounting headwinds test resilience as year-end approaches",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026"
       }
      ]
     }
@@ -136,40 +136,50 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold posted a second straight weekly gain, closing near $3,795 spot, up about 3.5% on the week per Kitco",
-     "why": "Gold rose on a weak jobs print despite a priced-in hike, a sign buyers are reading the labor data as a growth warning rather than a rate story. Sources differ by a few dollars on the close.",
+     "headline": "Brent falls about 4% on the week to $91.63; US crude stocks rise a fourth straight week to 422.2M barrels",
+     "why": "Rising inventories alongside a stronger dollar are the proximate drivers of the weekly drop in oil.",
      "sources": [
       {
-       "title": "Precious Metals Daily Briefing, Dec 5, 2026",
-       "url": "https://thelibraryestate.com/precious-metals-daily-briefing-gold-seals-a-second-weekly-gain-at-3795-into-the-fed-week-dec-5-2026/"
-      },
-      {
-       "title": "Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
+       "title": "Upstox: Crude oil prices drop below $92/bbl; COMEX gold rallies, silver surges",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/"
       }
      ]
     },
     {
-     "headline": "Brent settled at $91.63 and WTI at $83.15 on Dec 4 after a 3.3M-barrel US crude build and a sixth straight week of record US output",
-     "why": "Rising US supply is overriding Gulf risk, which puts the 2027 surplus case in charge of the oil price for now.",
+     "headline": "Speculative net long across 25 commodity futures cut 81% after 11 straight weeks of liquidation",
+     "why": "Positioning is now very light, which limits further forced selling but also means little buying support.",
      "sources": [
       {
-       "title": "Oil Monitor Weekly Summary",
-       "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-shipping"
-      },
-      {
-       "title": "Morning Highlights: Brent heads for near 5% weekly drop",
-       "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-heads-for-near-5-weekly-drop-as-surplus-talk-outweighs-fresh-irgc-mine-cl"
+       "title": "Saxo Bank: Commodities weekly - Mounting headwinds test resilience as year-end approaches",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026"
       }
      ]
     },
     {
-     "headline": "OPEC+ deferred its 2027 quota decision to its June 6, 2027 meeting",
-     "why": "With no new quota path until mid-year, the group has no near-term lever to defend prices against the surplus forecasts.",
+     "headline": "Silver up 7.7% on the week; gold spikes above $3,700 then reverses lower on Friday",
+     "why": "Metals are volatile around rate-hike expectations, and the failed gold spike suggests buyers are not holding gains.",
      "sources": [
       {
-       "title": "Oil Monitor Weekly Summary",
-       "url": "https://unbiasednews.substack.com/p/oil-monitor-weekly-summary-shipping"
+       "title": "Saxo Bank: Commodities weekly - Mounting headwinds test resilience as year-end approaches",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026"
+      },
+      {
+       "title": "Upstox: Crude oil prices drop below $92/bbl; COMEX gold rallies, silver surges",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/"
+      }
+     ]
+    },
+    {
+     "headline": "OPEC+ keeps Q1 2027 output targets unchanged",
+     "why": "No new supply cut or increase leaves oil to trade on inventories and demand, with analysts tying a move toward $70-75 to a Strait of Hormuz reopening.",
+     "sources": [
+      {
+       "title": "Newsquawk: Week in Focus, December 7-11th 2026",
+       "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+      },
+      {
+       "title": "Saxo Bank: Commodities weekly - Mounting headwinds test resilience as year-end approaches",
+       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-mounting-headwinds-test-resilience-as-year-end-approaches-04122026"
       }
      ]
     }
@@ -179,49 +189,41 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closed Friday at 7,297.07 (-1.47%), erasing the week's gains and sitting 6.67% below its Oct 6 record close of 7,818.93",
-     "why": "The index gave back a full week in one session, so Thursday's close near 7,406 is now the level bulls need to reclaim.",
+     "headline": "S&P 500 closes December 2 at 7,401.26; futures slip below the 20-day average at 7,374.96",
+     "why": "Losing the 20-day average shifts the short-term bias down; the 20-day range is support 6,910.39 and resistance 7,688.62.",
      "sources": [
       {
-       "title": "Stock Market Close December 4, 2026",
-       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
-      },
-      {
-       "title": "Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
+       "title": "JournalArta: S&P 500 risks break below 7,375 as US futures fall 0.7%",
+       "url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
       }
      ]
     },
     {
-     "headline": "Nasdaq Composite fell 2.37% to 24,186.78 while the Dow fell 0.77% to 50,760.79, holding above 50,000 after its seven-session winning streak ended Thursday",
-     "why": "The damage was concentrated in AI and semiconductor stocks, so the 50,000 Dow level is the structure that held.",
+     "headline": "S&P 500 sits well below its one-year high of 7,818.93 (October 6); Nasdaq more than 13% off its peak",
+     "why": "The index has not reclaimed the 7,688.62 resistance, so the October high remains the level that would confirm a recovery.",
      "sources": [
       {
-       "title": "Stock Market Close December 4, 2026",
-       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+       "title": "JournalArta: S&P 500 risks break below 7,375 as US futures fall 0.7%",
+       "url": "https://journalarta.com/en/2026/12/03/sp-500-risks-break-below-7375-as-us-futures-fall-0-7-ahead-of-open/"
       },
       {
-       "title": "US stock market weekly recap, 4 December 2026",
-       "url": "https://www.openbookanalytics.com/news/insights/us-stock-market-weekly-recap-2026-12-04"
+       "title": "Techmeme front page, Dec 8 2026",
+       "url": "https://www.techmeme.com/m/?nab=05we9k"
       }
      ]
     },
     {
-     "headline": "The 10-year Treasury yield closed at 5.02% and the 30-year at 5.38% while the VIX rose to 21.7",
-     "why": "A 5% 10-year is the ceiling equities have been trading under, and a VIX above 20 says hedging demand is building into Fed week.",
+     "headline": "Nasdaq 100 stalls near 27,700; EUR/USD holds near $1.07 support",
+     "why": "A hot CPI could break EUR/USD toward $1.04 and keep the Nasdaq 100 capped, so those two levels frame the week's risk.",
      "sources": [
       {
-       "title": "Markets on December 4, 2026",
-       "url": "https://globicus.com/daily-markets-2026-12-04/"
-      },
-      {
-       "title": "Stock Market Close December 4, 2026",
-       "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+       "title": "CMC Markets: The Week Ahead - Fed meeting, US CPI, Broadcom earnings",
+       "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-07T06:13:20Z"
+ "published_utc": "2026-12-08T06:08:30Z"
 }
