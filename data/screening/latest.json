@@ -2,7 +2,7 @@
  "schema": 1,
  "provider": "halalterminal",
  "methodology": "AAOIFI SS21",
- "screened_utc": "2026-09-29T16:35:45Z",
+ "screened_utc": "2026-12-08T02:01:05Z",
  "stale_after_days": 100,
  "site_note": "Screening is an automated indication from public filings against AAOIFI Shariah Standard 21 — not a religious ruling. — means no verdict: the row is not a company, or no current screen exists. Verify before acting.",
  "crypto_note": "Crypto rows: qualitative screen by أكاديمية البيتكوين العربية (BtcAcademy) — their own team ijtihad, judged on each project's services; not AAOIFI, not a fatwa. Verdicts are quoted as published (videos 2022–2026) and are not re-checked by us. Verify before acting.",
@@ -15,55 +15,14 @@
    "severity": "religious",
    "text": "Compliance verdict derived from automated screening of public financial filings — not a fatwa or scholarly attestation. Cached verdicts may go stale as issuers refile; consult a qualified scholar for personal religious decisions.",
    "url": "https://halalterminal.com/legal/disclaimer#no-shariah-certification"
-  },
-  {
-   "id": "market_data",
-   "version": "2026-05-12",
-   "lang": "en",
-   "severity": "data",
-   "text": "Market data is delayed and sourced from third-party providers. Provided for informational purposes only — not investment, tax, or legal advice, and not a recommendation to buy or sell.",
-   "url": "https://halalterminal.com/legal/disclaimer#no-investment-advice"
-  },
-  {
-   "id": "purification",
-   "version": "2026-05-12",
-   "lang": "en",
-   "severity": "religious",
-   "text": "Purification figures estimate the non-permissible portion of dividend income under the chosen methodology. Donate as sadaqah without claiming reward; consult a qualified scholar on eligible recipients and on whether capital gains also require purification.",
-   "url": "https://halalterminal.com/legal/disclaimer#purification"
-  },
-  {
-   "id": "zakat",
-   "version": "2026-05-12",
-   "lang": "en",
-   "severity": "religious",
-   "text": "Simplified zakat estimate at 2.5% on stock market value using current gold nisab. Excludes silver-nisab alternative (preferred in some madhabs), the hawl (lunar-year) requirement, business-inventory rules, and liability deductions — consult a qualified scholar for your full situation.",
-   "url": "https://halalterminal.com/legal/disclaimer#zakat"
-  },
-  {
-   "id": "etf_lookthrough",
-   "version": "2026-05-12",
-   "lang": "en",
-   "severity": "data",
-   "text": "ETF compliance is reported as a disposition (scholar_certified / contested / data_quality_flag / unrated), not a binary verdict. Holdings reflect the last issuer or regulatory filing; intra-period rebalances and cash-sleeve treatment may differ across methodologies.",
-   "url": "https://halalterminal.com/legal/disclaimer#etf-look-through"
-  },
-  {
-   "id": "educational",
-   "version": "2026-05-12",
-   "lang": "en",
-   "severity": "religious",
-   "text": "General Islamic finance education curated across multiple Sunni schools — not a fatwa, scholarly attestation, or personal religious ruling.",
-   "url": "https://halalterminal.com/legal/disclaimer#no-shariah-certification"
   }
  ],
  "pass": {
   "kind": "full",
   "rows_screened": 24,
-  "requests": 0,
-  "tokens": 0,
-  "from_cache": true,
-  "keep_stamp": true
+  "requests": 2,
+  "tokens": 15,
+  "from_cache": false
  },
  "rows": {
   "gold": {
@@ -146,11 +105,11 @@
   "amd": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 0.5,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 1.0,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "AMD",
-   "provider_checked_at": "2026-08-31T12:49:37.867732+00:00",
+   "provider_checked_at": "2026-12-02T22:05:07.913394+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -159,16 +118,16 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.5
+   "provider_purification_rate": 0.97
   },
   "aapl": {
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 0.8,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "AAPL",
-   "provider_checked_at": "2026-09-04T22:15:15.603504+00:00",
+   "provider_checked_at": "2026-12-04T23:20:02.939653+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -177,16 +136,16 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.8
+   "provider_purification_rate": 0.78
   },
   "googl": {
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.1,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "GOOGL",
-   "provider_checked_at": "2026-08-31T15:27:12.486762+00:00",
+   "provider_checked_at": "2026-12-03T18:37:47.981889+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -201,10 +160,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.0,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "MSFT",
-   "provider_checked_at": "2026-09-04T22:15:15.543767+00:00",
+   "provider_checked_at": "2026-12-01T19:39:47.422965+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -219,10 +178,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.8,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "TSLA",
-   "provider_checked_at": "2026-09-04T19:28:08.460193+00:00",
+   "provider_checked_at": "2026-12-01T05:40:41.522652+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -237,10 +196,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.1,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "NVDA",
-   "provider_checked_at": "2026-09-04T22:15:15.604607+00:00",
+   "provider_checked_at": "2026-12-08T02:01:06.602849+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -254,11 +213,11 @@
   "qcom": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 1.1,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 1.0,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "QCOM",
-   "provider_checked_at": "2026-08-31T14:12:34.835521+00:00",
+   "provider_checked_at": "2026-12-01T05:41:29.338573+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -267,16 +226,16 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 1.11
+   "provider_purification_rate": 0.98
   },
   "lly": {
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 0.2,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "LLY",
-   "provider_checked_at": "2026-08-31T13:27:34.195382+00:00",
+   "provider_checked_at": "2026-12-08T02:01:08.946001+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -291,10 +250,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 0.6,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "AMZN",
-   "provider_checked_at": "2026-08-31T14:55:25.597889+00:00",
+   "provider_checked_at": "2026-12-07T16:02:19.184120+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -309,10 +268,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.1,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "META",
-   "provider_checked_at": "2026-08-31T17:14:14.723812+00:00",
+   "provider_checked_at": "2026-12-04T09:46:25.742973+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -326,29 +285,11 @@
   "spcx": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 3.7,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 4.8,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "SPCX",
-   "provider_checked_at": "2026-09-01T05:22:25.580581+00:00",
-   "provider_status": null,
-   "methodologies": {
-    "aaoifi": true,
-    "djim": true,
-    "ftse": false,
-    "msci": false,
-    "sp": true
-   },
-   "provider_purification_rate": 3.72
-  },
-  "asml": {
-   "verdict": "Purify",
-   "reason": null,
-   "purification_pct": 0.5,
-   "screened_utc": "2026-09-29T16:34:34Z",
-   "static": false,
-   "provider_symbol": "ASML",
-   "provider_checked_at": "2026-09-28T20:57:00.645339+00:00",
+   "provider_checked_at": "2026-12-07T16:02:37.024658+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -357,16 +298,34 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.52
+   "provider_purification_rate": 4.83
+  },
+  "asml": {
+   "verdict": "Purify",
+   "reason": null,
+   "purification_pct": 0.5,
+   "screened_utc": "2026-12-08T02:01:05Z",
+   "static": false,
+   "provider_symbol": "ASML",
+   "provider_checked_at": "2026-12-06T07:00:31.238566+00:00",
+   "provider_status": null,
+   "methodologies": {
+    "aaoifi": true,
+    "djim": true,
+    "ftse": true,
+    "msci": true,
+    "sp": true
+   },
+   "provider_purification_rate": 0.46
   },
   "scco": {
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 1.5,
-   "screened_utc": "2026-09-29T16:34:34Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "SCCO",
-   "provider_checked_at": "2026-09-29T13:15:10.537293+00:00",
+   "provider_checked_at": "2026-12-01T23:29:33.959272+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -380,11 +339,11 @@
   "ccj": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 0.8,
-   "screened_utc": "2026-09-29T16:34:34Z",
+   "purification_pct": 1.0,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "CCJ",
-   "provider_checked_at": "2026-09-28T15:57:16.465937+00:00",
+   "provider_checked_at": "2026-12-08T02:01:11.372015+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -393,7 +352,7 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.83
+   "provider_purification_rate": 0.95
   },
   "iswd": {
    "verdict": "Halal",
@@ -541,11 +500,11 @@
   "aramco": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 0.5,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 0.4,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "2222.SR",
-   "provider_checked_at": "2026-08-31T18:24:25.729370+00:00",
+   "provider_checked_at": "2026-12-01T23:25:09.063670+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -554,16 +513,16 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.48
+   "provider_purification_rate": 0.43
   },
   "bp": {
    "verdict": "Not permissible",
    "reason": null,
    "purification_pct": null,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "BP",
-   "provider_checked_at": "2026-09-07T01:01:23.699619+00:00",
+   "provider_checked_at": "2026-12-04T23:21:58.983913+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": false,
@@ -576,11 +535,11 @@
   "shel": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 0.6,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 0.7,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "SHEL",
-   "provider_checked_at": "2026-09-04T16:35:37.449080+00:00",
+   "provider_checked_at": "2026-12-04T23:20:00.176843+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -589,16 +548,16 @@
     "msci": true,
     "sp": false
    },
-   "provider_purification_rate": 0.6
+   "provider_purification_rate": 0.73
   },
   "tte": {
    "verdict": "Not permissible",
    "reason": null,
    "purification_pct": null,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "TTE",
-   "provider_checked_at": "2026-09-01T13:19:46.673767+00:00",
+   "provider_checked_at": "2026-12-05T23:17:10.698674+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": false,
@@ -609,30 +568,31 @@
    }
   },
   "xom": {
-   "verdict": null,
-   "reason": "insufficient_data",
-   "purification_pct": null,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "verdict": "Purify",
+   "reason": null,
+   "purification_pct": 0.2,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "XOM",
-   "provider_checked_at": "2026-09-06T19:59:55.914281+00:00",
+   "provider_checked_at": "2026-12-01T19:39:59.179773+00:00",
    "provider_status": null,
    "methodologies": {
-    "aaoifi": null,
-    "djim": null,
-    "ftse": null,
-    "msci": null,
-    "sp": null
-   }
+    "aaoifi": true,
+    "djim": true,
+    "ftse": true,
+    "msci": true,
+    "sp": true
+   },
+   "provider_purification_rate": 0.18
   },
   "cvx": {
    "verdict": "Halal",
    "reason": null,
    "purification_pct": null,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "CVX",
-   "provider_checked_at": "2026-09-05T02:16:32.177618+00:00",
+   "provider_checked_at": "2026-12-01T19:40:05.414257+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -647,10 +607,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 0.4,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "SLB",
-   "provider_checked_at": "2026-09-02T06:50:15.313860+00:00",
+   "provider_checked_at": "2026-12-07T04:08:44.128978+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -665,10 +625,10 @@
    "verdict": "Purify",
    "reason": null,
    "purification_pct": 0.4,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "HAL",
-   "provider_checked_at": "2026-09-02T04:55:21.687485+00:00",
+   "provider_checked_at": "2026-12-07T04:04:15.245233+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -682,11 +642,11 @@
   "wfrd": {
    "verdict": "Purify",
    "reason": null,
-   "purification_pct": 0.4,
-   "screened_utc": "2026-09-07T01:01:31Z",
+   "purification_pct": 0.7,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "WFRD",
-   "provider_checked_at": "2026-09-07T01:01:27.017667+00:00",
+   "provider_checked_at": "2026-12-02T23:22:17.265316+00:00",
    "provider_status": null,
    "methodologies": {
     "aaoifi": true,
@@ -695,25 +655,24 @@
     "msci": true,
     "sp": true
    },
-   "provider_purification_rate": 0.43
+   "provider_purification_rate": 0.69
   },
   "bkr": {
-   "verdict": "Purify",
+   "verdict": "Not permissible",
    "reason": null,
-   "purification_pct": 0.2,
-   "screened_utc": "2026-09-29T16:34:34Z",
+   "purification_pct": null,
+   "screened_utc": "2026-12-08T02:01:05Z",
    "static": false,
    "provider_symbol": "BKR",
-   "provider_checked_at": "2026-09-27T14:22:55.689012+00:00",
+   "provider_checked_at": "2026-12-07T04:00:24.310353+00:00",
    "provider_status": null,
    "methodologies": {
-    "aaoifi": true,
+    "aaoifi": false,
     "djim": false,
     "ftse": true,
     "msci": true,
     "sp": false
-   },
-   "provider_purification_rate": 0.24
+   }
   }
  }
 }
