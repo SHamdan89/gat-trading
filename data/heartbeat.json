@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "run_utc": "2026-12-10T07:01:28Z",
- "fetch_utc": "2026-12-10T07:01:28Z",
- "payload_sha256": "515023e9df2a6af86d1656fd7067aa8f91f09a417046debdd6951a3f95978621",
+ "run_utc": "2026-12-10T08:01:14Z",
+ "fetch_utc": "2026-12-10T08:01:14Z",
+ "payload_sha256": "86d0bfa819708c54f32ca54b6b0ce0977b010f11a48d493fbea1a9f4fe71be96",
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-10T06:59:55Z",
+   "stamp": "2026-12-10T07:59:51Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
@@ -23,7 +23,7 @@
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-10T07:01:03Z",
+   "stamp": "2026-12-10T08:01:01Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
@@ -32,7 +32,13 @@
  "assets": 49,
  "feed_errors": 0,
  "pull_rc": 0,
- "status": "ok",
- "alarms": [],
+ "status": "ALARM",
+ "alarms": [
+  {
+   "alarm": "upstream_frozen",
+   "provider": "gold-api",
+   "detail": "gold-api should update continuously but its stamp has not advanced since the previous run (2026-12-10T06:58:11Z)"
+  }
+ ],
  "note": "Emitted by every run, including failed ones. status ok means this run saw the feed advance; ALARM means it did not, and the prices on the page may be older than they look."
 }
