@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "run_utc": "2026-12-10T15:01:35Z",
- "fetch_utc": "2026-12-10T15:01:34Z",
- "payload_sha256": "fd5e8263b40000e19717f1e9b499009c9ab700706fd438db0c99d2eb124dd013",
+ "run_utc": "2026-12-10T16:01:32Z",
+ "fetch_utc": "2026-12-10T16:01:32Z",
+ "payload_sha256": "380f4f50b242fd98392037e98dc2a834ed34d7ab47b6c1043c8e651ed9544577",
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-10T14:59:51Z",
+   "stamp": "2026-12-10T15:59:52Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
@@ -16,29 +16,23 @@
    "unparsed": 0,
    "expected_live": false
   },
+  "gold-api": {
+   "stamp": "2026-12-10T15:59:55Z",
+   "observations": 1,
+   "unparsed": 0,
+   "expected_live": true
+  },
   "yahoo": {
-   "stamp": "2026-12-10T15:01:29Z",
+   "stamp": "2026-12-10T16:01:27Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
   }
  },
  "assets": 49,
- "feed_errors": 1,
+ "feed_errors": 0,
  "pull_rc": 0,
- "status": "ALARM",
- "alarms": [
-  {
-   "alarm": "row_withheld",
-   "asset": "copper",
-   "last_good_utc": "2026-12-10T14:00:50Z",
-   "detail": "copper is published as a dash - no fresh price this run (Copper (spot) (HG): GET failed after 3 tries: api.gold-api.com (<urlopen error [Errno 8] nodename nor servname provided, or not known>)); last good 2026-12-10T14:00:50Z"
-  },
-  {
-   "alarm": "upstream_missing",
-   "provider": "gold-api",
-   "detail": "gold-api reported a stamp last run (2026-12-10T06:58:11Z) and none this run"
-  }
- ],
+ "status": "ok",
+ "alarms": [],
  "note": "Emitted by every run, including failed ones. status ok means this run saw the feed advance; ALARM means it did not, and the prices on the page may be older than they look."
 }
