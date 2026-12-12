@@ -1,32 +1,38 @@
 {
- "date": "2026-12-11",
- "generated_utc": "2026-12-11T05:00:00Z",
+ "date": "2026-12-12",
+ "generated_utc": "2026-12-12T03:30:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "OpenAI's annualized revenue stalls near $50B, about 20% under its internal Q4 target, per WSJ report",
-     "why": "The AI buildout is financed on the assumption that the biggest model lab keeps growing fast, so a flat two months hit chip, cloud and data-center stocks that depend on its compute contracts.",
+     "headline": "Broadcom's AI chip revenue rises 245% to $22.3B and next quarter is guided higher",
+     "why": "Demand for custom AI silicon is still accelerating, yet the stock remains more than a third below its June record, so the market is questioning how long the spending lasts, not whether it exists.",
      "sources": [
       {
-       "title": "OpenAI revenue growth plateaus, report says",
-       "url": "https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/"
+       "title": "Broadcom forecasts $38.7B quarter as AI chip revenue more than triples",
+       "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
       }
      ]
     },
     {
-     "headline": "Nvidia files late-report notice for its October quarter and says past internal-control sign-offs should no longer be relied upon",
-     "why": "The largest AI chip supplier now carries a reporting-integrity question, with a five-day filing extension and possible limits on its capital-raising access if it slips again.",
+     "headline": "A paused data-center build over financing difficulties helps drive a broad tech sell-off on Dec 10",
+     "why": "Higher rates make debt-funded AI buildouts costlier, so financing, rather than chip demand, is now the weak link in the AI trade.",
      "sources": [
       {
-       "title": "Nvidia delays its 10-Q and says past internal-control sign-offs should no longer be relied upon",
-       "url": "https://247wallst.com/investing/2026/12/05/nvidia-delays-its-10-q-and-says-past-internal-control-sign-offs-should-no-longer-be-relied-upon/"
-      },
+       "title": "Dow sinks over 1,200 points as AI trade unravels, rate hike concerns hurt sentiment",
+       "url": "https://stocktwits.com/news-articles/markets/equity/dow-sinks-over-1-200-points-as-ai-trade-unravels-rate-hike-concerns-hurt-sentiment-musk-says-debt-crisis-already-here/cN5NJMnR9Ub"
+      }
+     ]
+    },
+    {
+     "headline": "US export rule requires licenses for advanced AI chips bound for data centers serving China-based companies",
+     "why": "It closes the remote-access route around chip export limits, and existing operators have until Feb 17, 2027 to get authorization, which adds compliance cost and uncertainty for cloud and chip suppliers.",
+     "sources": [
       {
-       "title": "Five days to file: why Nvidia's late 10-Q is weighing on the stock",
-       "url": "https://investinglive.com/education/five-days-to-file-why-nvidia-s-late-10-q-is-weighing-on-the-stock/"
+       "title": "US expands advanced computing export controls to address remote access and diversion risks",
+       "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/12/us-expands-advanced-computing-export-controls-to-address-remote-access-and-diversion-risks"
       }
      ]
     }
@@ -36,12 +42,32 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin slips about 3% to roughly $49,400 after the Fed hike; ether near $1,470",
-     "why": "Tightening is now a headwind for crypto, with $48,000 the support traders are watching and the next inflation print the near-term test, even as some analysts argue last week's low was the cycle bottom.",
+     "headline": "Bitcoin falls from nearly $60,000 to just over $40,000 intraday between Dec 1 and Dec 5",
+     "why": "The trigger was a report that unreleased AI models may have found a possible weakness in the cryptography securing major chains, so the risk is security perception rather than a confirmed break; spot volume on Dec 3 topped $34B, about four times the November average.",
      "sources": [
       {
-       "title": "Bitcoin, ether walk back gains as Fed raises rates",
-       "url": "https://theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+       "title": "Crypto Long & Short: Crypto had a head start on last week's security scare",
+       "url": "https://www.coindesk.com/coindesk-indices/2026/12/09/crypto-long-and-short-crypto-had-a-head-start-on-last-week-s-security-scare"
+      }
+     ]
+    },
+    {
+     "headline": "Spot bitcoin ETFs take in $768M through Thursday while bitcoin slips back below $46,500 on Friday",
+     "why": "Fund flows are on track to end a six-week outflow streak, but price is not confirming the demand.",
+     "sources": [
+      {
+       "title": "Cryptocurrencies Price Prediction: Ethereum, Algorand & Bitcoin - American Wrap 11 December",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-algorand-bitcoin-american-wrap-11-december-202612111758"
+      }
+     ]
+    },
+    {
+     "headline": "Corporate bitcoin holders split: one firm sells its remaining coins while another buys 667.85 BTC near $44,920",
+     "why": "Balance-sheet stress at treasury companies is showing up as forced selling in some names and dip-buying in others, a source of volatility in both directions.",
+     "sources": [
+      {
+       "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
+       "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
       }
      ]
     }
@@ -51,36 +77,40 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises the policy rate 25 bps to 4.00%-4.25% in a unanimous 12-0 vote",
-     "why": "The central bank is tightening into weak hiring because inflation is the bigger problem, and projections point to more hikes in 2027, which keeps pressure on long-duration assets.",
+     "headline": "The Fed raises its target range a quarter point to 4%-4.25%, its second hike of 2026",
+     "why": "The median projection puts the policy rate at 4.6% at the end of 2027 with 2026 PCE inflation at 3.7%, so markets should plan for higher-for-longer rates, not cuts.",
      "sources": [
       {
-       "title": "Federal Reserve issues FOMC statement, December 9, 2026",
-       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-      }
-     ]
-    },
-    {
-     "headline": "US payrolls unexpectedly fall by 6,000 in November while unemployment dips to 4.0%",
-     "why": "The drop in unemployment came from people leaving the labor force, so the report muddies the case for how far the Fed can keep hiking.",
-     "sources": [
-      {
-       "title": "US economy unexpectedly shed 6,000 jobs in November",
-       "url": "https://foxbusiness.com/economy/us-jobs-report-november-2026"
+       "title": "Transcript of the Chair's Press Conference, December 9, 2026",
+       "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
       },
       {
-       "title": "US economy unexpectedly loses 6,000 jobs in November as unemployment rate falls to 4.0%",
-       "url": "https://stockanalysis.com/news/us-jobs-report-november-2026/"
+       "title": "December Fed Meeting: Updates and Commentary",
+       "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
       }
      ]
     },
     {
-     "headline": "October PCE inflation accelerates to 3.8% a year from 3.6%",
-     "why": "The Fed's preferred gauge is nearly two points above target and rising, which is the stated reason the committee is hiking despite the soft jobs data.",
+     "headline": "US payrolls fall by 6,000 in November while unemployment slips to about 4%",
+     "why": "A falling job count alongside a shrinking labor force lets the Fed keep tightening on inflation without an obvious labor-market brake.",
      "sources": [
       {
-       "title": "Federal Reserve expected to raise interest rates, ratcheting up inflation fight",
-       "url": "https://abc7news.com/story/federal-reserve-expected-raise-interest-rates-ratcheting-inflation-fight/20136517/"
+       "title": "December Fed Meeting: Updates and Commentary",
+       "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+      }
+     ]
+    },
+    {
+     "headline": "Five tankers at anchor are hit by projectiles off the UAE coast on Dec 4-6, then Gulf de-escalation hopes dominate by Friday",
+     "why": "Shipping-risk headlines and de-escalation expectations are swinging the oil risk premium within days, which feeds directly into inflation expectations.",
+     "sources": [
+      {
+       "title": "Oil price, week 50/2026: tankers hit off Fujairah, Brent under 90 dollars",
+       "url": "https://globaloilshock.com/en/news/oil-price-week-50-2026/"
+      },
+      {
+       "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes",
+       "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
       }
      ]
     }
@@ -90,26 +120,40 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold gains roughly 4-5% on the week to about $3,795 an ounce; silver up about 6% to $46.30",
-     "why": "Weak payrolls cut expectations of aggressive further hikes, and gold still faces resistance near $3,872, the 100-week average.",
+     "headline": "Crude drops more than 7% on the week: WTI settles at $77.20 and Brent at $84.77, the lowest since August",
+     "why": "De-escalation expectations, rising US inventories and a weaker China demand outlook removed the risk premium, which eases an inflation input just as the Fed tightens.",
      "sources": [
       {
-       "title": "Daily commodity report, 5 Dec 2026",
-       "url": "https://www.capitalstreetfx.com/market-analysis/daily-commodity-report-05-dec-2026/"
-      },
-      {
-       "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/"
+       "title": "CLOSING THE WEEK: Oil Prices Plunge on Iran Peace Hopes",
+       "url": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/"
       }
      ]
     },
     {
-     "headline": "Brent falls about 4% on the week to $91.63 as ample supply outweighs Gulf shipping risks",
-     "why": "Gulf exports have recovered above 80% of pre-war levels and US crude stocks rose a fourth straight week, so tanker attacks are not enough to lift prices on their own.",
+     "headline": "COMEX gold settles at $3,720.60 on Friday, down about 1% on the week and roughly 13% below a year ago",
+     "why": "Gold is falling alongside a hawkish Fed and a dollar up nearly 5% since September, so it is trading as a rates-and-dollar asset rather than a geopolitical hedge.",
      "sources": [
       {
-       "title": "Crude oil prices drop below $92/bbl; COMEX gold rallies 5% over the week",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-prices-drop-below-92-bbl-comex-gold-rallies-5-over-the-week-silver-also-surges-key-details/article-204530/"
+       "title": "Global Commodities Weekly Review: Oil Loses About 7% on the Week (Week of Dec 7, 2026)",
+       "url": "https://thelibraryestate.com/global-commodities-weekly-review-oil-loses-about-7-on-the-week-as-fridays-risk-premium-collapse-caps-a-surplus-driven-slide-week-of-dec-7-2026/"
+      },
+      {
+       "title": "Gold Price - Chart - Historical Data - News",
+       "url": "https://tradingeconomics.com/commodity/gold"
+      },
+      {
+       "title": "Transcript of the Chair's Press Conference, December 9, 2026",
+       "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+      }
+     ]
+    },
+    {
+     "headline": "Silver settles at $43.29, down 5.2% on the week, while copper slips about 2% to roughly $5.46 per pound",
+     "why": "Industrial-linked metals fell harder than gold, which fits a softer growth and demand read alongside rising rates.",
+     "sources": [
+      {
+       "title": "Global Commodities Weekly Review: Oil Loses About 7% on the Week (Week of Dec 7, 2026)",
+       "url": "https://thelibraryestate.com/global-commodities-weekly-review-oil-loses-about-7-on-the-week-as-fridays-risk-premium-collapse-caps-a-surplus-driven-slide-week-of-dec-7-2026/"
       }
      ]
     }
@@ -119,27 +163,45 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 finishes the week to Dec 4 flat at 7,297 after failing at the 200-day average and the 7,350-7,400 zone",
-     "why": "Thursday's 7,405.98 close is now first resistance, and a Friday drop of 1.47% led by chip stocks shows the recovery rally stalled at a level that previously capped it.",
+     "headline": "S&P 500 closes the week at 7,066.17, down 3.16%, after Thursday's 2.91% drop stopped above the 7,000 level",
+     "why": "7,000 is the level where options positioning and one widely followed framework both mark invalidation, and it held on a closing basis through Friday; a close below it would open the next support shelf.",
      "sources": [
       {
-       "title": "Weekly Market Outlook, December 7th, 2026",
-       "url": "https://alphacapitalgroup.uk/de/resources/weekly-market-outlook-december-7th-2026"
+       "title": "S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
+       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+      },
+      {
+       "title": "US Stock Pre-market Brief - Dec 11, 2026",
+       "url": "https://agentmarts.substack.com/p/us-stock-pre-market-brief-dec-11"
       }
      ]
     },
     {
-     "headline": "S&P 500 range holds between support at 6,910 and resistance at 7,619",
-     "why": "The November 20 low close of 6,910.39 is the line that would invalidate the recovery, with 6,755 the next level below and 7,774 above 7,619.",
+     "headline": "Semiconductor index jumps 4.24% Friday to 9,167.84 but remains 37% below its June 22 high",
+     "why": "A one-day bounce inside a deep drawdown is relief, not a structural reversal, until the index reclaims ground rather than just rebounding from the lows.",
      "sources": [
       {
-       "title": "S&P 500 ends the week flat after a 1.47% Friday drop, with 6,910 in focus",
-       "url": "https://journalarta.com/en/2026/12/05/sp-500-ends-the-week-flat-after-a-1-47-friday-drop-with-6910-in-focus/"
+       "title": "S&P 500 rises 0.28% to 7,066.17 Friday but posts 3.16% weekly loss",
+       "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin's range for the week runs from a weekend low near $40,800 to rebounds that stalled below $46,500 Friday",
+     "why": "The weekend low was about 16% below Friday's prior level near $48,500, and rebounds are failing in the mid-$40,000s, so that zone is where the recovery is currently being tested.",
+     "sources": [
+      {
+       "title": "Live updates: Bitcoin buoyed by hopes for quantum-resistant plan",
+       "url": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip"
+      },
+      {
+       "title": "Cryptocurrencies Price Prediction: Ethereum, Algorand & Bitcoin - American Wrap 11 December",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-ethereum-algorand-bitcoin-american-wrap-11-december-202612111758"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-11T06:13:50Z"
+ "published_utc": "2026-12-12T06:09:08Z"
 }
