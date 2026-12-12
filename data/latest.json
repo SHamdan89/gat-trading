@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-11T23:00:58Z",
+ "generated_utc": "2026-12-12T00:01:23Z",
  "date": "2026-12-12",
  "assets": [
   {
@@ -386,131 +386,131 @@
    "group": "Crypto",
    "id": "btc",
    "name": "Bitcoin",
-   "price_usd": 46775.81,
-   "price_native": 46775.81,
+   "price_usd": 46927.66,
+   "price_native": 46927.66,
    "currency": "USD",
    "source": "yahoo:BTC-USD",
-   "chg_24h": -0.2150728595514689,
-   "chg_7d": 8.734587195467334,
-   "chg_30d": -34.435290793810715,
-   "chg_ytd": -46.547324421732455
+   "chg_24h": 0.10886255035971579,
+   "chg_7d": 9.087576209781194,
+   "chg_30d": -34.22244571228331,
+   "chg_ytd": -46.373799072057906
   },
   {
    "group": "Crypto",
    "id": "eth",
    "name": "Ethereum",
-   "price_usd": 1445.77,
-   "price_native": 1445.77,
+   "price_usd": 1449.31,
+   "price_native": 1449.31,
    "currency": "USD",
    "source": "coingecko:ethereum",
-   "chg_24h": -0.23904,
-   "chg_7d": -5.984,
-   "chg_30d": -30.6244,
-   "chg_ytd": -51.321345528120055
+   "chg_24h": 0.06421,
+   "chg_7d": -3.6393,
+   "chg_30d": -30.1221,
+   "chg_ytd": -51.20215475999619
   },
   {
    "group": "Crypto",
    "id": "xrp",
    "name": "XRP",
-   "price_usd": 0.773496,
-   "price_native": 0.773496,
+   "price_usd": 0.774721,
+   "price_native": 0.774721,
    "currency": "USD",
    "source": "coingecko:ripple",
-   "chg_24h": -1.0635,
-   "chg_7d": -0.3138,
-   "chg_30d": -27.4537,
-   "chg_ytd": -57.97427757876539
+   "chg_24h": -0.71968,
+   "chg_7d": 0.5341,
+   "chg_30d": -27.0438,
+   "chg_ytd": -57.907720660609364
   },
   {
    "group": "Crypto",
    "id": "sol",
    "name": "Solana",
-   "price_usd": 57.16,
-   "price_native": 57.16,
+   "price_usd": 57.27,
+   "price_native": 57.27,
    "currency": "USD",
    "source": "coingecko:solana",
-   "chg_24h": -1.73471,
-   "chg_7d": -8.6841,
-   "chg_30d": -33.0818,
-   "chg_ytd": -54.09612265870434
+   "chg_24h": -1.19596,
+   "chg_7d": -5.7231,
+   "chg_30d": -32.3451,
+   "chg_ytd": -54.00778419636103
   },
   {
    "group": "Crypto",
    "id": "sui",
    "name": "Sui",
-   "price_usd": 0.576121,
-   "price_native": 0.576121,
+   "price_usd": 0.577629,
+   "price_native": 0.577629,
    "currency": "USD",
    "source": "coingecko:sui",
-   "chg_24h": 0.53041,
-   "chg_7d": -6.176,
-   "chg_30d": -31.2033,
-   "chg_ytd": -58.96398450307234
+   "chg_24h": 1.28137,
+   "chg_7d": -4.729,
+   "chg_30d": -30.8313,
+   "chg_ytd": -58.85657249870283
   },
   {
    "group": "Crypto",
    "id": "wld",
    "name": "Worldcoin",
-   "price_usd": 0.20202,
-   "price_native": 0.20202,
+   "price_usd": 0.202736,
+   "price_native": 0.202736,
    "currency": "USD",
    "source": "coingecko:worldcoin-wld",
-   "chg_24h": 1.19913,
-   "chg_7d": -7.0734,
-   "chg_30d": -36.2416,
-   "chg_ytd": -58.05300107191782
+   "chg_24h": 1.27535,
+   "chg_7d": -5.2197,
+   "chg_30d": -35.65,
+   "chg_ytd": -57.90433236964822
   },
   {
    "group": "Crypto",
    "id": "hype",
    "name": "Hyperliquid",
-   "price_usd": 59.98,
-   "price_native": 59.98,
+   "price_usd": 59.85,
+   "price_native": 59.85,
    "currency": "USD",
    "source": "coingecko:hyperliquid",
-   "chg_24h": -0.39288,
-   "chg_7d": -6.2167,
-   "chg_30d": -18.72,
-   "chg_ytd": 135.75182707044874
+   "chg_24h": -0.59114,
+   "chg_7d": -3.5366,
+   "chg_30d": -17.4225,
+   "chg_ytd": 135.24086112314703
   },
   {
    "group": "Crypto",
    "id": "doge",
    "name": "Dogecoin",
-   "price_usd": 0.04722844,
-   "price_native": 0.04722844,
+   "price_usd": 0.04731995,
+   "price_native": 0.04731995,
    "currency": "USD",
    "source": "coingecko:dogecoin",
-   "chg_24h": 0.38213,
-   "chg_7d": -12.3569,
-   "chg_30d": -31.3052,
-   "chg_ytd": -59.79533964406731
+   "chg_24h": 0.84678,
+   "chg_7d": -10.1844,
+   "chg_30d": -30.8919,
+   "chg_ytd": -59.717438945480374
   },
   {
    "group": "Crypto",
    "id": "wlfi",
    "name": "World Liberty Financial",
-   "price_usd": 0.00669094,
-   "price_native": 0.00669094,
+   "price_usd": 0.00670262,
+   "price_native": 0.00670262,
    "currency": "USD",
    "source": "coingecko:world-liberty-financial",
-   "chg_24h": -5.32417,
-   "chg_7d": -29.8466,
-   "chg_30d": -85.4933,
-   "chg_ytd": -95.33743096996578
+   "chg_24h": -2.58391,
+   "chg_7d": -28.3559,
+   "chg_30d": -85.7787,
+   "chg_ytd": -95.32929178380199
   },
   {
    "group": "Crypto",
    "id": "qnt",
    "name": "Quant",
-   "price_usd": 114.18,
-   "price_native": 114.18,
+   "price_usd": 114.15,
+   "price_native": 114.15,
    "currency": "USD",
    "source": "coingecko:quant-network",
-   "chg_24h": -0.80279,
-   "chg_7d": -10.2213,
-   "chg_30d": -36.3381,
-   "chg_ytd": 64.29148765498648
+   "chg_24h": -0.40384,
+   "chg_7d": -7.4124,
+   "chg_30d": -35.2664,
+   "chg_ytd": 64.2483212105159
   },
   {
    "group": "Oil & gas majors",
@@ -646,7 +646,7 @@
  "errors": [],
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-11T22:59:53Z",
+   "stamp": "2026-12-11T23:59:45Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
@@ -658,13 +658,13 @@
    "expected_live": false
   },
   "gold-api": {
-   "stamp": "2026-12-11T22:59:58Z",
+   "stamp": "2026-12-11T23:59:58Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-11T23:00:39Z",
+   "stamp": "2026-12-12T00:01:02Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
