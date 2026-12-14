@@ -1,28 +1,38 @@
 {
- "date": "2026-12-13",
- "generated_utc": "2026-12-13T06:10:00Z",
+ "date": "2026-12-14",
+ "generated_utc": "2026-12-14T06:08:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Report of an OpenAI revenue shortfall triggers a broad AI-chip selloff",
-     "why": "Chip and AI-infrastructure stocks (Nvidia, AMD and Broadcom each down roughly 8% on the day) are being priced as proxies for one customer's growth, so any stall in AI demand now hits the whole supply chain at once.",
+     "headline": "Nvidia misses its quarterly filing deadline and discloses failures in its financial controls",
+     "why": "A late mandatory filing plus admitted control failures at the sector's bellwether turns an AI-valuation worry into a governance one, and Nvidia fell 5.7% on the Monday after the disclosure.",
      "sources": [
       {
-       "title": "SiliconANGLE: Nvidia, OpenAI earnings revelations send tech stocks lower",
-       "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+       "title": "AI concerns drag US stocks lower ahead of Federal Reserve meeting (Malay Mail)",
+       "url": "https://www.malaymail.com/news/money/2026/12/08/ai-concerns-drag-us-stocks-lower-ahead-of-federal-reserve-meeting/246400"
       }
      ]
     },
     {
-     "headline": "Nvidia reportedly set to miss its deadline to file quarterly results with the SEC",
-     "why": "A late filing tied to a reported accounting probe adds governance risk to the sector's bellwether just as demand expectations are being questioned.",
+     "headline": "Bipartisan US lawmakers weigh a bill to tighten China's access to cutting-edge chips",
+     "why": "Fresh export-restriction risk hits chipmakers' China revenue at the same time as AI financing doubts, which is why leading chip and AI names pulled back together.",
      "sources": [
       {
-       "title": "SiliconANGLE: Nvidia, OpenAI earnings revelations send tech stocks lower",
-       "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+       "title": "AI concerns drag US stocks lower ahead of Federal Reserve meeting (Malay Mail)",
+       "url": "https://www.malaymail.com/news/money/2026/12/08/ai-concerns-drag-us-stocks-lower-ahead-of-federal-reserve-meeting/246400"
+      }
+     ]
+    },
+    {
+     "headline": "Broadcom lifts its fiscal 2027 AI revenue outlook to $125B from $115B, yet AI stocks sell off on financing worries",
+     "why": "Even a raised demand forecast could not offset concerns about how the AI build-out is funded under rising rates: Broadcom was the only one of eight tracked AI names to close higher on 10 December.",
+     "sources": [
+      {
+       "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day (FourWeekMBA)",
+       "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
       }
      ]
     }
@@ -32,22 +42,22 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin falls to about $42,000, its lowest since early 2024, with roughly $3.9B in liquidations",
-     "why": "A forced-selling cascade after November's roughly 23% drop shows leverage is still being flushed, so the market has not yet shown a stable floor.",
+     "headline": "Bitcoin reverses from about $51,000 and drops to roughly $49,400 after the Fed raises rates",
+     "why": "The hike and a signal of more to come removed the rate-cut tailwind crypto bulls were counting on; analysts flag $48,000 as support, with a break risking a move toward $38,800.",
      "sources": [
       {
-       "title": "Incrypted: weekly digest on the bitcoin crash",
-       "url": "https://incrypted.com/en/weekly-quantum-threat-another-bitcoin-crash-wlfi-issues-and-new-challenges-for-nvidia/"
+       "title": "Bitcoin, ether walk back gains as Fed raises rates (The Block)",
+       "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
       }
      ]
     },
     {
-     "headline": "Spot bitcoin ETFs post a $715.6M single-day outflow, the largest since late May",
-     "why": "Institutional money is leaving alongside leveraged traders (about $6.2B out of bitcoin ETFs in November, $1.5B out of ether ETFs), removing the steady bid that cushioned earlier dips.",
+     "headline": "Bitcoin has nine straight red weekly candles; a weekly close below $46,400 would set a record tenth",
+     "why": "The streak's drawdown is already the worst of comparable streaks at about 43%, so Sunday's weekly close is the structural test of whether the late-week bounce is a floor.",
      "sources": [
       {
-       "title": "Incrypted: weekly digest on the bitcoin crash",
-       "url": "https://incrypted.com/en/weekly-quantum-threat-another-bitcoin-crash-wlfi-issues-and-new-challenges-for-nvidia/"
+       "title": "Bitcoin loses $50K as hawkish Fed meeting weighs on stock futures (Cointelegraph)",
+       "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures"
       }
      ]
     }
@@ -57,36 +67,36 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises rates 25bp to 4.00%-4.25% in a unanimous 12-0 vote",
-     "why": "It is the second hike of 2026 and projections point to more tightening in 2027, so the policy path is still tightening, not easing.",
+     "headline": "Fed raises its target range 25bp to 4.00%-4.25% in a unanimous vote, with more hikes projected for 2027",
+     "why": "Nine of 18 officials see two more hikes next year and eight see three, so the policy path is now tightening, not on hold, and the Fed does not expect inflation at 2% until 2029.",
      "sources": [
       {
-       "title": "Federal Reserve: FOMC statement, December 9, 2026",
-       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+       "title": "December 2026 FOMC meeting (KPMG)",
+       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
       },
       {
-       "title": "Benzinga: Fed raises rates to 4%-4.25%",
-       "url": "https://www.benzinga.com/node/64009838"
+       "title": "Stubborn inflation points to a second Fed hike this year (AP via Advisor.ca)",
+       "url": "https://www.advisor.ca/economy/economic-indicators/stubborn-inflation-points-to-a-second-fed-hike-this-year/"
       }
      ]
     },
     {
-     "headline": "US employers reportedly cut 6,000 jobs in November versus a forecast gain of 90,000",
-     "why": "A negative payrolls print alongside a rate hike raises the odds the Fed is tightening into a weakening labor market.",
+     "headline": "November CPI: 3.7% year on year, core 2.9%, with headline prices down 0.1% on the month",
+     "why": "The monthly decline is a first sign the October surge is fading, but a 3.7% annual rate leaves the Fed's hiking bias intact.",
      "sources": [
       {
-       "title": "Benzinga: Fed raises rates to 4%-4.25%",
-       "url": "https://www.benzinga.com/node/64009838"
+       "title": "Consumer Price Index news release (US Bureau of Labor Statistics)",
+       "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
       }
      ]
     },
     {
-     "headline": "Oil drops nearly 5% to its lowest since August after a US House vote to curb the Iran conflict and a change of government in Israel",
-     "why": "Easing Middle East risk removed a supply-disruption premium, and lower energy costs ease some of the inflation pressure the Fed is fighting.",
+     "headline": "Tanker attacks around the Strait of Hormuz and Fujairah continue to divert shipping",
+     "why": "Shippers avoiding a key Gulf export port and thin US military support keep a supply-risk premium in crude even as forecasters expect a fourth-quarter surplus.",
      "sources": [
       {
-       "title": "Kitco / Reuters: Gold rises on softer oil and yields, set for weekly loss",
-       "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
+       "title": "Brent crude rises 0.5% on December 10 after tanker attacks (Nation Thailand)",
+       "url": "https://www.nationthailand.com/news/world/40074501"
       }
      ]
     }
@@ -96,36 +106,32 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "WTI crude settles at $81.58, down 8% on the week to its lowest close since August 7",
-     "why": "A sixth weekly decline in seven weeks suggests supply-glut and demand worries now outweigh disruption risk.",
+     "headline": "WTI settles at $81.58 on Friday, down 8% on the week",
+     "why": "A 5.8% one-day drop shows the market leaning toward the surplus narrative over Gulf disruption risk, which helps ease the inflation pressure central banks are fighting.",
      "sources": [
       {
-       "title": "Finviz: Tech helps S&P 500, Nasdaq finish the week strong",
+       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
        "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
       }
      ]
     },
     {
-     "headline": "Gold dips to $3,641, its lowest since December 4, then rebounds toward $3,738 for a weekly loss of about 1.4%",
-     "why": "Rate-hike expectations pushed gold through a technical support level, and the bounce came only because oil and Treasury yields fell, so the move is rate-driven rather than a change in safe-haven demand.",
+     "headline": "Brent closes at $90.18 on 10 December after a two-week low the day before; US crude stocks rise 2.4M barrels",
+     "why": "A bigger-than-expected inventory build and IEA, JPMorgan and HSBC surplus forecasts cap rallies, while shipping attacks keep $90 from breaking down.",
      "sources": [
       {
-       "title": "Kitco / Reuters: Gold rises on softer oil and yields, set for weekly loss",
-       "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/gold-rises-softer-oil-and-yields-set-weekly-loss-fed-rate-hike-bets"
-      },
-      {
-       "title": "Saxo: Commodities weekly",
-       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+       "title": "Brent crude rises 0.5% on December 10 after tanker attacks (Nation Thailand)",
+       "url": "https://www.nationthailand.com/news/world/40074501"
       }
      ]
     },
     {
-     "headline": "Diesel and European gas slide: London gasoil at a five-month low, European gas down 12% on the week",
-     "why": "Falling fuel prices, if they hold, would ease the cost pressure that has driven inflation through much of 2026.",
+     "headline": "Gold ends the week at $3,722.20, down 1.1%, as rate-hike expectations offset softer oil and yields",
+     "why": "Gold is trading as a rates asset: higher expected policy rates are outweighing safe-haven demand, so Treasury yields are the driver to watch.",
      "sources": [
       {
-       "title": "Saxo: Commodities weekly",
-       "url": "https://www.home.saxo/content/articles/commodities/commodities-weekly-hawkish-fed-thinning-liquidity-and-the-search-for-peak-dollar-11122026"
+       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
+       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
       }
      ]
     }
@@ -135,35 +141,25 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 loses 7,259 (38.2% retracement) and 7,237 swing support, closing below its 100-hour average near 7,294",
-     "why": "Former support at 7,259 and 7,237 now acts as resistance, so sellers keep control until the index reclaims those levels.",
+     "headline": "S&P 500 falls 2.91% on 10 December, then rebounds Friday but logs a second straight weekly loss",
+     "why": "Back-to-back weekly losses with a sharp Thursday break show sellers in control of the trend; the Friday bounce was led by the Nasdaq while the Dow faded late.",
      "sources": [
       {
-       "title": "investingLive: Broader stock indices continue their run lower",
-       "url": "https://investinglive.com/stocks/broader-stock-indices-continue-their-run-lower-what-is-needed-to-give-the-buyers-some-control-back/"
-      }
-     ]
-    },
-    {
-     "headline": "Nasdaq Composite drops below its 24,199-24,425 swing area; 23,989 is now the first ceiling",
-     "why": "The index needs to clear 23,989, then 24,425, to show buyers are back; the 200-hour average near 24,853 is the next target above that.",
-     "sources": [
-      {
-       "title": "investingLive: Broader stock indices continue their run lower",
-       "url": "https://investinglive.com/stocks/broader-stock-indices-continue-their-run-lower-what-is-needed-to-give-the-buyers-some-control-back/"
-      }
-     ]
-    },
-    {
-     "headline": "S&P 500 and Dow log a second straight weekly loss, the second-worst week of 2026, with a Friday tech bounce",
-     "why": "A Friday rebound after a heavy week leaves the broader range (support 6,910, resistance 7,619 as of the December 4 close) intact but untested.",
-     "sources": [
-      {
-       "title": "Finviz: Tech helps S&P 500, Nasdaq finish the week strong",
-       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+       "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day (FourWeekMBA)",
+       "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
       },
       {
-       "title": "Journal Arta: S&P 500 ends the week flat with 6,910 in focus",
+       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
+       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+      }
+     ]
+    },
+    {
+     "headline": "S&P 500 range reference: support 6,910 and resistance 7,619 around the 7,297 close of 4 December",
+     "why": "This is one tracker's range from before the latest selloff; the 6,910 floor is the level to watch if the weekly-loss streak extends, and a break below it would end the range.",
+     "sources": [
+      {
+       "title": "S&P 500 ends the week flat after a 1.47% Friday drop (Journal Arta)",
        "url": "https://journalarta.com/en/2026/12/05/sp-500-ends-the-week-flat-after-a-1-47-friday-drop-with-6910-in-focus/"
       }
      ]
@@ -171,5 +167,5 @@
    ]
   }
  ],
- "published_utc": "2026-12-13T06:16:22Z"
+ "published_utc": "2026-12-14T06:11:29Z"
 }
