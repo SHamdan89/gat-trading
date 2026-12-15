@@ -1,38 +1,56 @@
 {
- "date": "2026-12-14",
- "generated_utc": "2026-12-14T06:08:00Z",
+ "date": "2026-12-15",
+ "generated_utc": "2026-12-15T06:10:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Nvidia misses its quarterly filing deadline and discloses failures in its financial controls",
-     "why": "A late mandatory filing plus admitted control failures at the sector's bellwether turns an AI-valuation worry into a governance one, and Nvidia fell 5.7% on the Monday after the disclosure.",
+     "headline": "Broadcom reports $22.3B of AI chip revenue in its fiscal fourth quarter, about $600M above its own guidance",
+     "why": "AI semiconductor sales growing roughly 245% year on year shows custom-silicon demand is still accelerating even as markets worry about the AI trade.",
      "sources": [
       {
-       "title": "AI concerns drag US stocks lower ahead of Federal Reserve meeting (Malay Mail)",
-       "url": "https://www.malaymail.com/news/money/2026/12/08/ai-concerns-drag-us-stocks-lower-ahead-of-federal-reserve-meeting/246400"
+       "title": "AI Daily: Nvidia files 10-Q; Broadcom AI sales hit $22.3B",
+       "url": "https://fourweekmba.com/ai-daily-roundup-9-dec-2026-nvidia-10-q-broadcom/"
+      },
+      {
+       "title": "Nvidia 10-Q with no retrospective change, strong Broadcom report soothed AI investors this week",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb"
       }
      ]
     },
     {
-     "headline": "Bipartisan US lawmakers weigh a bill to tighten China's access to cutting-edge chips",
-     "why": "Fresh export-restriction risk hits chipmakers' China revenue at the same time as AI financing doubts, which is why leading chip and AI names pulled back together.",
+     "headline": "Broadcom shipped custom AI chips in volume for three customers in fiscal 2026 and expects four in 2027",
+     "why": "A widening base of customers designing their own accelerators is the clearest structural challenge to a single-vendor AI hardware market.",
      "sources": [
       {
-       "title": "AI concerns drag US stocks lower ahead of Federal Reserve meeting (Malay Mail)",
-       "url": "https://www.malaymail.com/news/money/2026/12/08/ai-concerns-drag-us-stocks-lower-ahead-of-federal-reserve-meeting/246400"
+       "title": "Broadcom custom AI chips for four AI labs in 2027",
+       "url": "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
       }
      ]
     },
     {
-     "headline": "Broadcom lifts its fiscal 2027 AI revenue outlook to $125B from $115B, yet AI stocks sell off on financing worries",
-     "why": "Even a raised demand forecast could not offset concerns about how the AI build-out is funded under rising rates: Broadcom was the only one of eight tracked AI names to close higher on 10 December.",
+     "headline": "OpenAI reportedly makes its in-house chip program its top 2027 investment priority and plans to sell the chips to others",
+     "why": "If a top buyer of AI hardware becomes a seller too, it adds a new competitor for existing chip suppliers (the report is secondhand and unconfirmed).",
      "sources": [
       {
-       "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day (FourWeekMBA)",
-       "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
+       "title": "OpenAI reportedly makes its chips its top investment priority for 2027 and plans to sell them",
+       "url": "https://www.tikr.com/blog/openai-reportedly-makes-its-chips-its-top-investment-priority-for-2027-and-plans-to-sell-them-broadcom-reports-december-9"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia files its delayed quarterly report with prior figures unchanged, but adds risk disclosures on investigations and an export-control review of certain shipments",
+     "why": "Unchanged numbers removed an accounting overhang, while the new disclosures keep regulatory and export-compliance risk on the table for the sector's largest name.",
+     "sources": [
+      {
+       "title": "Nvidia 10-Q with no retrospective change, strong Broadcom report soothed AI investors this week",
+       "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb"
+      },
+      {
+       "title": "AI Daily: Nvidia files 10-Q; Broadcom AI sales hit $22.3B",
+       "url": "https://fourweekmba.com/ai-daily-roundup-9-dec-2026-nvidia-10-q-broadcom/"
       }
      ]
     }
@@ -42,22 +60,22 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin reverses from about $51,000 and drops to roughly $49,400 after the Fed raises rates",
-     "why": "The hike and a signal of more to come removed the rate-cut tailwind crypto bulls were counting on; analysts flag $48,000 as support, with a break risking a move toward $38,800.",
+     "headline": "US spot bitcoin ETFs take in $571M for the week, ending a six-week outflow streak that had drained about $7.8B",
+     "why": "Flows turned positive Monday through Wednesday but reversed Thursday and Friday, so the change in demand is real but not yet a trend; the funds are still down about $6.6B for 2026.",
      "sources": [
       {
-       "title": "Bitcoin, ether walk back gains as Fed raises rates (The Block)",
-       "url": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-for-cuts-452807"
+       "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+       "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
       }
      ]
     },
     {
-     "headline": "Bitcoin has nine straight red weekly candles; a weekly close below $46,400 would set a record tenth",
-     "why": "The streak's drawdown is already the worst of comparable streaks at about 43%, so Sunday's weekly close is the structural test of whether the late-week bounce is a floor.",
+     "headline": "Spot ether ETFs lose another $21.8M, an 11th straight negative week and the longest run on record for the category",
+     "why": "Institutional demand for ether is diverging from bitcoin's, which weakens the case that the week's bitcoin inflows reflect broad crypto appetite.",
      "sources": [
       {
-       "title": "Bitcoin loses $50K as hawkish Fed meeting weighs on stock futures (Cointelegraph)",
-       "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures"
+       "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+       "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
       }
      ]
     }
@@ -67,36 +85,40 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises its target range 25bp to 4.00%-4.25% in a unanimous vote, with more hikes projected for 2027",
-     "why": "Nine of 18 officials see two more hikes next year and eight see three, so the policy path is now tightening, not on hold, and the Fed does not expect inflation at 2% until 2029.",
+     "headline": "Fed raises its target range 25 bp to 4.00%-4.25% on a unanimous vote, with most officials penciling in two or three more hikes in 2027",
+     "why": "The second hike of 2026 and a projected path of further tightening, with inflation not seen returning to 2% until 2029, keep policy restrictive for risk assets well into next year.",
      "sources": [
       {
-       "title": "December 2026 FOMC meeting (KPMG)",
+       "title": "December 2026 FOMC meeting",
        "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
       },
       {
-       "title": "Stubborn inflation points to a second Fed hike this year (AP via Advisor.ca)",
-       "url": "https://www.advisor.ca/economy/economic-indicators/stubborn-inflation-points-to-a-second-fed-hike-this-year/"
+       "title": "Why the Fed can succeed with fewer rate hikes",
+       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html"
       }
      ]
     },
     {
-     "headline": "November CPI: 3.7% year on year, core 2.9%, with headline prices down 0.1% on the month",
-     "why": "The monthly decline is a first sign the October surge is fading, but a 3.7% annual rate leaves the Fed's hiking bias intact.",
+     "headline": "November US CPI lands in line with expectations, with annual inflation at 3.7%",
+     "why": "No upside surprise let the Fed's hike stand as the main event of the week, but 3.7% is still far above target and leaves little room for the Fed to pause.",
      "sources": [
       {
-       "title": "Consumer Price Index news release (US Bureau of Labor Statistics)",
-       "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
+       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+      },
+      {
+       "title": "Why the Fed can succeed with fewer rate hikes",
+       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html"
       }
      ]
     },
     {
-     "headline": "Tanker attacks around the Strait of Hormuz and Fujairah continue to divert shipping",
-     "why": "Shippers avoiding a key Gulf export port and thin US military support keep a supply-risk premium in crude even as forecasters expect a fourth-quarter surplus.",
+     "headline": "Hopes of de-escalation in the Iran war rise after political shifts in Washington and Israel, even as tanker attacks near the Strait of Hormuz intensify",
+     "why": "The geopolitical risk premium in oil is being repriced on diplomacy and politics rather than on supply, which is why crude fell sharply while shipping threats persisted.",
      "sources": [
       {
-       "title": "Brent crude rises 0.5% on December 10 after tanker attacks (Nation Thailand)",
-       "url": "https://www.nationthailand.com/news/world/40074501"
+       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
       }
      ]
     }
@@ -106,31 +128,29 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "WTI settles at $81.58 on Friday, down 8% on the week",
-     "why": "A 5.8% one-day drop shows the market leaning toward the surplus narrative over Gulf disruption risk, which helps ease the inflation pressure central banks are fighting.",
+     "headline": "Brent crude falls more than 7% on the week to an intraday low of $83.74, its lowest since August",
+     "why": "A larger projected 2027 supply surplus plus easing war-risk premia pull oil down, which also takes pressure off inflation expectations.",
      "sources": [
       {
-       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
-       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+      },
+      {
+       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
+       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
       }
      ]
     },
     {
-     "headline": "Brent closes at $90.18 on 10 December after a two-week low the day before; US crude stocks rise 2.4M barrels",
-     "why": "A bigger-than-expected inventory build and IEA, JPMorgan and HSBC surplus forecasts cap rallies, while shipping attacks keep $90 from breaking down.",
+     "headline": "Gold rebounds to about $3,727 and silver to about $43.67 on Friday after a sharp post-Fed drop, but gold still ends the week lower",
+     "why": "Falling oil and softer Treasury yields drove the bounce, while rate-hike expectations and a dollar index above 105 still cap the metals.",
      "sources": [
       {
-       "title": "Brent crude rises 0.5% on December 10 after tanker attacks (Nation Thailand)",
-       "url": "https://www.nationthailand.com/news/world/40074501"
-      }
-     ]
-    },
-    {
-     "headline": "Gold ends the week at $3,722.20, down 1.1%, as rate-hike expectations offset softer oil and yields",
-     "why": "Gold is trading as a rates asset: higher expected policy rates are outweighing safe-haven demand, so Treasury yields are the driver to watch.",
-     "sources": [
+       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
+       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+      },
       {
-       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
+       "title": "Tech helps S&P 500, Nasdaq finish the week strong",
        "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
       }
      ]
@@ -141,31 +161,45 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 falls 2.91% on 10 December, then rebounds Friday but logs a second straight weekly loss",
-     "why": "Back-to-back weekly losses with a sharp Thursday break show sellers in control of the trend; the Friday bounce was led by the Nasdaq while the Dow faded late.",
+     "headline": "S&P 500 closes Friday at 7,066.17, down 3.2% on the week and its second straight weekly loss",
+     "why": "The index sits below its 20-day (about 7,268) and 50-day (about 7,510) averages, with 6,910 as the 20-session support and 7,562 as resistance, so the range is intact but the averages now cap bounces.",
      "sources": [
       {
-       "title": "AI Daily: AI Stocks Fall as Nvidia Loses $174B in a Day (FourWeekMBA)",
-       "url": "https://fourweekmba.com/ai-daily-roundup-10-dec-2026-ai-stocks-fall-nvidia/"
+       "title": "How major US stock indexes fared Friday 12/11/2026",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
       },
       {
-       "title": "Tech helps S&P 500, Nasdaq finish the week strong (Finviz)",
+       "title": "S&P 500 gains 0.32% as falling oil eases pressure after Fed hike",
+       "url": "https://journalarta.com/en/2026/12/12/sp-500-gains-0-32-as-falling-oil-eases-pressure-after-fed-hike/"
+      },
+      {
+       "title": "Tech helps S&P 500, Nasdaq finish the week strong",
        "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
       }
      ]
     },
     {
-     "headline": "S&P 500 range reference: support 6,910 and resistance 7,619 around the 7,297 close of 4 December",
-     "why": "This is one tracker's range from before the latest selloff; the 6,910 floor is the level to watch if the weekly-loss streak extends, and a break below it would end the range.",
+     "headline": "Small caps lag: Russell 2000 falls 4.6% on the week versus 2.5% for the Nasdaq Composite and 3.5% for the Dow",
+     "why": "Broad weakness in smaller companies alongside tech-led Friday gains shows the bounce was narrow, which matters for judging whether it can hold.",
      "sources": [
       {
-       "title": "S&P 500 ends the week flat after a 1.47% Friday drop (Journal Arta)",
-       "url": "https://journalarta.com/en/2026/12/05/sp-500-ends-the-week-flat-after-a-1-47-friday-drop-with-6910-in-focus/"
+       "title": "How major US stock indexes fared Friday 12/11/2026",
+       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+      }
+     ]
+    },
+    {
+     "headline": "Bitcoin holds between support at $39,531-$40,782 and resistance at $49,048-$50,519 after failing to hold above $50,000 this week",
+     "why": "Buyers defended the lower zone but sellers rejected the upper one, so the range defines the levels that must break to change the structure.",
+     "sources": [
+      {
+       "title": "Bitcoin buyers had their shot above $50,000 this week but failed; sellers are back in control",
+       "url": "https://investinglive.com/cryptocurrency/bitcoin-buyers-had-their-shot-above-50-000-this-week-but-failed-sellers-are-back-in-control"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-14T06:11:29Z"
+ "published_utc": "2026-12-15T06:16:39Z"
 }
