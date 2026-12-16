@@ -1,56 +1,38 @@
 {
- "date": "2026-12-15",
- "generated_utc": "2026-12-15T06:10:00Z",
+ "date": "2026-12-16",
+ "generated_utc": "2026-12-16T09:10:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Broadcom reports $22.3B of AI chip revenue in its fiscal fourth quarter, about $600M above its own guidance",
-     "why": "AI semiconductor sales growing roughly 245% year on year shows custom-silicon demand is still accelerating even as markets worry about the AI trade.",
+     "headline": "Broadcom lifts its fiscal 2027 AI chip revenue forecast to $125B from $115B",
+     "why": "Custom-chip demand from the largest AI builders still exceeds Broadcom's ability to supply it, which says AI infrastructure spending was not cooling as of this week's results.",
      "sources": [
       {
-       "title": "AI Daily: Nvidia files 10-Q; Broadcom AI sales hit $22.3B",
-       "url": "https://fourweekmba.com/ai-daily-roundup-9-dec-2026-nvidia-10-q-broadcom/"
-      },
-      {
-       "title": "Nvidia 10-Q with no retrospective change, strong Broadcom report soothed AI investors this week",
-       "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb"
+       "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand (Reuters via The Star)",
+       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/broadcom-forecasts-first-quarter-revenue-above-estimates-on-ai-demand"
       }
      ]
     },
     {
-     "headline": "Broadcom shipped custom AI chips in volume for three customers in fiscal 2026 and expects four in 2027",
-     "why": "A widening base of customers designing their own accelerators is the clearest structural challenge to a single-vendor AI hardware market.",
+     "headline": "TSMC November revenue rises 63.5% year on year to NT$561.9B",
+     "why": "Monthly sales at the world's main advanced-chip foundry are a frequent read on AI hardware demand, and they are running at the pace analysts expected even though November dipped 4.3% from October's record.",
      "sources": [
       {
-       "title": "Broadcom custom AI chips for four AI labs in 2027",
-       "url": "https://www.androidheadlines.com/2026/12/broadcom-custom-ai-chips-four-ai-labs-2027.html"
+       "title": "TSMC November revenue up 63.5%, highest ever for month (Focus Taiwan)",
+       "url": "https://focustaiwan.tw/business/202612100011"
       }
      ]
     },
     {
-     "headline": "OpenAI reportedly makes its in-house chip program its top 2027 investment priority and plans to sell the chips to others",
-     "why": "If a top buyer of AI hardware becomes a seller too, it adds a new competitor for existing chip suppliers (the report is secondhand and unconfirmed).",
+     "headline": "Samsung agrees to buy data center cooling maker Modexus for about $14.5B",
+     "why": "It is Samsung's largest acquisition and shows that heat removal, not just chips, is now treated as a bottleneck worth paying a large premium for in AI data centers.",
      "sources": [
       {
-       "title": "OpenAI reportedly makes its chips its top investment priority for 2027 and plans to sell them",
-       "url": "https://www.tikr.com/blog/openai-reportedly-makes-its-chips-its-top-investment-priority-for-2027-and-plans-to-sell-them-broadcom-reports-december-9"
-      }
-     ]
-    },
-    {
-     "headline": "Nvidia files its delayed quarterly report with prior figures unchanged, but adds risk disclosures on investigations and an export-control review of certain shipments",
-     "why": "Unchanged numbers removed an accounting overhang, while the new disclosures keep regulatory and export-compliance risk on the table for the sector's largest name.",
-     "sources": [
-      {
-       "title": "Nvidia 10-Q with no retrospective change, strong Broadcom report soothed AI investors this week",
-       "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-10-q-filing-with-no-retrospective-change-strong-broadcom-report-soothed-ai-investors-this-week/cN5858CR9yb"
-      },
-      {
-       "title": "AI Daily: Nvidia files 10-Q; Broadcom AI sales hit $22.3B",
-       "url": "https://fourweekmba.com/ai-daily-roundup-9-dec-2026-nvidia-10-q-broadcom/"
+       "title": "Samsung/Modexus deal is a major expansion of AI-scale data center cooling efforts (Network World)",
+       "url": "https://networkworld.com/article/4259391/samsung-lays-out-for-14-5b-for-data-center-cooling-specialists-modexus.html"
       }
      ]
     }
@@ -60,22 +42,32 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "US spot bitcoin ETFs take in $571M for the week, ending a six-week outflow streak that had drained about $7.8B",
-     "why": "Flows turned positive Monday through Wednesday but reversed Thursday and Friday, so the change in demand is real but not yet a trend; the funds are still down about $6.6B for 2026.",
+     "headline": "Bitcoin breaks below $50,000 for the first time since August 2024, touching $48,900 on Dec 4",
+     "why": "The break came with over $1B in liquidations and a weak US jobs report, and it put price under the average cost basis of all coins, which shifts the market from dip-buying to defending levels.",
      "sources": [
       {
-       "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-       "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+       "title": "Bitcoin falls under $49,000 as liquidations top $1 billion (The Block)",
+       "url": "https://theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679"
       }
      ]
     },
     {
-     "headline": "Spot ether ETFs lose another $21.8M, an 11th straight negative week and the longest run on record for the category",
-     "why": "Institutional demand for ether is diverging from bitcoin's, which weakens the case that the week's bitcoin inflows reflect broad crypto appetite.",
+     "headline": "Bitcoin long liquidations reach $9.97B in Q4, second-highest on record; price under $47,000 on Dec 11",
+     "why": "Forced selling of leveraged longs keeps feeding moves in both directions, so rallies are fragile until open leverage is flushed out.",
      "sources": [
       {
-       "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
-       "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+       "title": "Bitcoin long liquidations near $10B in Q4, second-highest on record (Forklog)",
+       "url": "https://forklog.com/en/bitcoin-long-liquidations-near-10b-in-q4-second-highest-on-record/"
+      }
+     ]
+    },
+    {
+     "headline": "US spot bitcoin ETFs take in about $810M over three days, including $177.1M on Dec 9",
+     "why": "The inflows are real buying, but they follow a record roughly $6.2B of November outflows and December is still net negative, so it is a stabilizing sign and not yet a reversal.",
+     "sources": [
+      {
+       "title": "Bitcoin ETFs add $177.1 million, lifting three-day inflows to about $810 million (Crypto Briefing)",
+       "url": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million/"
       }
      ]
     }
@@ -85,40 +77,46 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises its target range 25 bp to 4.00%-4.25% on a unanimous vote, with most officials penciling in two or three more hikes in 2027",
-     "why": "The second hike of 2026 and a projected path of further tightening, with inflation not seen returning to 2% until 2029, keep policy restrictive for risk assets well into next year.",
+     "headline": "Fed raises rates 25bp to 4.00-4.25% in a unanimous vote and signals more hikes in 2027",
+     "why": "The surprise was the projections: the median 2027 rate rose to 4.6% from 4.1%, so markets now price a longer tightening path, which hit equities and the dollar's rate differential.",
      "sources": [
       {
-       "title": "December 2026 FOMC meeting",
-       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+       "title": "Federal Reserve issues FOMC statement, December 9, 2026 (Federal Reserve)",
+       "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
       },
       {
-       "title": "Why the Fed can succeed with fewer rate hikes",
-       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html"
+       "title": "Federal Reserve rate decision: a 25 basis point rate hike and hawkish forecasts (investingLive)",
+       "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision"
       }
      ]
     },
     {
-     "headline": "November US CPI lands in line with expectations, with annual inflation at 3.7%",
-     "why": "No upside surprise let the Fed's hike stand as the main event of the week, but 3.7% is still far above target and leaves little room for the Fed to pause.",
+     "headline": "US CPI holds at 3.7% year on year in November; core at 2.9%",
+     "why": "Prices fell 0.1% on the month only because gasoline dropped 8.6%, while core inflation rose from 2.6% in September, which keeps the case for further hikes intact.",
      "sources": [
       {
-       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
-       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
-      },
-      {
-       "title": "Why the Fed can succeed with fewer rate hikes",
-       "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/articles/why-fed-can-succeed-fewer-rate-hikes.html"
+       "title": "US inflation holds at 3.7% in November as gasoline prices fall (StockAnalysis)",
+       "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/"
       }
      ]
     },
     {
-     "headline": "Hopes of de-escalation in the Iran war rise after political shifts in Washington and Israel, even as tanker attacks near the Strait of Hormuz intensify",
-     "why": "The geopolitical risk premium in oil is being repriced on diplomacy and politics rather than on supply, which is why crude fell sharply while shipping threats persisted.",
+     "headline": "Gadi Eisenkot becomes Israel's prime minister after a 58-50 Knesset vote ousts Netanyahu",
+     "why": "A new, fragile minority government changes who decides Israel's next move on Iran, and oil traders read it as lowering the odds of escalation, though Eisenkot said the war fronts remain open.",
      "sources": [
       {
-       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+       "title": "Eisenkot topples Netanyahu to become Israel's new prime minister (Anchorage Daily News/AP)",
+       "url": "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/"
+      }
+     ]
+    },
+    {
+     "headline": "US House passes a resolution to end unauthorized military operations against Iran, 213-208",
+     "why": "It is largely symbolic because the Senate rejected the last such measure in November, but it signals shrinking domestic political support for the war ahead of the new Congress in January.",
+     "sources": [
+      {
+       "title": "House passes war powers resolution (Stars and Stripes)",
+       "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
       }
      ]
     }
@@ -128,30 +126,26 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Brent crude falls more than 7% on the week to an intraday low of $83.74, its lowest since August",
-     "why": "A larger projected 2027 supply surplus plus easing war-risk premia pull oil down, which also takes pressure off inflation expectations.",
+     "headline": "Brent falls about 7% on the week to an intraday low of $83.74 on Dec 11, the lowest since August",
+     "why": "Hopes of de-escalation after the political changes in Washington and Israel outweighed tanker attacks near Hormuz, and the IEA still sees a 2027 supply surplus of 2.5M barrels a day.",
      "sources": [
       {
-       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble; key factors to know",
+       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble (Upstox)",
        "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
-      },
-      {
-       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
-       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
       }
      ]
     },
     {
-     "headline": "Gold rebounds to about $3,727 and silver to about $43.67 on Friday after a sharp post-Fed drop, but gold still ends the week lower",
-     "why": "Falling oil and softer Treasury yields drove the bounce, while rate-hike expectations and a dollar index above 105 still cap the metals.",
+     "headline": "Gold and silver slide as the Fed signals more hikes: COMEX gold touched $3,662 and silver $42.50 on Dec 11",
+     "why": "A stronger dollar and higher expected rates raise the cost of holding non-yielding metals, and silver fell about 5% on the week, more than gold's roughly 1%.",
      "sources": [
       {
-       "title": "Gold reclaims $3,700, silver recovers as falling oil prices temper inflation concerns - Kitco PM Report",
-       "url": "https://www.kitco.com/news/article/2026-12-11/gold-reclaims-3700-silver-recovers-falling-oil-prices-temper-inflation"
+       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble (Upstox)",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
       },
       {
-       "title": "Tech helps S&P 500, Nasdaq finish the week strong",
-       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+       "title": "Commodities headlines, Dec 10-11 (RTTNews)",
+       "url": "https://www.rttnews.com/list/commodities.aspx?Id=1547450&SM=1"
       }
      ]
     }
@@ -161,45 +155,37 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes Friday at 7,066.17, down 3.2% on the week and its second straight weekly loss",
-     "why": "The index sits below its 20-day (about 7,268) and 50-day (about 7,510) averages, with 6,910 as the 20-session support and 7,562 as resistance, so the range is intact but the averages now cap bounces.",
+     "headline": "S&P 500 pulled back to uptrend slope support after the Fed; 6,896-6,929 is the zone that held in late November",
+     "why": "A weekly break of the slope would put that 6,896-6,929 zone back in play, while recovery needs a close above 7,332, with 7,477 behind it.",
      "sources": [
       {
-       "title": "How major US stock indexes fared Friday 12/11/2026",
-       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
-      },
-      {
-       "title": "S&P 500 gains 0.32% as falling oil eases pressure after Fed hike",
-       "url": "https://journalarta.com/en/2026/12/12/sp-500-gains-0-32-as-falling-oil-eases-pressure-after-fed-hike/"
-      },
-      {
-       "title": "Tech helps S&P 500, Nasdaq finish the week strong",
-       "url": "https://finviz.com/news/432865/tech-helps-sp-500-nasdaq-finish-the-week-strong"
+       "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street rebound falters, critical support tests ahead (Forex.com)",
+       "url": "https://www.forex.com/en/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
       }
      ]
     },
     {
-     "headline": "Small caps lag: Russell 2000 falls 4.6% on the week versus 2.5% for the Nasdaq Composite and 3.5% for the Dow",
-     "why": "Broad weakness in smaller companies alongside tech-led Friday gains shows the bounce was narrow, which matters for judging whether it can hold.",
+     "headline": "Nasdaq 100 failed at its yearly moving average and lost 2025 uptrend support; 25,858 is the level to watch",
+     "why": "It fell about 6.5% from the monthly high without a weekly close below 25,858, so that level decides whether the damage stays a pullback or extends toward 24,665.",
      "sources": [
       {
-       "title": "How major US stock indexes fared Friday 12/11/2026",
-       "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+       "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street rebound falters, critical support tests ahead (Forex.com)",
+       "url": "https://www.forex.com/en/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
       }
      ]
     },
     {
-     "headline": "Bitcoin holds between support at $39,531-$40,782 and resistance at $49,048-$50,519 after failing to hold above $50,000 this week",
-     "why": "Buyers defended the lower zone but sellers rejected the upper one, so the range defines the levels that must break to change the structure.",
+     "headline": "S&P 500 closed at 7,066 on Dec 11 above Friday's 7,029 low; the 10-year Treasury yield ended at 4.88%",
+     "why": "A close under 7,037 would put the index 10% below its October high, and the yield sits between 4.85% support and 4.93% resistance, so both are the levels that would confirm or reject the next move.",
      "sources": [
       {
-       "title": "Bitcoin buyers had their shot above $50,000 this week but failed; sellers are back in control",
-       "url": "https://investinglive.com/cryptocurrency/bitcoin-buyers-had-their-shot-above-50-000-this-week-but-failed-sellers-are-back-in-control"
+       "title": "Ringside Post-Bell, December 11",
+       "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-11/"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-15T06:16:39Z"
+ "published_utc": "2026-12-16T06:12:03Z"
 }
