@@ -1,38 +1,56 @@
 {
- "date": "2026-12-17",
- "generated_utc": "2026-12-17T06:07:00Z",
+ "date": "2026-12-18",
+ "generated_utc": "2026-12-18T06:08:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Broadcom lifts its fiscal 2027 AI revenue forecast to $125 billion; TSMC's November sales jump 64%",
-     "why": "Two of the most direct read-throughs on AI infrastructure spend both point to demand still outrunning supply, which keeps the capex cycle behind the AI trade intact.",
+     "headline": "Broadcom reports $22.3B of AI chip revenue, up 245%, and guides to $26B next quarter; shares jump 8.7% on Dec 11",
+     "why": "Custom AI silicon demand is still accelerating even as sentiment on AI spending sours, which is the clearest counter-signal to the 'AI buildout is stalling' narrative this week.",
      "sources": [
       {
-       "title": "Semiconductors & AI Chips Weekly Briefing, Dec 8-11",
-       "url": "https://distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+       "title": "InformationWeek: The week of Dec. 7-11",
+       "url": "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next"
+      },
+      {
+       "title": "FourWeekMBA: AI Daily, 11 Dec 2026",
+       "url": "https://fourweekmba.com/ai-daily-roundup-11-dec-2026-broadcom-gpt-6-3/"
       }
      ]
     },
     {
-     "headline": "Draft US defense bill would bar top-tier AI chip exports to China for 18 months",
-     "why": "If it survives year-end negotiations it would cut Nvidia and ASML off from their highest-end China sales and tighten licensing one tier down; it is not law yet.",
+     "headline": "Nvidia halts four China-compliant AI chips, Reuters reports; stock is now about 50% below its early-October record close",
+     "why": "Losing the China-specific product line removes a revenue channel just as the market is already repricing the leader of the AI trade.",
      "sources": [
       {
-       "title": "Congress tries to push AI chip export controls through year-end logjam",
-       "url": "https://cryptobriefing.com/congress-ai-chip-export-controls-ndaa/"
+       "title": "FourWeekMBA: AI Morning Brief, 15 Dec 2026",
+       "url": "https://fourweekmba.com/ai-morning-brief-nvidia-gave-amazon-a-year-asia-sheds-84b/"
+      },
+      {
+       "title": "Reuters via The Star: Oracle jumps but energy stocks drag Wall St lower",
+       "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"
       }
      ]
     },
     {
-     "headline": "Samsung agrees to buy data-center cooling firm Modexus for $14.5 billion",
-     "why": "Thermal management is becoming a bottleneck for dense AI racks, and a deal this size shows chipmakers paying to own that layer.",
+     "headline": "Nscale pauses construction on its 8 GW West Virginia AI data center campus while it raises financing; work expected to resume in Q1 2027",
+     "why": "Financing, not chips or demand, is becoming the binding constraint on the largest AI build-outs, which raises execution risk for everyone tied to them.",
      "sources": [
       {
-       "title": "Semiconductors & AI Chips Weekly Briefing, Dec 8-11",
-       "url": "https://distillintelligence.com/briefings/semiconductors-ai-chips-2026-12-11"
+       "title": "InformationWeek: The week of Dec. 7-11",
+       "url": "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next"
+      }
+     ]
+    },
+    {
+     "headline": "UK competition regulator opens a probe into Meta blocking rival AI agents on WhatsApp, weighing interim measures to restore access",
+     "why": "It is an early test of whether platform owners can wall off their messaging distribution from competing AI assistants, a gatekeeping question that will recur across the industry.",
+     "sources": [
+      {
+       "title": "InformationWeek: The week of Dec. 7-11",
+       "url": "https://informationweek.com/machine-learning-ai/the-week-of-dec-7-11-what-happened-what-matters-what-s-next"
       }
      ]
     }
@@ -42,22 +60,22 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin rebounds 13% on the week to about $47,800 as US spot ETFs take in roughly $570 million",
-     "why": "The inflows ended six straight weeks of redemptions, but the week's low near $42,000 followed a sharp November drop, so the bottom is not yet confirmed.",
+     "headline": "Bitcoin rebounds 13% on the week to about $47,800 (range $41,988-$51,100), but the Fear & Greed Index still reads 7, 'extreme fear'",
+     "why": "The bounce came off a roughly $42K cycle low with sentiment still washed out, so it reads as a relief move rather than a confirmed bottom.",
      "sources": [
       {
-       "title": "Bitcoin Gains 13% on ETF Money, but the Bottom Is Still Unproven",
+       "title": "PandaForecast: Crypto week review, Dec 12 2026",
        "url": "https://pandaforecast.com/crypto-news/crypto-week-review-bitcoin-rebounds-etf-inflows/"
       }
      ]
     },
     {
-     "headline": "Crypto sentiment sits at Extreme Fear after a yearly low of 2 on Dec 5; total market cap near $1.7 trillion",
-     "why": "Readings this depressed have marked capitulation before, but quantum-computing worries and the AI trade are still weighing on risk appetite.",
+     "headline": "Spot Bitcoin ETFs still hold about $50B of cumulative net inflows even though Bitcoin is roughly 60% below its record",
+     "why": "Fund holders have been far stickier than the price implies, so the drawdown has not yet turned into a wholesale exit by ETF investors.",
      "sources": [
       {
-       "title": "Cryptos Dragged Down By Quantum Fears, AI Worries",
-       "url": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+       "title": "Crypto Briefing: Spot Bitcoin ETFs keep most of their inflows",
+       "url": "https://cryptobriefing.com/spot-bitcoin-etfs-inflows-despite-price-drop/"
       }
      ]
     }
@@ -67,36 +85,32 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises rates 25 bp to 4.00%-4.25% on a unanimous vote; projections show more hikes in 2027",
-     "why": "It is the second hike of 2026, and the committee does not expect inflation back at 2% until 2029, so tighter-for-longer is now the base case for risk assets.",
+     "headline": "Fed raises rates 25 bp and projections point to two more hikes in 2027; S&P 500 ends the week down 3.16%",
+     "why": "Policy is tightening into a falling equity market, so the bar for risk assets rises until inflation data give the committee room to pause.",
      "sources": [
       {
-       "title": "December 2026 FOMC meeting",
-       "url": "https://kpmg.com/us/en/articles/2026/december-2026-fomc-meeting.html"
+       "title": "investingLive: US stocks rebound, but last week's selloff still has the technicals on the defensive",
+       "url": "https://investinglive.com/technical-analysis/us-stocks-rebound-but-last-week-s-selloff-still-has-the-technicals-on-the-defensive"
       }
      ]
     },
     {
-     "headline": "US House passes nonbinding resolution 213-208 to halt the Iran war as Netanyahu is replaced by Gadi Eisenkot",
-     "why": "Both moves cut near-term escalation risk, and oil fell about 5% on the news, but the White House has rejected similar efforts, so policy has not changed yet.",
+     "headline": "Dec 15: S&P 500 falls 1.3% to 6,893.46; Dow posts a fifth straight loss and turns negative for 2026 for the first time; all 11 sectors close lower",
+     "why": "Broad, all-sector selling with oil also lower shows the pressure is coming from rates and AI-profit worries rather than from any single sector.",
      "sources": [
       {
-       "title": "Oil Prices Plunge 5% After Netanyahu's Ouster and House Vote to Halt Iran War",
-       "url": "https://www.btimesonline.com/articles/178685/20261211/oil-prices-plunge-5-after-netanyahu-s-ouster-and-house-vote-to-halt-iran-war.htm"
-      },
-      {
-       "title": "Oil Prices Plunge As Netanyahu Ousted And U.S. Moves To Curb Iran War",
-       "url": "https://vinnews.com/2026/12/11/oil-prices-plunge-as-netanyahu-ousted-and-u-s-moves-to-curb-iran-war/"
+       "title": "Reuters via The Star: Oracle jumps but energy stocks drag Wall St lower",
+       "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"
       }
      ]
     },
     {
-     "headline": "Attacks on Hormuz shipping continue, with no extra US military cover reported inside the strait",
-     "why": "Rising insurance costs and idling tankers keep a supply-disruption premium in energy even as headline oil prices fall.",
+     "headline": "Iran-war de-escalation hopes grow after a narrow US House vote to halt the war without congressional authorization and a change of Israeli prime minister, even as tanker attacks near Hormuz continue",
+     "why": "Political pressure on both governments is lowering the odds of a prolonged supply shock, which is why crude fell sharply while physical risk in the Strait remains unresolved.",
      "sources": [
       {
-       "title": "Oil Prices Plunge 5% After Netanyahu's Ouster and House Vote to Halt Iran War",
-       "url": "https://www.btimesonline.com/articles/178685/20261211/oil-prices-plunge-5-after-netanyahu-s-ouster-and-house-vote-to-halt-iran-war.htm"
+       "title": "Upstox: Crude oil tanks 7% over the week; gold, silver tumble",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
       }
      ]
     }
@@ -106,26 +120,32 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Brent falls to about $85 and WTI to about $78, the lowest since August, on a second weekly decline",
-     "why": "Easing escalation fears and ample supply are outweighing Hormuz disruption for now, which relieves pressure on inflation expectations.",
+     "headline": "Brent falls more than 7% on the week, touching $83.74 intraday on Dec 11; the IEA also trims its 2027 surplus forecast",
+     "why": "Lower crude eases the inflation pressure behind the Fed's hiking path, but the IEA revision shows the supply cushion is not as large as feared.",
      "sources": [
       {
-       "title": "Oil Prices Plunge As Netanyahu Ousted And U.S. Moves To Curb Iran War",
-       "url": "https://vinnews.com/2026/12/11/oil-prices-plunge-as-netanyahu-ousted-and-u-s-moves-to-curb-iran-war/"
-      },
-      {
-       "title": "Oil Prices Plunge 5% After Netanyahu's Ouster and House Vote to Halt Iran War",
-       "url": "https://www.btimesonline.com/articles/178685/20261211/oil-prices-plunge-5-after-netanyahu-s-ouster-and-house-vote-to-halt-iran-war.htm"
+       "title": "Upstox: Crude oil tanks 7% over the week; gold, silver tumble",
+       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
       }
      ]
     },
     {
-     "headline": "Gold rebounds 1.2% to about $3,728 after a near 4% one-day drop on Fed tightening fears",
-     "why": "The selloff showed gold trading as a rates-sensitive asset right now, so further hikes remain the main threat to the metal.",
+     "headline": "Dec 10: gold drops 3.9% to $3,683 and silver 8.2% to $43.14, the sharpest single-day fall in the week, after the hawkish Fed decision",
+     "why": "Precious metals sold off on higher-for-longer rate expectations and a stronger dollar, showing gold is trading as a rates asset, not a safe haven, right now.",
      "sources": [
       {
-       "title": "RTTNews commodities headlines, Dec 10-11",
-       "url": "https://www.rttnews.com/list/commodities.aspx?Id=1547450&SM=1"
+       "title": "MetalCharts: Metals market report, Dec 10 2026",
+       "url": "https://metalcharts.org/market-report/2026-12-10"
+      }
+     ]
+    },
+    {
+     "headline": "Dec 14: gold closes at $3,666 (-1.7%), silver $41.96 (-4.3%); copper closes at $5.30/lb after trading as low as $4.97",
+     "why": "The metals complex kept sliding after the rebound attempt, and copper's wide intraday range signals stress in growth-sensitive demand.",
+     "sources": [
+      {
+       "title": "MetalCharts: Metals market report, Dec 14 2026",
+       "url": "https://metalcharts.org/market-report/2026-12-14"
       }
      ]
     }
@@ -135,21 +155,39 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 falls 3.16% on the week, but reclaims the 7,079 midpoint after Thursday's 2.91% drop",
-     "why": "A hold above 7,079 favors a rebound toward 7,237-7,260, while a close back below it turns the short-term bias bearish, with 7,002 and about 6,900 below.",
+     "headline": "S&P 500 closed Dec 15 at 6,893.46, just under the 6,896-6,929 support pivot; the uptrend structure holds only while price stays above the 6,732 swing low",
+     "why": "That pivot (the 61.8% retracement of the yearly range plus the 2025 high-week close) held in late November, so a close beneath it puts the next test at 6,732.",
      "sources": [
       {
-       "title": "US stocks rebound, but last week's selloff still has the technicals on the defensive",
-       "url": "https://investinglive.com/technical-analysis/us-stocks-rebound-but-last-week-s-selloff-still-has-the-technicals-on-the-defensive"
+       "title": "FOREX.com: S&P 500, Nasdaq, Dow forecast, Dec 12 2026",
+       "url": "https://www.forex.com/en-us/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
+      },
+      {
+       "title": "Reuters via The Star: Oracle jumps but energy stocks drag Wall St lower",
+       "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"
       }
      ]
     },
     {
-     "headline": "S&P 500 retests slope support after the late-November bounce held the 6,896-6,929 zone",
-     "why": "That zone is the line between a pullback inside the uptrend and a deeper breakdown, and overhead resistance sits at 7,332 and 7,477.",
+     "headline": "Dow closed Dec 15 at 47,713.51, below the 47,853 January-low support; next levels are 46,925 and the 46,505 yearly low-week close",
+     "why": "A break under a multi-month support level in the weakest of the three indexes confirms its downtrend rather than a base.",
      "sources": [
       {
-       "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters",
+       "title": "FOREX.com: S&P 500, Nasdaq, Dow forecast, Dec 12 2026",
+       "url": "https://www.forex.com/en-us/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
+      },
+      {
+       "title": "Reuters via The Star: Oracle jumps but energy stocks drag Wall St lower",
+       "url": "https://www.thestar.com.my/business/2026/12/16/oracle-jumps-but-energy-stocks-drag-wall-st-lower"
+      }
+     ]
+    },
+    {
+     "headline": "Nasdaq 100 remains in its October downtrend: resistance at 27,374-27,530, support at 25,858; a weekly close below 25,858 would mark the downtrend resuming",
+     "why": "The index has not reclaimed its trend barriers, so rebounds below 27,374 are within the downtrend and not a reversal.",
+     "sources": [
+      {
+       "title": "FOREX.com: S&P 500, Nasdaq, Dow forecast, Dec 12 2026",
        "url": "https://www.forex.com/en-us/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
       }
      ]
@@ -157,5 +195,5 @@
    ]
   }
  ],
- "published_utc": "2026-12-17T06:17:14Z"
+ "published_utc": "2026-12-18T06:13:05Z"
 }
