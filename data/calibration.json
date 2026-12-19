@@ -1,41 +1,41 @@
 {
- "updated_utc": "2026-12-12T02:07:43Z",
+ "updated_utc": "2026-12-19T02:07:20Z",
  "note": "Measures the FROZEN formula's trailing coverage. Never re-fits. Headline = parameters v3 only; versions are never pooled.",
  "params_version": 3,
- "trailing_weeks": 9,
+ "trailing_weeks": 10,
  "per_asset": {
   "btc": {
-   "n": 9,
-   "coverage": 0.6667
+   "n": 10,
+   "coverage": 0.7
   },
   "dxy": {
-   "n": 7,
-   "coverage": 0.8571
+   "n": 8,
+   "coverage": 0.875
   },
   "gold": {
-   "n": 8,
-   "coverage": 0.375
+   "n": 9,
+   "coverage": 0.4444
   },
   "ndx": {
-   "n": 9,
-   "coverage": 0.6667
+   "n": 10,
+   "coverage": 0.7
   },
   "silver": {
-   "n": 9,
-   "coverage": 0.6667
+   "n": 10,
+   "coverage": 0.7
   },
   "spx": {
-   "n": 7,
-   "coverage": 0.5714
+   "n": 8,
+   "coverage": 0.625
   },
   "wti": {
-   "n": 9,
-   "coverage": 0.7778
+   "n": 10,
+   "coverage": 0.8
   }
  },
  "pooled": {
-  "n": 58,
-  "coverage": 0.6552
+  "n": 65,
+  "coverage": 0.6923
  },
  "band": [
   0.7,
@@ -82,40 +82,40 @@
    "flag": "OK"
   },
   "3": {
-   "trailing_weeks": 9,
+   "trailing_weeks": 10,
    "per_asset": {
     "btc": {
-     "n": 9,
-     "coverage": 0.6667
+     "n": 10,
+     "coverage": 0.7
     },
     "dxy": {
-     "n": 7,
-     "coverage": 0.8571
+     "n": 8,
+     "coverage": 0.875
     },
     "gold": {
-     "n": 8,
-     "coverage": 0.375
+     "n": 9,
+     "coverage": 0.4444
     },
     "ndx": {
-     "n": 9,
-     "coverage": 0.6667
+     "n": 10,
+     "coverage": 0.7
     },
     "silver": {
-     "n": 9,
-     "coverage": 0.6667
+     "n": 10,
+     "coverage": 0.7
     },
     "spx": {
-     "n": 7,
-     "coverage": 0.5714
+     "n": 8,
+     "coverage": 0.625
     },
     "wti": {
-     "n": 9,
-     "coverage": 0.7778
+     "n": 10,
+     "coverage": 0.8
     }
    },
    "pooled": {
-    "n": 58,
-    "coverage": 0.6552
+    "n": 65,
+    "coverage": 0.6923
    },
    "flag": "COVERAGE-DRIFT"
   }
