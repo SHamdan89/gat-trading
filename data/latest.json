@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-19T07:04:17Z",
+ "generated_utc": "2026-12-19T08:01:56Z",
  "date": "2026-12-19",
  "assets": [
   {
@@ -138,17 +138,15 @@
    "group": "Indices & macro",
    "id": "us_m2",
    "name": "US M2 money supply (weekly)",
-   "price_usd": null,
-   "price_native": null,
+   "price_usd": 23489.1,
+   "price_native": 23489.1,
    "currency": "USD_BN",
-   "chg_24h": null,
-   "chg_7d": null,
-   "chg_30d": null,
-   "chg_ytd": null,
    "source": "fred:WM2NS",
-   "withheld": true,
-   "last_good_utc": "2026-12-19T06:01:08Z",
-   "withheld_reason": "US M2 money supply (weekly) (WM2NS): GET failed after 4 tries: fred.stlouisfed.org (HTTP Error 403: Forbidden)"
+   "chg_24h": null,
+   "chg_7d": 0.5156492044880737,
+   "chg_30d": 0.8332260141661237,
+   "chg_ytd": 4.0736031050479085,
+   "as_of": "2026-11-02"
   },
   {
    "group": "Stocks",
@@ -388,131 +386,131 @@
    "group": "Crypto",
    "id": "btc",
    "name": "Bitcoin",
-   "price_usd": 47019.5,
-   "price_native": 47019.5,
+   "price_usd": 47234.98,
+   "price_native": 47234.98,
    "currency": "USD",
    "source": "yahoo:BTC-USD",
-   "chg_24h": 5.01862321601491,
-   "chg_7d": -1.2238177705010156,
-   "chg_30d": -24.04181369363507,
-   "chg_ytd": -46.26884966070388
+   "chg_24h": 3.35242246018009,
+   "chg_7d": -0.7711483089624463,
+   "chg_30d": -23.6937140757043,
+   "chg_ytd": -46.02261164721773
   },
   {
    "group": "Crypto",
    "id": "eth",
    "name": "Ethereum",
-   "price_usd": 1564.91,
-   "price_native": 1564.91,
+   "price_usd": 1575.58,
+   "price_native": 1575.58,
    "currency": "USD",
    "source": "coingecko:ethereum",
-   "chg_24h": 9.62759,
-   "chg_7d": 7.4058,
-   "chg_30d": -12.872,
-   "chg_ytd": -47.309936456289975
+   "chg_24h": 10.17816,
+   "chg_7d": 7.3479,
+   "chg_30d": -12.9748,
+   "chg_ytd": -46.95068066649288
   },
   {
    "group": "Crypto",
    "id": "xrp",
    "name": "XRP",
-   "price_usd": 0.793366,
-   "price_native": 0.793366,
+   "price_usd": 0.798541,
+   "price_native": 0.798541,
    "currency": "USD",
    "source": "coingecko:ripple",
-   "chg_24h": 4.09585,
-   "chg_7d": 1.5239,
-   "chg_30d": -18.75,
-   "chg_ytd": -56.89469720018563
+   "chg_24h": 5.08765,
+   "chg_7d": 1.8464,
+   "chg_30d": -18.4669,
+   "chg_ytd": -56.613528178587735
   },
   {
    "group": "Crypto",
    "id": "sol",
    "name": "Solana",
-   "price_usd": 60.11,
-   "price_native": 60.11,
+   "price_usd": 60.18,
+   "price_native": 60.18,
    "currency": "USD",
    "source": "coingecko:solana",
-   "chg_24h": 7.94498,
-   "chg_7d": 3.9594,
-   "chg_30d": -19.2285,
-   "chg_ytd": -51.72704571404334
+   "chg_24h": 8.25052,
+   "chg_7d": 3.9874,
+   "chg_30d": -19.4034,
+   "chg_ytd": -51.670830328915784
   },
   {
    "group": "Crypto",
    "id": "sui",
    "name": "Sui",
-   "price_usd": 0.612498,
-   "price_native": 0.612498,
+   "price_usd": 0.615577,
+   "price_native": 0.615577,
    "currency": "USD",
    "source": "coingecko:sui",
-   "chg_24h": 8.77677,
-   "chg_7d": 4.7197,
-   "chg_30d": -15.2825,
-   "chg_ytd": -56.37291919607652
+   "chg_24h": 9.20337,
+   "chg_7d": 4.8256,
+   "chg_30d": -15.3079,
+   "chg_ytd": -56.15360781580216
   },
   {
    "group": "Crypto",
    "id": "wld",
    "name": "Worldcoin",
-   "price_usd": 0.265579,
-   "price_native": 0.265579,
+   "price_usd": 0.263665,
+   "price_native": 0.263665,
    "currency": "USD",
    "source": "coingecko:worldcoin-wld",
-   "chg_24h": 17.07135,
-   "chg_7d": 29.2796,
-   "chg_30d": 0.1723,
-   "chg_ytd": -44.8557468155572
+   "chg_24h": 17.4553,
+   "chg_7d": 31.0546,
+   "chg_30d": 1.404,
+   "chg_ytd": -45.25316566492038
   },
   {
    "group": "Crypto",
    "id": "hype",
    "name": "Hyperliquid",
-   "price_usd": 66.02,
-   "price_native": 66.02,
+   "price_usd": 66.08,
+   "price_native": 66.08,
    "currency": "USD",
    "source": "coingecko:hyperliquid",
-   "chg_24h": 3.49933,
-   "chg_7d": 10.721,
-   "chg_30d": -2.3846,
-   "chg_ytd": 159.49209108354495
+   "chg_24h": 4.58103,
+   "chg_7d": 10.1584,
+   "chg_30d": -2.886,
+   "chg_ytd": 159.72792152076113
   },
   {
    "group": "Crypto",
    "id": "doge",
    "name": "Dogecoin",
-   "price_usd": 0.04998868,
-   "price_native": 0.04998868,
+   "price_usd": 0.04998688,
+   "price_native": 0.04998688,
    "currency": "USD",
    "source": "coingecko:dogecoin",
-   "chg_24h": 9.09632,
-   "chg_7d": 3.8235,
-   "chg_30d": -16.0704,
-   "chg_ytd": -57.44560055251866
+   "chg_24h": 8.87996,
+   "chg_7d": 4.7132,
+   "chg_30d": -15.4264,
+   "chg_ytd": -57.4471328578127
   },
   {
    "group": "Crypto",
    "id": "wlfi",
    "name": "World Liberty Financial",
-   "price_usd": 0.00686741,
-   "price_native": 0.00686741,
+   "price_usd": 0.00694451,
+   "price_native": 0.00694451,
    "currency": "USD",
    "source": "coingecko:world-liberty-financial",
-   "chg_24h": 5.79297,
-   "chg_7d": -0.794,
-   "chg_30d": -85.0912,
-   "chg_ytd": -95.21445818038315
+   "chg_24h": 5.56616,
+   "chg_7d": 1.1677,
+   "chg_30d": -85.1194,
+   "chg_ytd": -95.16073118952451
   },
   {
    "group": "Crypto",
    "id": "qnt",
    "name": "Quant",
-   "price_usd": 123.59,
-   "price_native": 123.59,
+   "price_usd": 123.41,
+   "price_native": 123.41,
    "currency": "USD",
    "source": "coingecko:quant-network",
-   "chg_24h": 4.80483,
-   "chg_7d": 8.7983,
-   "chg_30d": -17.2028,
-   "chg_ytd": 77.83136240392169
+   "chg_24h": 5.09826,
+   "chg_7d": 9.1985,
+   "chg_30d": -17.9346,
+   "chg_ytd": 77.57236373709826
   },
   {
    "group": "Oil & gas majors",
@@ -645,24 +643,28 @@
    "chg_ytd": 3.6451450397460685
   }
  ],
- "errors": [
-  "US M2 money supply (weekly) (WM2NS): GET failed after 4 tries: fred.stlouisfed.org (HTTP Error 403: Forbidden)"
- ],
+ "errors": [],
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-19T06:59:55Z",
+   "stamp": "2026-12-19T07:59:48Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
   },
+  "fred": {
+   "stamp": "2026-11-02T00:00:00Z",
+   "observations": 1,
+   "unparsed": 0,
+   "expected_live": false
+  },
   "gold-api": {
-   "stamp": "2026-12-19T07:00:13Z",
+   "stamp": "2026-12-19T08:00:13Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-19T07:03:57Z",
+   "stamp": "2026-12-19T08:01:32Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true

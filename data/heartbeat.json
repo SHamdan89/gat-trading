@@ -1,44 +1,38 @@
 {
  "schema": 1,
- "run_utc": "2026-12-19T07:04:18Z",
- "fetch_utc": "2026-12-19T07:04:17Z",
- "payload_sha256": "37db2b4cec4d7edc8a5fa117c44f182d27956655ccfde90ac62d4bda15e113e8",
+ "run_utc": "2026-12-19T08:01:57Z",
+ "fetch_utc": "2026-12-19T08:01:56Z",
+ "payload_sha256": "cb99e0d4262c320f26b0a3d57e13afb6c268e4799e977f919f1ae45f4514be70",
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-19T06:59:55Z",
+   "stamp": "2026-12-19T07:59:48Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
   },
+  "fred": {
+   "stamp": "2026-11-02T00:00:00Z",
+   "observations": 1,
+   "unparsed": 0,
+   "expected_live": false
+  },
   "gold-api": {
-   "stamp": "2026-12-19T07:00:13Z",
+   "stamp": "2026-12-19T08:00:13Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-19T07:03:57Z",
+   "stamp": "2026-12-19T08:01:32Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
   }
  },
  "assets": 49,
- "feed_errors": 1,
+ "feed_errors": 0,
  "pull_rc": 0,
- "status": "ALARM",
- "alarms": [
-  {
-   "alarm": "row_withheld",
-   "asset": "us_m2",
-   "last_good_utc": "2026-12-19T06:01:08Z",
-   "detail": "us_m2 is published as a dash - no fresh price this run (US M2 money supply (weekly) (WM2NS): GET failed after 4 tries: fred.stlouisfed.org (HTTP Error 403: Forbidden)); last good 2026-12-19T06:01:08Z"
-  },
-  {
-   "alarm": "upstream_missing",
-   "provider": "fred",
-   "detail": "fred reported a stamp last run (2026-11-02T00:00:00Z) and none this run"
-  }
- ],
+ "status": "ok",
+ "alarms": [],
  "note": "Emitted by every run, including failed ones. status ok means this run saw the feed advance; ALARM means it did not, and the prices on the page may be older than they look."
 }
