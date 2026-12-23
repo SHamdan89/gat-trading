@@ -1,48 +1,38 @@
 {
- "date": "2026-12-22",
- "generated_utc": "2026-12-22T09:10:00Z",
+ "date": "2026-12-23",
+ "generated_utc": "2026-12-23T06:10:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Chip stocks surge on Dec 16: Philadelphia Semiconductor Index +5.99% to 9,369.93, with all 30 components higher",
-     "why": "A one-day move this size, with memory names up over 11%, shows how crowded and sentiment-driven AI hardware positioning still is after the late-November whipsaw.",
+     "headline": "Anthropic joins the Nasdaq-100 after a record 12.78% jump to $155.07 on Friday",
+     "why": "Index-tracking funds were forced to buy at Friday's close, so AI exposure is now a mechanical part of every Nasdaq-100 fund and the new listing's price will be driven by passive flows for a while.",
      "sources": [
       {
-       "title": "US Market Trends (December 17): Chip Stocks Stage Strong Rebound - TechFlow",
-       "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
+       "title": "Anthropic Joins the Nasdaq-100 on Monday: What It Means for ANT and QQQ",
+       "url": "https://www.bbntimes.com/technology/anthropic-joins-the-nasdaq-100-on-monday-what-it-means-for-ant-and-qqq"
       }
      ]
     },
     {
-     "headline": "Micron reports revenue of $63.61B and guides to about $68B, saying its high-bandwidth memory supply for next year is already sold; shares slip pre-market",
-     "why": "Memory supply is locked up a year ahead, but guidance only slightly above consensus was not enough for a market that had already run Micron up roughly 200% this year.",
+     "headline": "Semiconductor fund SOXX gains 5% on both Wednesday and Thursday; Nasdaq rises 1.92% Friday",
+     "why": "A two-day 5% move in chips is what pulled the S&P 500 back to 7,301 and shows the market is still being led by AI hardware, which keeps index risk concentrated there.",
      "sources": [
       {
-       "title": "US Semiconductor Shares Decline as Micron Revenue Outlook Overshadows First-Quarter Earnings Beat - Finviz",
-       "url": "https://finviz.com/news/435149/us-semiconductor-shares-decline-as-micron-revenue-outlook-overshadows-first-quarter-earnings-beat"
+       "title": "S&P 500 gains 3.33% for the week as tech rebound offsets rate pressure",
+       "url": "https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/"
       }
      ]
     },
     {
-     "headline": "Micron signs roughly $8.5B memory supply commitment with Apple for production from 2028",
-     "why": "A multi-year, US-built supply deal shows memory buyers paying to secure capacity years ahead, which supports pricing power across the memory sector.",
+     "headline": "Micron falls 6.22% to $806.37 as its CEO cites export licensing, data center rules and financing as demand headwinds",
+     "why": "Even with strong AI demand, the memory leader is telling investors that policy and funding limits, not appetite, are now the constraint on shipments.",
      "sources": [
       {
-       "title": "US Market Trends (December 17): Chip Stocks Stage Strong Rebound - TechFlow",
-       "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
-      }
-     ]
-    },
-    {
-     "headline": "Nvidia falls 5.5% after a neocloud paused construction of a large data center over unsecured financing",
-     "why": "AI buildout demand now depends on financing, not just orders, so a funding squeeze at smaller providers can delay chip and server shipments.",
-     "sources": [
-      {
-       "title": "Weekly Rollup - December 15, 2026 - Caleb and Brown",
-       "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
+       "title": "Ringside Post-Bell, December 18",
+       "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-18/"
       }
      ]
     }
@@ -52,32 +42,36 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin trades near $46,700, about 63% below its October 2025 high, with Fear and Greed at 4 and a yearly low of 2 on Dec 5",
-     "why": "Sentiment this washed-out and weak breadth (about 65 of the top 100 coins down over 1% on the day) mark a market still in capitulation mode, not yet a confirmed bottom.",
+     "headline": "Bitcoin rallies above $47,000 over the weekend, fails to hold, and trades near $45,300 on Monday",
+     "why": "Bitcoin lagged a strong tech rally, and since it has tracked the Nasdaq this year, that relative weakness argues the selling is crypto-specific rather than a general risk-off move.",
      "sources": [
       {
-       "title": "Cryptos Dragged Down By Quantum Fears, AI Worries - RTTNews",
-       "url": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+       "title": "Santa came early for stocks. Bitcoin didn't get the invite.",
+       "url": "https://www.kitco.com/opinion/2026-12-21/santa-came-early-stocks-bitcoin-didnt-get-invite"
       }
      ]
     },
     {
-     "headline": "Bitcoin ends a nine-week losing streak with a weekly close, and bitcoin investment products post their first week of inflows since late October",
-     "why": "Inflows returning is the first sign of institutional demand stabilising, though the weekly range ($45,259 to $50,894) shows the price is still fragile.",
+     "headline": "Spot Bitcoin ETFs post about $902M of outflows last week; 2026 net outflows reach $6.93B through mid-December",
+     "why": "Persistent ETF selling removes the main source of institutional demand that supported the previous cycle, which is why rallies have lacked follow-through.",
      "sources": [
       {
-       "title": "Weekly Rollup - December 15, 2026 - Caleb and Brown",
-       "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
+       "title": "Santa came early for stocks. Bitcoin didn't get the invite.",
+       "url": "https://www.kitco.com/opinion/2026-12-21/santa-came-early-stocks-bitcoin-didnt-get-invite"
+      },
+      {
+       "title": "Bitcoin lost over 65% from its record high: what went wrong and what comes next",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
       }
      ]
     },
     {
-     "headline": "US Labor Department finalises rule letting employers offer crypto in 401(k) plans through managed funds, effective Feb 16, 2027",
-     "why": "It opens a long-run retirement-money channel into crypto, but it is optional for plan sponsors and does nothing for near-term price pressure.",
+     "headline": "Bitcoin trades about 65% below its October 2025 high of $126,199, below the roughly $49,000 level that now acts as resistance",
+     "why": "With the 2026 low at $40,832 set on December 5, the $41,000 to $49,000 band is the range that defines whether this is a base or a pause in a downtrend.",
      "sources": [
       {
-       "title": "Weekly Rollup - December 15, 2026 - Caleb and Brown",
-       "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
+       "title": "Bitcoin lost over 65% from its record high: what went wrong and what comes next",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
       }
      ]
     }
@@ -87,50 +81,36 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Fed raises its target range 25bp to 4.00%-4.25% and its median projection implies two more hikes in 2027",
-     "why": "Rates still moving up rather than down raises the bar for equities and keeps pressure on rate-sensitive assets such as crypto and gold.",
+     "headline": "10-year Treasury yield closes above 5% at 5.008%, its highest close since December 4",
+     "why": "A 5% risk-free yield raises the hurdle for every risky asset and is the main reason gold and crypto have struggled while equities recover.",
      "sources": [
       {
-       "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters - FOREX.com",
-       "url": "https://www.forex.com/en/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
+       "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5% - Kitco PM Report",
+       "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
+      }
+     ]
+    },
+    {
+     "headline": "Markets price roughly an 80% to 85% chance of another Fed rate hike in January; a regional Fed president says AI spending is lifting prices",
+     "why": "After a December hike to 4.00%-4.25%, officials are signalling that AI-related demand is feeding inflation, so the November PCE inflation print due Wednesday could move rate expectations.",
+     "sources": [
+      {
+       "title": "Gold and silver prices decline for third straight session as investors brace for key PCE data",
+       "url": "http://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key"
       },
       {
-       "title": "Weekly Rollup - December 15, 2026 - Caleb and Brown",
-       "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
+       "title": "Ringside Post-Bell, December 18",
+       "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-18/"
       }
      ]
     },
     {
-     "headline": "US November CPI at 3.7% year on year, core at 2.9%; 10-year Treasury yield ends the week at 4.88%",
-     "why": "Sticky inflation is what keeps the Fed hiking, and a 4.9% 10-year yield is a direct headwind for equity valuations.",
+     "headline": "Bank of Japan raises its rate to 1.5% on a 7-2 vote, the highest since 1995, but the yen stays near 161 per dollar",
+     "why": "Japan hiking for the third time this year without strengthening its currency shows the US-Japan rate gap is still wide enough to keep the dollar strong.",
      "sources": [
       {
-       "title": "Weekly Rollup - December 15, 2026 - Caleb and Brown",
-       "url": "https://calebandbrown.com/blog/weekly-rollup-december-15-2026/"
-      }
-     ]
-    },
-    {
-     "headline": "BoJ hikes to 1.5% (7-2 vote), ECB raises its deposit rate to 2.75% effective Dec 23, Bank of England holds at 4.00% on a 5-4 vote",
-     "why": "Three major central banks are splitting on direction, a divergence that moves currencies and drags on global liquidity.",
-     "sources": [
-      {
-       "title": "Daily Financial Breakfast 18 December 2026 - TMGM",
-       "url": "https://www.tmgm.com/en-eu/analysis/market-insight/morning-brief-2026-12-17"
-      },
-      {
-       "title": "G7 Rate Hikes in Focus: ECB, BOE and BOJ Decisions - KuCoin",
-       "url": "https://www.kucoin.com/blog/en-g7-rate-hikes-in-focus-how-ecb-boe-and-boj-decisions-could-impact-global-assets"
-      }
-     ]
-    },
-    {
-     "headline": "US House narrowly passes resolution to halt the US-Israel war against Iran absent congressional authorisation; Israel's new prime minister is seen as less hawkish",
-     "why": "Lower odds of escalation pulled risk premium out of oil, which fell about 7% on the week, while tanker attacks near Hormuz keep the downside limited.",
-     "sources": [
-      {
-       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble - Upstox",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+       "title": "BOJ hiked to 1.5%, governor mum on future tightening",
+       "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
       }
      ]
     }
@@ -140,36 +120,32 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Brent falls about 7% in the week to Dec 11, hitting an intraday low of $83.74, the lowest since August",
-     "why": "De-escalation hopes plus a forecast 2027 supply surplus (IEA: 2.5M bbl/day) point to a softer energy-price backdrop, helping inflation if it holds.",
+     "headline": "Gold falls to $3,595.50 on Tuesday, its third straight daily decline",
+     "why": "Gold is trading inversely to Fed hike expectations and the dollar, which is near a two-year high, so inflation data this week matters more to it than safe-haven demand.",
      "sources": [
       {
-       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble - Upstox",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
+       "title": "Gold and silver prices decline for third straight session as investors brace for key PCE data",
+       "url": "http://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key"
       }
      ]
     },
     {
-     "headline": "Brent rebounds to $87.64 on Dec 17 as Persian Gulf shipping attacks and Iran-deal headlines swing the market",
-     "why": "A $4 bounce in days shows oil still trades on headlines about Gulf supply, so the post-de-escalation drop is not settled.",
+     "headline": "Crude jumps over 3% on Tuesday, with WTI at $84.34 and Brent at $93.90, on Middle East attacks and Russian export disruptions",
+     "why": "Higher oil feeds directly into the inflation numbers the Fed is reacting to, tying energy supply risk to rate-hike odds.",
      "sources": [
       {
-       "title": "Commodities headlines - RTTNews",
-       "url": "https://www.rttnews.com/list/commodities.aspx?Id=1547450&SM=1"
+       "title": "Gold and silver prices decline for third straight session as investors brace for key PCE data",
+       "url": "http://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key"
       }
      ]
     },
     {
-     "headline": "Gold dips to $3,662 on Dec 11 as sticky CPI and Fed hikes lift the dollar, then recovers to about $3,682 on Dec 17",
-     "why": "Gold is trading inversely to rate expectations and the dollar rather than as a safe haven, so further hawkish Fed signals are its main risk.",
+     "headline": "Silver drops to $41.98 on Monday, down 1.86%, as 10-year yields climb above 5%",
+     "why": "Silver is falling alongside gold on the same rate and dollar drivers, with $40.00 the level bears are targeting.",
      "sources": [
       {
-       "title": "Crude oil tanks 7% over the week; gold, silver prices tumble - Upstox",
-       "url": "https://upstox.com/news/market-news/commodities/crude-oil-tanks-7-over-the-week-gold-silver-prices-tumble-key-factors-to-know/article-204939/"
-      },
-      {
-       "title": "Commodities headlines - RTTNews",
-       "url": "https://www.rttnews.com/list/commodities.aspx?Id=1547450&SM=1"
+       "title": "Gold falls toward $3,600, silver loses nearly 2% as Treasury yields breach 5% - Kitco PM Report",
+       "url": "https://www.kitco.com/news/article/2026-12-21/gold-falls-toward-3600-silver-loses-nearly-2-treasury-yields-breach-5-wall"
       }
      ]
     }
@@ -179,37 +155,55 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes Dec 18 at 7,301.33 (+3.33% on the week), inside a 6,893 to 7,406 range, above its 20-day average (7,194) but below its 50-day (7,439)",
-     "why": "The index has bounced inside a sideways range, so a close above 7,406 or below 6,893 is what would turn it into a trend.",
+     "headline": "S&P 500 closes Friday at 7,301.33, above its 20-day average near 7,194 and below the 50-day near 7,439",
+     "why": "The index is inside a 6,893 to 7,406 range, so a close above 7,406 would be the first sign of a trend resumption and a close below the 20-day average would mean the bounce failed.",
      "sources": [
       {
-       "title": "S&P 500 gains 3.33% for the week as tech rebound offsets rate pressure - Journal Arta",
+       "title": "S&P 500 gains 3.33% for the week as tech rebound offsets rate pressure",
        "url": "https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/"
+      },
+      {
+       "title": "Ringside Post-Bell, December 18",
+       "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-18/"
       }
      ]
     },
     {
-     "headline": "S&P 500 support sits at 6,896-6,929 (61.8% retracement); Nasdaq 100 support at 25,858 with resistance at 27,374-27,530",
-     "why": "Those are the levels where the post-Fed selloff was tested, so a break exposes 6,732 on the S&P while a reclaim of the Nasdaq zone would signal tech leadership returning.",
+     "headline": "Gold support sits at $3,586.80 then $3,570.31, with resistance at $3,618.98 and $3,631.00",
+     "why": "A close below $3,564.24 is the level bears need for a deeper leg down, while a close above $3,631.00 is what bulls need to stop the slide.",
      "sources": [
       {
-       "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters - FOREX.com",
-       "url": "https://www.forex.com/en/news-and-analysis/sandp-500-nasdaq-dow-forecast-wall-street-rebound-falters-critical-support-tests-ahead-12-12-2026/"
+       "title": "Gold and silver prices decline for third straight session as investors brace for key PCE data",
+       "url": "http://www.kitco.com/news/article/2026-12-22/gold-and-silver-prices-decline-third-straight-session-investors-brace-key"
       }
      ]
     },
     {
-     "headline": "Semiconductor index reclaims 9,369.93, its highest close since Dec 4",
-     "why": "Chips are leading the rebound, so whether this level holds decides if the broader tech bounce is durable.",
+     "headline": "Bitcoin is rejected at $47,000, with the $43,000 zone as support and $41,000 the level to hold",
+     "why": "A break under $41,000 would put it below the December 5 low of $40,832 and invalidate the base-building case.",
      "sources": [
       {
-       "title": "US Market Trends (December 17): Chip Stocks Stage Strong Rebound - TechFlow",
-       "url": "https://techflowpost.com/en-US/article/36241/us-stocks-dec-17-chip-stocks-rebound-sox-up-6-micron-apple-deal"
+       "title": "Santa came early for stocks. Bitcoin didn't get the invite.",
+       "url": "https://www.kitco.com/opinion/2026-12-21/santa-came-early-stocks-bitcoin-didnt-get-invite"
+      },
+      {
+       "title": "Bitcoin lost over 65% from its record high: what went wrong and what comes next",
+       "url": "https://www.fxstreet.com/cryptocurrencies/news/bitcoin-lost-over-65-from-its-record-high-what-went-wrong-and-what-comes-next-202612181322"
+      }
+     ]
+    },
+    {
+     "headline": "10-year yield support at 4.84% and resistance at 5.08%; the 2-year faces resistance at 4.86%",
+     "why": "The 10-year has now closed above 5%, between those two levels, so a move through 5.08% would be a fresh pressure point for equities.",
+     "sources": [
+      {
+       "title": "Ringside Post-Bell, December 18",
+       "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-18/"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-22T06:16:57Z"
+ "published_utc": "2026-12-23T06:12:38Z"
 }
