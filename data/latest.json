@@ -1,47 +1,47 @@
 {
- "generated_utc": "2026-12-24T00:01:25Z",
+ "generated_utc": "2026-12-24T01:01:26Z",
  "date": "2026-12-24",
  "assets": [
   {
    "group": "Commodities",
    "id": "gold",
    "name": "Gold (front-month)",
-   "price_usd": 3635.0,
-   "price_native": 3635.0,
+   "price_usd": 3629.6,
+   "price_native": 3629.6,
    "currency": "USD",
    "source": "yahoo:GC=F",
-   "chg_24h": 0.7678859755753797,
-   "chg_7d": -2.666954829213354,
-   "chg_30d": 2.052278268913445,
-   "chg_ytd": -16.265464554421857,
+   "chg_24h": 0.6181895287340824,
+   "chg_7d": -2.8115486239650065,
+   "chg_30d": 1.9006737840022645,
+   "chg_ytd": -16.389856986720655,
    "basis_note": "COMEX front-month futures price, not spot"
   },
   {
    "group": "Commodities",
    "id": "silver",
    "name": "Silver (front-month)",
-   "price_usd": 42.195,
-   "price_native": 42.195,
+   "price_usd": 42.105,
+   "price_native": 42.105,
    "currency": "USD",
    "source": "yahoo:SI=F",
-   "chg_24h": 2.9723961598882886,
-   "chg_7d": -2.60144645378961,
-   "chg_30d": 3.520612702549344,
-   "chg_ytd": -39.83660081517707,
+   "chg_24h": 2.7527607610403138,
+   "chg_7d": -2.8091931019507492,
+   "chg_30d": 3.2998079829562688,
+   "chg_ytd": -39.96492658663421,
    "basis_note": "COMEX front-month futures price, not spot"
   },
   {
    "group": "Commodities",
    "id": "gs_ratio",
    "name": "Gold / Silver ratio",
-   "price_usd": 86.14764782557175,
-   "price_native": 86.14764782557175,
+   "price_usd": 86.20353877211733,
+   "price_native": 86.20353877211733,
    "currency": "RATIO",
    "source": "computed:gold/silver",
-   "chg_24h": -2.1408749009685146,
-   "chg_7d": -0.06725805778281524,
-   "chg_30d": -1.4183981289358605,
-   "chg_ytd": 39.17853143294696
+   "chg_24h": -2.077385771921336,
+   "chg_7d": -0.0024236057806770184,
+   "chg_30d": -1.3544402707745928,
+   "chg_ytd": 39.26882780269072
   },
   {
    "group": "Commodities",
@@ -60,27 +60,27 @@
    "group": "Commodities",
    "id": "wti",
    "name": "Oil (WTI, front-month)",
-   "price_usd": 81.2,
-   "price_native": 81.2,
+   "price_usd": 81.17,
+   "price_native": 81.17,
    "currency": "USD",
    "source": "yahoo:CL=F",
-   "chg_24h": -3.72302166733667,
-   "chg_7d": -0.38032404380550583,
-   "chg_30d": -1.0359573676330285,
-   "chg_ytd": 41.41414592366832
+   "chg_24h": -3.7585919795285423,
+   "chg_7d": -0.4171293428041013,
+   "chg_30d": -1.0725204375710962,
+   "chg_ytd": 41.3618993180315
   },
   {
    "group": "Commodities",
    "id": "natgas",
    "name": "Natural gas (front-month)",
-   "price_usd": 3.188,
-   "price_native": 3.188,
+   "price_usd": 3.179,
+   "price_native": 3.179,
    "currency": "USD",
    "source": "yahoo:NG=F",
-   "chg_24h": -10.924839245656667,
-   "chg_7d": -11.616304393161275,
-   "chg_30d": -4.062592719931989,
-   "chg_ytd": -13.510583126161645
+   "chg_24h": -11.176306136117494,
+   "chg_7d": -11.865819217647342,
+   "chg_30d": -4.333432326431564,
+   "chg_ytd": -13.754750237787924
   },
   {
    "group": "Indices & macro",
@@ -90,7 +90,7 @@
    "price_native": 25028.963,
    "currency": "USD",
    "source": "yahoo:^IXIC",
-   "chg_24h": 0.046702533022682416,
+   "chg_24h": 1.143549481126274,
    "chg_7d": 2.4929518139934848,
    "chg_30d": 5.458199614008787,
    "chg_ytd": 7.6885531213332134
@@ -103,7 +103,7 @@
    "price_native": 27865.043,
    "currency": "USD",
    "source": "yahoo:^NDX",
-   "chg_24h": -0.1178472157317343,
+   "chg_24h": 1.2234090975687042,
    "chg_7d": 1.6739002367442517,
    "chg_30d": 6.29763629001044,
    "chg_ytd": 10.357263235556097
@@ -116,7 +116,7 @@
    "price_native": 7378.44,
    "currency": "USD",
    "source": "yahoo:^GSPC",
-   "chg_24h": 0.39841074527541664,
+   "chg_24h": 0.8249467035892145,
    "chg_7d": 2.5267473511967165,
    "chg_30d": 2.462823823867801,
    "chg_ytd": 7.785260390037245
@@ -125,14 +125,14 @@
    "group": "Indices & macro",
    "id": "dxy",
    "name": "US Dollar Index (DXY)",
-   "price_usd": 106.352,
-   "price_native": 106.352,
+   "price_usd": 106.331,
+   "price_native": 106.331,
    "currency": "USD",
    "source": "yahoo:DX-Y.NYB",
-   "chg_24h": 0.18085562478098915,
-   "chg_7d": 0.2847684484222046,
-   "chg_30d": 2.448706773132775,
-   "chg_ytd": 8.213269557349173
+   "chg_24h": 0.208273855788557,
+   "chg_7d": 0.2649664687940176,
+   "chg_30d": 2.4284775076536507,
+   "chg_ytd": 8.191902035716252
   },
   {
    "group": "Indices & macro",
@@ -156,7 +156,7 @@
    "price_native": 487.62,
    "currency": "USD",
    "source": "yahoo:AMD",
-   "chg_24h": -3.4301109750986853,
+   "chg_24h": 2.5187084733435094,
    "chg_7d": -3.8566175634386903,
    "chg_30d": 17.990662995823893,
    "chg_ytd": 127.68957399222953
@@ -169,7 +169,7 @@
    "price_native": 342.43,
    "currency": "USD",
    "source": "yahoo:AAPL",
-   "chg_24h": 0.12280056793157039,
+   "chg_24h": 0.26058190338221343,
    "chg_7d": 4.167550438296205,
    "chg_30d": -3.287487526036085,
    "chg_ytd": 25.958220573424274
@@ -182,7 +182,7 @@
    "price_native": 289.42,
    "currency": "USD",
    "source": "yahoo:GOOGL",
-   "chg_24h": -0.2550329655258385,
+   "chg_24h": -0.1724659921964969,
    "chg_7d": 3.3938218478680544,
    "chg_30d": 3.7161844331363776,
    "chg_ytd": -7.533546325878588
@@ -195,7 +195,7 @@
    "price_native": 460.21,
    "currency": "USD",
    "source": "yahoo:MSFT",
-   "chg_24h": 0.31606726905332533,
+   "chg_24h": 0.2832791456966752,
    "chg_7d": 4.783694719722591,
    "chg_30d": -7.240038806219136,
    "chg_ytd": -4.840576352000287
@@ -208,7 +208,7 @@
    "price_native": 394.02,
    "currency": "USD",
    "source": "yahoo:TSLA",
-   "chg_24h": 0.6333941362198173,
+   "chg_24h": 0.47429526737081684,
    "chg_7d": 4.784193090738479,
    "chg_30d": 2.427994047533099,
    "chg_ytd": -12.385484539160622
@@ -221,7 +221,7 @@
    "price_native": 140.81,
    "currency": "USD",
    "source": "yahoo:NVDA",
-   "chg_24h": -0.4454202704551254,
+   "chg_24h": 4.357820828129461,
    "chg_7d": 2.2065730081034296,
    "chg_30d": -9.377014046177425,
    "chg_ytd": -24.498659517426272
@@ -234,7 +234,7 @@
    "price_native": 164.19,
    "currency": "USD",
    "source": "yahoo:QCOM",
-   "chg_24h": -0.5812860623453,
+   "chg_24h": 1.483408624427511,
    "chg_7d": -2.273670990853174,
    "chg_30d": -0.466783876411215,
    "chg_ytd": -4.010524951398016
@@ -247,7 +247,7 @@
    "price_native": 1329.23,
    "currency": "USD",
    "source": "yahoo:LLY",
-   "chg_24h": 1.1228882839354413,
+   "chg_24h": 0.5682012425733306,
    "chg_7d": 0.3192452830188693,
    "chg_30d": -5.566959677397673,
    "chg_ytd": 23.686114337945106
@@ -260,7 +260,7 @@
    "price_native": 273.24,
    "currency": "USD",
    "source": "yahoo:AMZN",
-   "chg_24h": 1.342632203979943,
+   "chg_24h": 0.150281658143828,
    "chg_7d": 5.323211546121272,
    "chg_30d": 8.303938828880502,
    "chg_ytd": 18.377953093206727
@@ -273,7 +273,7 @@
    "price_native": 730.22,
    "currency": "USD",
    "source": "yahoo:META",
-   "chg_24h": 1.0699123683523173,
+   "chg_24h": -0.24861729987043704,
    "chg_7d": 3.753909159601043,
    "chg_30d": 23.80387083047942,
    "chg_ytd": 10.624304305674158
@@ -286,7 +286,7 @@
    "price_native": 154.91,
    "currency": "USD",
    "source": "yahoo:SPCX",
-   "chg_24h": 2.068917203100336,
+   "chg_24h": 3.032918996587753,
    "chg_7d": 1.6403098732502328,
    "chg_30d": 23.130119232260093,
    "chg_ytd": null
@@ -299,7 +299,7 @@
    "price_native": 1365.01,
    "currency": "USD",
    "source": "yahoo:ASML",
-   "chg_24h": -3.091814106757268,
+   "chg_24h": 1.1118518518518512,
    "chg_7d": -2.2339172226511175,
    "chg_30d": 2.166814374850844,
    "chg_ytd": 27.587723504907924
@@ -312,7 +312,7 @@
    "price_native": 143.69,
    "currency": "USD",
    "source": "yahoo:SCCO",
-   "chg_24h": 0.5106276244053929,
+   "chg_24h": 0.8704830314656681,
    "chg_7d": 3.1144554764213104,
    "chg_30d": 4.998168499393772,
    "chg_ytd": 4.219560726702859
@@ -325,7 +325,7 @@
    "price_native": 67.7,
    "currency": "USD",
    "source": "yahoo:CCJ",
-   "chg_24h": 0.4749224690207321,
+   "chg_24h": 1.5144662192524816,
    "chg_7d": -0.17693850687730667,
    "chg_30d": 13.229635329238551,
    "chg_ytd": -26.002840112854
@@ -364,7 +364,7 @@
    "price_native": 54.95,
    "currency": "USD",
    "source": "yahoo:SPUS",
-   "chg_24h": -0.05456446432539392,
+   "chg_24h": 1.0110265784817192,
    "chg_7d": 1.8724534649708076,
    "chg_30d": 1.43991481894096,
    "chg_ytd": 7.5974159552795335
@@ -377,7 +377,7 @@
    "price_native": 28.48,
    "currency": "USD",
    "source": "yahoo:SPWO",
-   "chg_24h": -0.9391304347826072,
+   "chg_24h": 0.3877305516836013,
    "chg_7d": -0.9391304347826072,
    "chg_30d": 2.2988500140242207,
    "chg_ytd": 4.322347237788813
@@ -386,131 +386,131 @@
    "group": "Crypto",
    "id": "btc",
    "name": "Bitcoin",
-   "price_usd": 47037.29,
-   "price_native": 47037.29,
+   "price_usd": 46959.94,
+   "price_native": 46959.94,
    "currency": "USD",
    "source": "yahoo:BTC-USD",
-   "chg_24h": -1.9719885921118243,
-   "chg_7d": 5.058357396663641,
-   "chg_30d": -21.27355808546188,
-   "chg_ytd": -46.248520283221424
+   "chg_24h": -2.1331897727580733,
+   "chg_7d": 4.885595234034124,
+   "chg_30d": -21.403018993649603,
+   "chg_ytd": -46.33691136519262
   },
   {
    "group": "Crypto",
    "id": "eth",
    "name": "Ethereum",
-   "price_usd": 1523.88,
-   "price_native": 1523.88,
+   "price_usd": 1523.26,
+   "price_native": 1523.26,
    "currency": "USD",
    "source": "coingecko:ethereum",
-   "chg_24h": -1.46835,
-   "chg_7d": 12.4149,
-   "chg_30d": -11.953,
-   "chg_ytd": -48.69140459643761
+   "chg_24h": -0.31405,
+   "chg_7d": 12.1032,
+   "chg_30d": -10.8546,
+   "chg_ytd": -48.712279815713536
   },
   {
    "group": "Crypto",
    "id": "xrp",
    "name": "XRP",
-   "price_usd": 0.77428,
-   "price_native": 0.77428,
+   "price_usd": 0.771904,
+   "price_native": 0.771904,
    "currency": "USD",
    "source": "coingecko:ripple",
-   "chg_24h": -0.63497,
-   "chg_7d": 6.0111,
-   "chg_30d": -18.0756,
-   "chg_ytd": -57.93168115114554
+   "chg_24h": 0.23104,
+   "chg_7d": 5.35,
+   "chg_30d": -17.8401,
+   "chg_ytd": -58.06077440627918
   },
   {
    "group": "Crypto",
    "id": "sol",
    "name": "Solana",
-   "price_usd": 59.14,
-   "price_native": 59.14,
+   "price_usd": 58.85,
+   "price_native": 58.85,
    "currency": "USD",
    "source": "coingecko:solana",
-   "chg_24h": -2.04501,
-   "chg_7d": 8.9193,
-   "chg_30d": -18.749,
-   "chg_ytd": -52.506030336525086
+   "chg_24h": -0.94981,
+   "chg_7d": 8.6888,
+   "chg_30d": -18.2273,
+   "chg_ytd": -52.738922646339226
   },
   {
    "group": "Crypto",
    "id": "sui",
    "name": "Sui",
-   "price_usd": 0.572494,
-   "price_native": 0.572494,
+   "price_usd": 0.569024,
+   "price_native": 0.569024,
    "currency": "USD",
    "source": "coingecko:sui",
-   "chg_24h": -0.83483,
-   "chg_7d": 9.0864,
-   "chg_30d": -15.6515,
-   "chg_ytd": -59.222328892892115
+   "chg_24h": 0.03913,
+   "chg_7d": 8.0013,
+   "chg_30d": -15.5353,
+   "chg_ytd": -59.46949046793336
   },
   {
    "group": "Crypto",
    "id": "wld",
    "name": "Worldcoin",
-   "price_usd": 0.257867,
-   "price_native": 0.257867,
+   "price_usd": 0.257682,
+   "price_native": 0.257682,
    "currency": "USD",
    "source": "coingecko:worldcoin-wld",
-   "chg_24h": 3.55635,
-   "chg_7d": 36.0218,
-   "chg_30d": 7.9162,
-   "chg_ytd": -46.45704993274049
+   "chg_24h": 4.29708,
+   "chg_7d": 34.519,
+   "chg_30d": 7.9744,
+   "chg_ytd": -46.495462935421884
   },
   {
    "group": "Crypto",
    "id": "hype",
    "name": "Hyperliquid",
-   "price_usd": 68.19,
-   "price_native": 68.19,
+   "price_usd": 68.25,
+   "price_native": 68.25,
    "currency": "USD",
    "source": "coingecko:hyperliquid",
-   "chg_24h": -0.43357,
-   "chg_7d": 9.4555,
-   "chg_30d": 5.6852,
-   "chg_ytd": 168.02129189619706
+   "chg_24h": 1.2607,
+   "chg_7d": 7.4773,
+   "chg_30d": 7.2211,
+   "chg_ytd": 168.25712233341326
   },
   {
    "group": "Crypto",
    "id": "doge",
    "name": "Dogecoin",
-   "price_usd": 0.04973362,
-   "price_native": 0.04973362,
+   "price_usd": 0.04945966,
+   "price_native": 0.04945966,
    "currency": "USD",
    "source": "coingecko:dogecoin",
-   "chg_24h": -2.87097,
-   "chg_7d": 13.6233,
-   "chg_30d": -12.5838,
-   "chg_ytd": -57.66272821268241
+   "chg_24h": -1.44531,
+   "chg_7d": 12.3742,
+   "chg_30d": -12.1919,
+   "chg_ytd": -57.89594507843346
   },
   {
    "group": "Crypto",
    "id": "wlfi",
    "name": "World Liberty Financial",
-   "price_usd": 0.0065838,
-   "price_native": 0.0065838,
+   "price_usd": 0.00655663,
+   "price_native": 0.00655663,
    "currency": "USD",
    "source": "coingecko:world-liberty-financial",
-   "chg_24h": 1.70095,
-   "chg_7d": 6.0899,
-   "chg_30d": -84.2041,
-   "chg_ytd": -95.4120912786635
+   "chg_24h": 0.9207,
+   "chg_7d": 4.5702,
+   "chg_30d": -84.2444,
+   "chg_ytd": -95.43102464236814
   },
   {
    "group": "Crypto",
    "id": "qnt",
    "name": "Quant",
-   "price_usd": 118.55,
-   "price_native": 118.55,
+   "price_usd": 117.83,
+   "price_native": 117.83,
    "currency": "USD",
    "source": "coingecko:quant-network",
-   "chg_24h": -4.38353,
-   "chg_7d": 6.675,
-   "chg_30d": -25.1911,
-   "chg_ytd": 70.57939973286605
+   "chg_24h": -2.85028,
+   "chg_7d": 4.6851,
+   "chg_30d": -23.5574,
+   "chg_ytd": 69.54340506557239
   },
   {
    "group": "Oil & gas majors",
@@ -533,7 +533,7 @@
    "price_native": 43.03,
    "currency": "USD",
    "source": "yahoo:BP",
-   "chg_24h": 0.8909694267901064,
+   "chg_24h": -0.7610715076253448,
    "chg_7d": 3.9623112697163383,
    "chg_30d": 0.6079016587644992,
    "chg_ytd": 23.89864833620214
@@ -559,7 +559,7 @@
    "price_native": 84.25,
    "currency": "USD",
    "source": "yahoo:TTE",
-   "chg_24h": 1.2133615595274725,
+   "chg_24h": -0.15406169429888547,
    "chg_7d": 4.179543883545651,
    "chg_30d": -1.1150199322416612,
    "chg_ytd": 28.78325031808582
@@ -572,7 +572,7 @@
    "price_native": 159.18,
    "currency": "USD",
    "source": "yahoo:XOM",
-   "chg_24h": 2.1039167619810906,
+   "chg_24h": 0.3214229765804026,
    "chg_7d": 6.028105523777005,
    "chg_30d": 0.6003945510412482,
    "chg_ytd": 32.275224234721115
@@ -585,7 +585,7 @@
    "price_native": 208.5,
    "currency": "USD",
    "source": "yahoo:CVX",
-   "chg_24h": 2.0607992815245555,
+   "chg_24h": 0.10082419733851371,
    "chg_7d": 5.977429184957785,
    "chg_30d": -0.1101881532347091,
    "chg_ytd": 36.80204382268849
@@ -598,7 +598,7 @@
    "price_native": 46.38,
    "currency": "USD",
    "source": "yahoo:SLB",
-   "chg_24h": 1.354898822570643,
+   "chg_24h": 0.23773404181558375,
    "chg_7d": 6.84174190976172,
    "chg_30d": -1.2981520678394187,
    "chg_ytd": 20.844186319032932
@@ -611,7 +611,7 @@
    "price_native": 30.51,
    "currency": "USD",
    "source": "yahoo:HAL",
-   "chg_24h": 1.497007791259158,
+   "chg_24h": 0.5934720631280255,
    "chg_7d": 6.454990099223397,
    "chg_30d": -1.2621347033816626,
    "chg_ytd": 7.961782565092326
@@ -624,7 +624,7 @@
    "price_native": 84.05,
    "currency": "USD",
    "source": "yahoo:WFRD",
-   "chg_24h": 1.9158466786832444,
+   "chg_24h": 0.6225322977402051,
    "chg_7d": 8.577698002539645,
    "chg_30d": 12.75824921876495,
    "chg_ytd": 7.398412606340894
@@ -637,7 +637,7 @@
    "price_native": 48.28,
    "currency": "USD",
    "source": "yahoo:BKR",
-   "chg_24h": 0.41596955351223713,
+   "chg_24h": 1.10994764397906,
    "chg_7d": 5.553122493060531,
    "chg_30d": 5.208107740552039,
    "chg_ytd": 6.016686494045339
@@ -646,7 +646,7 @@
  "errors": [],
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-23T23:59:48Z",
+   "stamp": "2026-12-24T00:59:46Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
@@ -658,13 +658,13 @@
    "expected_live": false
   },
   "gold-api": {
-   "stamp": "2026-12-24T00:00:13Z",
+   "stamp": "2026-12-24T01:00:12Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-24T00:01:09Z",
+   "stamp": "2026-12-24T01:01:02Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
