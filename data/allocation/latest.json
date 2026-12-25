@@ -1,79 +1,79 @@
 {
  "kind": "allocation",
- "date": "2026-12-24",
- "generated_utc": "2026-12-24T04:21Z",
+ "date": "2026-12-25",
+ "generated_utc": "2026-12-25T04:21Z",
  "start_date": "2026-09-29",
  "full": {
-  "running_pct": 4.45,
-  "long_term_pct": 95.55,
-  "since_start_pct": -42.882,
-  "today_pct": 0.367,
-  "gain_on_money_in_pct": -31.081
+  "running_pct": 4.295,
+  "long_term_pct": 95.705,
+  "since_start_pct": -40.403,
+  "today_pct": 0.22,
+  "gain_on_money_in_pct": -28.089
  },
  "running": {
-  "since_start_pct": -21.986,
-  "today_pct": 0.058,
-  "gain_on_money_in_pct": -22.966,
+  "since_start_pct": -21.442,
+  "today_pct": 0.095,
+  "gain_on_money_in_pct": -22.429,
   "weights": [
    {
     "name": "Gold (saved as cash)",
     "group": "Gold",
-    "pct": 20.695
+    "pct": 20.551
    },
    {
     "name": "Eli Lilly (LLY)",
     "group": "Stocks",
-    "pct": 12.051
+    "pct": 12.108
    },
    {
     "name": "Alphabet (GOOGL)",
     "group": "Stocks",
-    "pct": 9.447
+    "pct": 9.446
    },
    {
     "name": "Cameco (CCJ)",
     "group": "Stocks",
-    "pct": 9.393
+    "pct": 9.306
    },
    {
     "name": "Bitcoin",
     "group": "Crypto",
-    "pct": 8.398
+    "pct": 8.717
    },
    {
     "name": "Southern Copper (SCCO)",
     "group": "Stocks",
-    "pct": 8.08
+    "pct": 7.968
    },
    {
     "name": "Ethereum",
     "group": "Crypto",
-    "pct": 7.28
+    "pct": 7.397
    },
    {
     "name": "AMD",
     "group": "Stocks",
-    "pct": 7.168
+    "pct": 7.033
    },
    {
     "name": "ASML",
     "group": "Stocks",
-    "pct": 6.631
+    "pct": 6.489
    },
    {
     "name": "NVIDIA (NVDA)",
     "group": "Stocks",
-    "pct": 5.14
+    "pct": 5.131
    },
    {
     "name": "Solana",
     "group": "Crypto",
-    "pct": 4.571
+    "pct": 4.717
    },
    {
     "name": "Cash (uninvested)",
     "group": "Stocks",
-    "pct": 1.145
+    "pct": 1.137
    }
   ],
   "plan_split": [
@@ -451,11 +451,15 @@
    },
    {
     "date": "2026-12-23",
-    "pct": -22.031
+    "pct": -22.034
    },
    {
     "date": "2026-12-24",
-    "pct": -21.986
+    "pct": -21.516
+   },
+   {
+    "date": "2026-12-25",
+    "pct": -21.442
    }
   ],
   "weekly": [
@@ -521,8 +525,8 @@
    },
    {
     "iso_week": "2026-W52",
-    "to": "2026-12-24",
-    "pct": -0.478
+    "to": "2026-12-25",
+    "pct": 0.216
    }
   ]
  },
@@ -530,10 +534,10 @@
   {
    "name": "Bitcoin (long-term)",
    "valuation": "daily",
-   "share_of_total_pct": 95.55,
-   "since_start_pct": -43.586,
-   "today_pct": 0.381,
-   "gain_on_money_in_pct": -31.418,
+   "share_of_total_pct": 95.705,
+   "since_start_pct": -41.041,
+   "today_pct": 0.226,
+   "gain_on_money_in_pct": -28.324,
    "held_since": "2024",
    "series": [
     {
@@ -882,7 +886,11 @@
     },
     {
      "date": "2026-12-24",
-     "pct": -43.586
+     "pct": -41.174
+    },
+    {
+     "date": "2026-12-25",
+     "pct": -41.041
     }
    ],
    "weekly": [
@@ -948,8 +956,8 @@
     },
     {
      "iso_week": "2026-W52",
-     "to": "2026-12-24",
-     "pct": 1.655
+     "to": "2026-12-25",
+     "pct": 6.24
     }
    ]
   }
@@ -960,5 +968,5 @@
   "Gold is saved as cash until bought; the cash reserve is kept elsewhere and not shown.",
   "Information only, not advice."
  ],
- "published_utc": "2026-12-24T04:27:23Z"
+ "published_utc": "2026-12-25T04:22:52Z"
 }
