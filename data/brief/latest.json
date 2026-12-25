@@ -1,42 +1,38 @@
 {
- "date": "2026-12-24",
- "generated_utc": "2026-12-24T06:10:00Z",
+ "date": "2026-12-25",
+ "generated_utc": "2026-12-25T09:10:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Congress unanimously passes a sweeping AI chip export-control package, 331-0 in the House after unanimous Senate approval; the president's signature is uncertain",
-     "why": "Congress is asserting control over advanced-chip licensing, tracking requirements and allied chipmaking-equipment sales to China, which puts a hard legal ceiling on a revenue stream that chip suppliers have lobbied to protect.",
+     "headline": "Micron falls roughly 7-8% after a record quarter, with the stock up about 176% on the year",
+     "why": "A beat with only a marginally better outlook was not enough, which shows the AI memory trade is priced for more than good results.",
      "sources": [
       {
-       "title": "US Congress unanimously passes act to curb AI chip transfers",
-       "url": "https://www.theweek.in/news/world/2026/12/22/us-congress-unanimously-passes-act-to-curb-ai-chip-transfers1.html"
+       "title": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025",
+       "url": "https://www.bbntimes.com/global-economy/s-p-500-today-index-closes-up-1-46-at-7-301-33-capping-its-best-three-day-run-since-april-2025"
       }
      ]
     },
     {
-     "headline": "China is reported to be weighing broad rare-earth export curbs in response to the new US chip rules, possibly extending to foreign chipmaking equipment",
-     "why": "Retaliation through rare earths would hit the same chip and hardware supply chains the US bill is trying to wall off, and China's current rare-earth restrictions are already due to lapse on 10 January 2027.",
+     "headline": "Bloomberg Intelligence flags OpenAI growing just 1% in November as a sign of token-price pressure on AI labs",
+     "why": "If labs earn less per token than they spend on compute, the out-year revenue estimates for chip and memory makers are the ones at risk, though 2027 orders look covered by long lead times.",
      "sources": [
       {
-       "title": "Techmeme, 23 December 2026 headlines",
-       "url": "https://www.techmeme.com/m/?nab=05we9k"
-      },
-      {
-       "title": "US Congress unanimously passes act to curb AI chip transfers",
-       "url": "https://www.theweek.in/news/world/2026/12/22/us-congress-unanimously-passes-act-to-curb-ai-chip-transfers1.html"
+       "title": "OpenAI Grew 1% in November, Bloomberg's Singh Says: Pressure Even on the Frontier Labs",
+       "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry"
       }
      ]
     },
     {
-     "headline": "AI-assisted attacks are hitting enterprise software: a vendor took its cloud IT-management platform offline after customer credentials were exposed, and researchers found 8,000+ malicious AI coding add-ons spreading an infostealer",
-     "why": "Attackers are using AI agents and poisoned developer tooling against the software supply chain, so the security cost of AI adoption is now showing up in outages and credential theft rather than only in forecasts.",
+     "headline": "Congressional negotiators fold three chip export-control bills into the FY2027 defense authorization text",
+     "why": "If the bill passes, limits on advanced AI chip sales move from agency rules into statute, which is much harder for a future administration to loosen.",
      "sources": [
       {
-       "title": "Techmeme, 23 December 2026 headlines",
-       "url": "https://www.techmeme.com/m/?nab=05we9k"
+       "title": "Chip Observer: December 2026",
+       "url": "https://techinsights.com/ja/node/62015"
       }
      ]
     }
@@ -46,32 +42,32 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin slips below $46,000 after about $900M of weekly US spot ETF outflows, including a six-session withdrawal streak of roughly $1.15B",
-     "why": "Persistent fund redemptions mean the marginal buyer is missing, so rallies lack follow-through until flows turn.",
+     "headline": "Bitcoin holds near $46,500, about 63% below its October 2025 peak, with $44,000 the support to watch",
+     "why": "A failure at $45,500-$46,000 opens a move below $44,000, while the first upside test is the $47,500 area and then $50,000.",
      "sources": [
       {
-       "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-       "url": "https://cointelegraph.com/news/bitcoin-slips-46k-900m-weekly-etf-outflows"
+       "title": "Bitcoin Price Today: BTC Holds Near $46,500 as ETF Outflows Pause and Extreme Fear Lingers Before Christmas",
+       "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
       }
      ]
     },
     {
-     "headline": "Bitcoin tags an intraday low near $44,550 amid 'extreme fear' sentiment; one analyst cited $50,000 as resistance and $40,800-$43,400 as support, with the asset down roughly 47% in 2026",
-     "why": "The $40,800-$43,400 zone is the level that, if lost, would confirm a deeper leg down in a year already marked by record ETF outflows.",
+     "headline": "US spot bitcoin ETFs post $902 million of net outflows for December 14-18",
+     "why": "Persistent fund selling is the clearest sign that institutional demand is not yet absorbing supply at current prices.",
      "sources": [
       {
-       "title": "Crypto slides amid 'extreme fear' sentiment (Benzinga, 21 December 2026)",
-       "url": "https://www.benzinga.com/node/64364064"
+       "title": "Bitcoin BTC price struggles below $46,000 as ETF selling reaches $902 million",
+       "url": "https://coincentral.com/bitcoin-btc-price-struggles-below-46000-as-etf-selling-reaches-902-million/"
       }
      ]
     },
     {
-     "headline": "Spot Ether ETFs record $47.8M of net inflows, ending an 11-week outflow streak, while about $9.5B of bitcoin options expire on 25 December",
-     "why": "A first inflow in nearly three months is a small sign of stabilization in Ether, and a large expiry in thin holiday liquidity raises the odds of sharp, short-lived price swings.",
+     "headline": "Standard Chartered cuts its year-end 2026 bitcoin forecast to $60,000",
+     "why": "Even after the cut the target sits about 28% above the market, so the forecast is a marker of how far sentiment has fallen rather than a signal on direction.",
      "sources": [
       {
-       "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-       "url": "https://cointelegraph.com/news/bitcoin-slips-46k-900m-weekly-etf-outflows"
+       "title": "Bitcoin BTC price struggles below $46,000 as ETF selling reaches $902 million",
+       "url": "https://coincentral.com/bitcoin-btc-price-struggles-below-46000-as-etf-selling-reaches-902-million/"
       }
      ]
     }
@@ -81,40 +77,44 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Markets price roughly an 83-85% chance of another quarter-point Fed hike on 27 January, after the 9 December hike to 4.00%-4.25%",
-     "why": "Rate-futures pricing shows traders expect tightening to continue into 2027, which keeps the dollar firm and pressures rate-sensitive assets such as gold, crypto and long-duration equities.",
+     "headline": "November core PCE inflation rises to 3.4% year over year, the highest since late 2023; headline eases to 3.8%",
+     "why": "The monthly core gain of 0.2% was in line, but the annual rate is still moving the wrong way, which keeps the Fed on its tightening path.",
      "sources": [
       {
-       "title": "Global markets rally despite rising yields and Fed tightening risks (FX Empire)",
-       "url": "https://www.fxempire.com/forecasts/article/global-markets-rally-despite-rising-yields-and-fed-tightening-risks-1654118"
+       "title": "US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%",
+       "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
       },
       {
-       "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested (investingLive)",
-       "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+       "title": "US core PCE inflation rises to 3.4%, highest since November 2023",
+       "url": "https://cryptobriefing.com/us-core-pce-inflation-rises-3-4-percent/"
       }
      ]
     },
     {
-     "headline": "Renewed attacks on tankers and energy infrastructure around the Strait of Hormuz, Iraq and Saudi Arabia's Jazan port, alongside an Iranian vow to break the US naval blockade, keep an energy-risk premium in markets",
-     "why": "Shipping and infrastructure disruptions feed directly into oil prices and inflation expectations, which is what is keeping the Fed leaning toward more hikes.",
+     "headline": "The 10-year Treasury yield sits at 4.98%, just under 5%, after the Fed's December hike to 4.00%-4.25%; markets price about an 85% chance of another in January",
+     "why": "A 10-year yield near 5% tightens financial conditions for every risk asset and makes rate-sensitive holdings like gold and long-duration tech harder to hold.",
      "sources": [
       {
-       "title": "Daily financial forex market recap, 21 December 2026 (Babypips)",
-       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+       "title": "Treasury Yields Hold Steady Near 5% as Holiday-Shortened Week Begins With Key Inflation Report Ahead",
+       "url": "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/"
       },
       {
-       "title": "Global markets rally despite rising yields and Fed tightening risks (FX Empire)",
-       "url": "https://www.fxempire.com/forecasts/article/global-markets-rally-despite-rising-yields-and-fed-tightening-risks-1654118"
+       "title": "US core PCE inflation rises to 3.4%, highest since November 2023",
+       "url": "https://cryptobriefing.com/us-core-pce-inflation-rises-3-4-percent/"
       }
      ]
     },
     {
-     "headline": "November PCE inflation (core forecast about 3.3-3.4% year over year) was due 23 December, the first read since the Fed's hike",
-     "why": "It is the Fed's preferred inflation gauge, so a hot or cool print resets the number of hikes priced for 2027; this brief could not verify the released figures.",
+     "headline": "Iran widens attacks on tankers while Houthi strikes hit Saudi energy sites; Washington says it has no immediate plan for further strikes",
+     "why": "Attacks on ship-to-ship transfers target the workaround that has kept Gulf exports flowing, which is why oil reacts even when physical supply holds.",
      "sources": [
       {
-       "title": "US PCE preview: core inflation near a peak or still climbing, as Fed hike path is tested (investingLive)",
-       "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+       "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
+       "url": "https://nationthailand.com/news/world/40074861"
+      },
+      {
+       "title": "What pushed oil up 3.7% as tanker strikes reached Iraq's Basra port",
+       "url": "https://kalkine.ca/news/mining/what-pushed-oil-up-37-as-tanker-strikes-reached-iraqs-basra-port-and-brent-ended-at-9390-usd"
       }
      ]
     }
@@ -124,34 +124,32 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold falls to a three-week low, with an intraday low of $3,567.71 on 22 December and spot near $3,593, as the 10-year Treasury yield holds above 5%",
-     "why": "Gold is trading as a rates story rather than a safe haven: with hikes priced, the opportunity cost of holding a non-yielding asset outweighs dollar softness and geopolitical risk.",
+     "headline": "Brent settles at $93.90 on December 22, up 3.7% to its highest in nearly three weeks, then slips back near $90.60",
+     "why": "The one-day swing shows how much of the crude price is now headline risk from tanker attacks rather than measured supply loss.",
      "sources": [
       {
-       "title": "Gold price forecast: gold falls below $3,600 as oil prices surge (Coinpaper)",
-       "url": "https://coinpaper.com/41057/gold-price-forecast-gold-falls-below-3-600-as-oil-prices-surge"
-      },
-      {
-       "title": "Daily financial forex market recap, 21 December 2026 (Babypips)",
-       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+       "title": "What pushed oil up 3.7% as tanker strikes reached Iraq's Basra port",
+       "url": "https://kalkine.ca/news/mining/what-pushed-oil-up-37-as-tanker-strikes-reached-iraqs-basra-port-and-brent-ended-at-9390-usd"
       }
      ]
     },
     {
-     "headline": "Crude holds near elevated levels on Middle East supply fears: Brent around $91 and WTI about $82.5 on 21 December, after a gain of roughly 6% in the prior week",
-     "why": "Oil is the transmission channel from Gulf shipping risk to headline inflation, so another leg higher would strengthen the case for further rate hikes.",
+     "headline": "Brent is up about 49% on the year even as forecasts still call for a global oil surplus in 2027",
+     "why": "The gap between a rising spot price and a bearish forward balance is the key tension: further Gulf disruption is what could break the surplus forecast.",
      "sources": [
       {
-       "title": "Global markets rally despite rising yields and Fed tightening risks (FX Empire)",
-       "url": "https://www.fxempire.com/forecasts/article/global-markets-rally-despite-rising-yields-and-fed-tightening-risks-1654118"
-      },
+       "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
+       "url": "https://nationthailand.com/news/world/40074861"
+      }
+     ]
+    },
+    {
+     "headline": "Gold slips below $3,590 after four straight losing sessions, more than 35% under its late-January record",
+     "why": "Higher rate-hike odds and a firmer dollar are outweighing the war premium, leaving gold on course for its steepest annual drop since 2013.",
+     "sources": [
       {
-       "title": "Daily financial forex market recap, 21 December 2026 (Babypips)",
-       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
-      },
-      {
-       "title": "Gold price forecast: gold falls below $3,600 as oil prices surge (Coinpaper)",
-       "url": "https://coinpaper.com/41057/gold-price-forecast-gold-falls-below-3-600-as-oil-prices-surge"
+       "title": "Gold Extends Losing Streak on Strong US Data",
+       "url": "https://tradingeconomics.com/commodity/gold/news/612216"
       }
      ]
     }
@@ -161,37 +159,41 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes at 7,349 on 21 December, its fourth straight gain and highest close since 3 December, about 6% below the 6 October record",
-     "why": "A 6.6% four-day rebound erased the December loss, but the index has not reclaimed the record, so the open question is whether buyers can hold the rebound through year-end.",
+     "headline": "S&P 500 closes at 7,378.44 on December 23, holding above 7,200 support and approaching 7,400 resistance",
+     "why": "The index rebounded 5.9% off its December 15 low and held the 7,200 level on the way up; a close above 7,400 would put it within about 5% of its record.",
      "sources": [
       {
-       "title": "A fourth straight gain erases the S&P 500's December loss as megacaps take the lead (TheStreet)",
-       "url": "https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead"
+       "title": "How major US stock indexes fared Wednesday 12/23/2026",
+       "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+      },
+      {
+       "title": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025",
+       "url": "https://www.bbntimes.com/global-economy/s-p-500-today-index-closes-up-1-46-at-7-301-33-capping-its-best-three-day-run-since-april-2025"
       }
      ]
     },
     {
-     "headline": "The 10-year Treasury yield reclaims 5% (about 5.02% on 21 December) while the dollar index sits near 106.2",
-     "why": "A 10-year yield holding above 5% is the macro ceiling on equity multiples and the main headwind for gold and bitcoin; a close back below it would ease that pressure.",
+     "headline": "Dow Jones Industrial Average closes at 50,106.46 on December 23, back above the 50,000 level",
+     "why": "The index is up 1.1% on the week, so holding the 50,000 level would show the recovery extending beyond a single session.",
      "sources": [
       {
-       "title": "Daily financial forex market recap, 21 December 2026 (Babypips)",
-       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+       "title": "How major US stock indexes fared Wednesday 12/23/2026",
+       "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
       }
      ]
     },
     {
-     "headline": "S&P 500 rebounded more than 3% on Thursday 17 December and 1.5% on Friday 18 December, led by beaten-up semiconductors, yet was still more than 6% below its record",
-     "why": "The violent two-way swings in chip stocks show AI-spending doubts still drive index direction, so a failed hold of the rebound would point back to the December lows.",
+     "headline": "The 10-year Treasury yield finishes December 18 at 4.978%, 2.2 basis points short of 5%",
+     "why": "A move through 5% would put long-term borrowing costs at a level that pressures equity valuations and keeps rate-hike bets alive.",
      "sources": [
       {
-       "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally (Reuters via GV Wire)",
-       "url": "https://gvwire.com/2026/12/18/inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/"
+       "title": "Treasury Yields Hold Steady Near 5% as Holiday-Shortened Week Begins With Key Inflation Report Ahead",
+       "url": "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-24T06:08:23Z"
+ "published_utc": "2026-12-25T06:14:18Z"
 }
