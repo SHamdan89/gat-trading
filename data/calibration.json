@@ -1,12 +1,12 @@
 {
- "updated_utc": "2026-12-19T02:07:20Z",
+ "updated_utc": "2026-12-26T02:08:17Z",
  "note": "Measures the FROZEN formula's trailing coverage. Never re-fits. Headline = parameters v3 only; versions are never pooled.",
  "params_version": 3,
- "trailing_weeks": 10,
+ "trailing_weeks": 11,
  "per_asset": {
   "btc": {
-   "n": 10,
-   "coverage": 0.7
+   "n": 11,
+   "coverage": 0.7273
   },
   "dxy": {
    "n": 8,
@@ -34,8 +34,8 @@
   }
  },
  "pooled": {
-  "n": 65,
-  "coverage": 0.6923
+  "n": 66,
+  "coverage": 0.697
  },
  "band": [
   0.7,
@@ -82,11 +82,11 @@
    "flag": "OK"
   },
   "3": {
-   "trailing_weeks": 10,
+   "trailing_weeks": 11,
    "per_asset": {
     "btc": {
-     "n": 10,
-     "coverage": 0.7
+     "n": 11,
+     "coverage": 0.7273
     },
     "dxy": {
      "n": 8,
@@ -114,8 +114,8 @@
     }
    },
    "pooled": {
-    "n": 65,
-    "coverage": 0.6923
+    "n": 66,
+    "coverage": 0.697
    },
    "flag": "COVERAGE-DRIFT"
   }
