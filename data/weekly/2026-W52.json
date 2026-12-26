@@ -1,0 +1,770 @@
+{
+ "schema": 1,
+ "week": "2026-W52",
+ "forecast_week": "2026-W53",
+ "review_friday": "2026-12-25",
+ "generated_utc": "2026-12-26T02:08:17Z",
+ "vintage": {
+  "asof": "2026-12-26",
+  "note": null
+ },
+ "params_version": 3,
+ "calendar_frozen": {
+  "source_file": "config/macro_calendar.json",
+  "calendar_schema": 2,
+  "calendar_updated": "2026-08-23",
+  "sha256": "7c30990fad0abb0083848754e6b19fdc2ff69b8ad6519f740e3d0f3850411329",
+  "frozen_utc": "2026-12-26T02:08:17Z",
+  "gate_window_days": 7,
+  "horizon_days": 28,
+  "events": [
+   {
+    "date": "2027-01-22",
+    "name": "Bank of Japan monetary policy decision",
+    "kind": "BoJ",
+    "scope": "market_wide",
+    "primary": "dxy",
+    "instruments": [
+     "dxy",
+     "spx",
+     "ndx"
+    ],
+    "time_local": "around midday Asia/Tokyo",
+    "confirmed": "official",
+    "note": "Day 2 of the 21-22 January meeting.",
+    "source": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm"
+   }
+  ],
+  "note": "The macro calendar as it stood when this review was generated. Declines in this review were gated on THIS copy and nothing else. An event absent here could not have gated this review, whatever the live calendar says now."
+ },
+ "nominal_coverage": 0.8,
+ "assets": [
+  {
+   "id": "gold",
+   "name": "Gold (front-month)",
+   "price": 3646.699951,
+   "price_date": "2026-12-24",
+   "week_change_pct": -0.848,
+   "signals": {
+    "trend_score": -0.5859,
+    "trend_components": {
+     "21": 0.348,
+     "63": -1.2905,
+     "126": -0.686,
+     "252": -0.7152
+    },
+    "z21": 0.348,
+    "range_pos_252d": 0.0728,
+    "sigma_daily": 0.016408,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:GC=F",
+   "price_basis_note": "COMEX front-month futures price, not spot - the same quote as the Markets tab; level and volatility from one series",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 3646.699951,
+     "lo": 3484.774885,
+     "hi": 3855.274274,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 3646.699951,
+     "lo": 3380.146168,
+     "hi": 4184.979957,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Buy",
+   "stance": {
+    "state": "Buy",
+    "flip_level": 3535.800049,
+    "flip_to": "Wait",
+    "confidence": 0.5111,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "Gold's 63-, 126- and 252-day trend readings are all negative (combined trend score -0.59), and price sits at only 7% of its 252-day range, close to the bottom. The 21-day reading is mildly positive (+0.35), so the latest bounce is real but small against the larger downtrend. Daily volatility of about 1.6% sets the wide one-week range of roughly 3,485 to 3,855, and the stance flips from Buy to Wait below 3,536.",
+    "macro": "Gold futures closed the previous week 2.10% lower as central banks kept signalling restrictive policy. The core PCE price index rose 3.4% year over year in November, and markets are pricing an 85% probability of a 25-basis-point Fed rate hike next month. Gold is still more than 35% below its late-January record and on track for its steepest annual decline since 2013.",
+    "long_term": "Gold remains in a structural drawdown from its January record, with the 252-day trend negative and price near the low end of the year's range. Higher policy rates and a firm dollar are the standing headwinds, and central-bank buying is the standing support.",
+    "eoy_scenarios": {
+     "central": "Gold grinds sideways to modestly higher: the hikes priced for early 2027 are delivered but not exceeded, the dollar stops rising, and steady official-sector buying cushions each dip.",
+     "upside": "Inflation cools faster than feared or the Fed signals a pause sooner than priced, the dollar softens and a fresh geopolitical shock revives safe-haven demand, letting gold retrace part of its drawdown.",
+     "downside": "The Fed hikes more than priced, long-term yields keep rising and the dollar extends its run, pushing gold through its November lows as holders keep selling."
+    },
+    "citations": [
+     {
+      "title": "Gold Price Weekly Review, December 14-18, 2026",
+      "url": "https://stockmarketwatch.com/metal/gold/reports/week-of-december-14-2026",
+      "date": "2026-12-18"
+     },
+     {
+      "title": "Gold price and news - Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/gold",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "silver",
+   "name": "Silver (front-month)",
+   "price": 42.424,
+   "price_date": "2026-12-24",
+   "week_change_pct": -0.753,
+   "signals": {
+    "trend_score": -0.8235,
+    "trend_components": {
+     "21": 0.2916,
+     "63": -1.7441,
+     "126": -1.1117,
+     "252": -0.73
+    },
+    "z21": 0.2916,
+    "range_pos_252d": 0.0316,
+    "sigma_daily": 0.030326,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:SI=F",
+   "price_basis_note": "COMEX front-month futures price, not spot - the same quote as the Markets tab; level and volatility from one series",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 42.424,
+     "lo": 38.590613,
+     "hi": 47.058918,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 42.424,
+     "lo": 36.342766,
+     "hi": 51.987562,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Buy",
+   "stance": {
+    "state": "Buy",
+    "flip_level": 40.051998,
+    "flip_to": "Wait",
+    "confidence": 0.5111,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "Silver's 63-, 126- and 252-day trend readings are all clearly negative (combined trend score -0.82), and price sits at just 3% of its 252-day range, essentially at the bottom. The 21-day reading is slightly positive (+0.29), which fits the small bounce this week. Daily volatility near 3.0% is about double gold's, which is why the one-week range is so wide, roughly 38.6 to 47.1; the stance flips from Buy to Wait below 40.05.",
+    "macro": "Spot silver fell 2.19% in the previous week to close at $42.657, pressured by a resurgent US Dollar Index. Silver climbed above $42.50 an ounce on Thursday as the US dollar weakened, but stayed near the 15-month lows reached in November. Silver has plunged more than 65% from its record high of nearly $122 an ounce in late January 2026.",
+    "long_term": "Silver is deep in a multi-month decline from its January record and trades near the bottom of its 252-day range. It tends to follow gold's direction with larger swings, and it also carries industrial-demand risk if technology investment slows.",
+    "eoy_scenarios": {
+     "central": "Silver stays range-bound in the low 40s with larger swings than gold, following the same rate and dollar backdrop without a clear break either way.",
+     "upside": "A softer dollar and easing rate-hike pricing lift precious metals, and stable industrial demand lets silver rebound faster than gold from its depressed level.",
+     "downside": "Tighter policy, a stronger dollar and weaker technology-sector investment combine to hit both investment and industrial demand, sending silver to fresh lows."
+    },
+    "citations": [
+     {
+      "title": "Silver Price Weekly Review, December 14-18, 2026",
+      "url": "https://stockmarketwatch.com/metal/silver/reports/week-of-december-14-2026",
+      "date": "2026-12-18"
+     },
+     {
+      "title": "Silver price and news - Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/silver",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wti",
+   "name": "Oil (WTI)",
+   "price": 80.93,
+   "price_date": "2026-12-24",
+   "week_change_pct": -0.394,
+   "signals": {
+    "trend_score": 0.077,
+    "trend_components": {
+     "21": -0.1177,
+     "63": -0.5995,
+     "126": 0.4666,
+     "252": 0.5584
+    },
+    "z21": -0.1177,
+    "range_pos_252d": 0.4379,
+    "sigma_daily": 0.026615,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:CL=F",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 80.93,
+     "lo": 74.387073,
+     "hi": 87.670388,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 80.93,
+     "lo": 69.555578,
+     "hi": 94.978819,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Flat",
+   "stance": {
+    "state": "Flat",
+    "flip_level": 88.862238,
+    "flip_to": "Hold",
+    "confidence": 0.8038,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "Oil's trend score is essentially flat (+0.08): the 126- and 252-day readings are positive, but the 21- and 63-day readings are negative, so the shorter trend has cooled. Price sits at 44% of its 252-day range, close to the middle, and daily volatility is about 2.7%. With no strong trend or range extreme, the stance is Flat, meaning the expectation is that price stays inside the published weekly range; it would flip to Hold above 88.86.",
+    "macro": "Oil fell around 0.7% for the week, reversing a nearly 6% gain in the previous week. WTI fell 1.2% to $80.26 on Thursday after the US president said there were no immediate plans for further military action against Iran. US commercial crude inventories rose by 828,000 barrels in the latest weekly report, defying expectations for a drawdown.",
+    "long_term": "Oil is up sharply on the year because of supply disruption tied to the Middle East conflict, but the last month has been a pullback from that peak. The standing picture is a market whose direction depends on shipping and conflict headlines more than on demand.",
+    "eoy_scenarios": {
+     "central": "Oil trades in a broad range around current levels as Middle East supply risk and shipping disruption are balanced by firm inventories and rising rig counts.",
+     "upside": "Renewed military action or a fresh disruption to shipping through the Strait of Hormuz tightens supply and pushes crude back toward its recent highs.",
+     "downside": "De-escalation restores shipping flows while inventories keep building, and a softer growth outlook pulls crude lower."
+    },
+    "citations": [
+     {
+      "title": "Crude oil price and news - Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/crude-oil",
+      "date": "2026-12-24"
+     },
+     {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "btc",
+   "name": "Bitcoin",
+   "price": 49944.71875,
+   "price_date": "2026-12-26",
+   "week_change_pct": 9.281,
+   "signals": {
+    "trend_score": -0.8992,
+    "trend_components": {
+     "21": 0.5379,
+     "63": -1.6602,
+     "126": -1.3742,
+     "252": -1.1003
+    },
+    "z21": 0.5379,
+    "range_pos_252d": 0.1589,
+    "sigma_daily": 0.040159,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:BTC-USD",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 49944.71875,
+     "lo": 44501.318825,
+     "hi": 57259.419469,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 49944.71875,
+     "lo": 37695.47766,
+     "hi": 72349.007615,
+     "steps": 27,
+     "coverage": 0.8
+    }
+   },
+   "state": "Wait",
+   "stance": {
+    "state": "Wait",
+    "flip_level": 55523.475319,
+    "flip_to": "Flat",
+    "confidence": 0.4458,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": {
+    "week": "2026-W51",
+    "stance": "Wait",
+    "stance_hit": false,
+    "range_hit": true,
+    "realized_pct": 4.726
+   },
+   "words": {
+    "technical": "Bitcoin's 63-, 126- and 252-day trend readings are all deeply negative (combined trend score -0.90), and price sits at 16% of its 252-day range. The 21-day reading is positive (+0.54) after a rebound of about 9% this week, but that is a bounce inside a downtrend rather than a trend change. Daily volatility is about 4.0%, so the one-week range is very wide, roughly 44,500 to 57,300; the stance is Wait, and it would move to Flat above 55,523.",
+    "macro": "Bitcoin rose 5.9% on Thursday to $49,756 as tensions with Iran eased and the US and China extended their trade truce. US spot Bitcoin ETFs are on track to record their first year of net outflows, as investors have pulled nearly $7.8 billion from the funds this year. The rebound was helped by falling oil prices, a recovery in technology stocks and easing concerns over quantum computing.",
+    "long_term": "Bitcoin is in a deep annual drawdown, with a negative 252-day trend and persistent ETF outflows. A durable recovery would need sustained fund inflows and a calmer rate and dollar backdrop.",
+    "eoy_scenarios": {
+     "central": "Bitcoin consolidates in a wide band around the current level, with rebounds fading while fund flows stay weak and rate-hike pricing keeps risk appetite capped.",
+     "upside": "Fund inflows return, the dollar eases and quantum-security worries fade, allowing a recovery above 50,000 to extend as short sellers are forced to cover.",
+     "downside": "Thin liquidity, further institutional selling and a stronger dollar push bitcoin back toward the early-December lows near 41,000."
+    },
+    "citations": [
+     {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "date": "2026-12-24"
+     },
+     {
+      "title": "Bitcoin tops $48,000 as oil prices fall, quantum fears ease",
+      "url": "https://aa.com.tr/en/economy/bitcoin-tops-48-000-as-oil-prices-fall-quantum-fears-ease/4170063",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "spx",
+   "name": "S&P 500",
+   "price": 7430.930176,
+   "price_date": "2026-12-24",
+   "week_change_pct": 1.775,
+   "signals": {
+    "trend_score": 0.1751,
+    "trend_components": {
+     "21": 0.5287,
+     "63": -0.3717,
+     "126": 0.0839,
+     "252": 0.4596
+    },
+    "z21": 0.5287,
+    "range_pos_252d": 0.737,
+    "sigma_daily": 0.014775,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:^GSPC",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 7430.930176,
+     "lo": 7115.417205,
+     "hi": 7784.231432,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 7430.930176,
+     "lo": 6842.551835,
+     "hi": 8088.610881,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Flat",
+   "stance": {
+    "state": "Flat",
+    "flip_level": 7612.115444,
+    "flip_to": "Hold",
+    "confidence": 0.8038,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "The S&P 500's trend score is mildly positive (+0.18): the 21- and 252-day readings are positive and the 63-day is negative, so the index is recovering inside a longer uptrend. Price sits at 74% of its 252-day range with daily volatility of about 1.5%. That mix gives no strong directional edge, so the stance is Flat, and it would flip to Hold above 7,612.",
+    "macro": "The S&P 500 rose 0.7% on Thursday to 7,430.93, gaining 1.8% for the week. Renewed strength in stocks tied to the build-out of artificial intelligence data centres has helped to steady Wall Street, and the index is back within five per cent of its all-time high after falling nearly 12 per cent. The 10-year Treasury yield stayed at 5.03 per cent, and another dip in oil prices helped to keep yields in check.",
+    "long_term": "The index remains in a longer-term uptrend and sits within five per cent of its record, but it depends heavily on artificial-intelligence leadership and is exposed to higher rates and long-term yields near 5%.",
+    "eoy_scenarios": {
+     "central": "The S&P 500 drifts modestly higher with earnings growth, while high long-term yields and rate-hike pricing limit multiple expansion.",
+     "upside": "Artificial-intelligence spending keeps lifting earnings and inflation cools, easing yields and carrying the index to new records.",
+     "downside": "Rate hikes beyond what is priced, higher long-term yields or new chip-export restrictions trigger another valuation reset like the one seen earlier in December."
+    },
+    "citations": [
+     {
+      "title": "Indexes Wrap Up Winning Week",
+      "url": "https://www.newser.com/story/402269/indexes-wrap-up-winning-week.html",
+      "date": "2026-12-24"
+     },
+     {
+      "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
+      "url": "https://globalnews.ca/news/12206125/stock-markets-wall-street-christmas/",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ndx",
+   "name": "Nasdaq 100",
+   "price": 28003.509766,
+   "price_date": "2026-12-24",
+   "week_change_pct": 0.635,
+   "signals": {
+    "trend_score": 0.109,
+    "trend_components": {
+     "21": 0.7998,
+     "63": -0.5349,
+     "126": -0.2012,
+     "252": 0.3721
+    },
+    "z21": 0.7998,
+    "range_pos_252d": 0.6106,
+    "sigma_daily": 0.021031,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:^NDX",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 28003.509766,
+     "lo": 26413.628123,
+     "hi": 30056.888521,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 28003.509766,
+     "lo": 25111.051553,
+     "hi": 31979.933012,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Flat",
+   "stance": {
+    "state": "Flat",
+    "flip_level": 29380.029371,
+    "flip_to": "Hold",
+    "confidence": 0.8038,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "The Nasdaq 100's trend score is mildly positive (+0.11): the 21- and 252-day readings are positive, while the 63- and 126-day readings are negative. Price sits at 61% of its 252-day range, and daily volatility of about 2.1% is higher than the S&P 500's. With the signals split, the stance is Flat, and it would flip to Hold above 29,380.",
+    "macro": "The Nasdaq 100 lost 1.33% on Tuesday and recovered most of it on Wednesday, rising 1.22% to 27,865.04. Congress approved a bill earlier this week designed to keep the most advanced US chips and chipmaking equipment out of China. The US and China extended their trade agreement until July 10, 2027.",
+    "long_term": "The index is in a longer-term uptrend but has been far more volatile than the broad market, with large swings in chip and software shares. Its direction depends on artificial-intelligence leadership and on export-policy headlines.",
+    "eoy_scenarios": {
+     "central": "The Nasdaq 100 trends sideways to modestly higher, with chip and software leadership rotating and large daily swings continuing.",
+     "upside": "Export restrictions are softened or delayed, artificial-intelligence demand stays strong and yields ease, extending the recent rebound toward the year's high.",
+     "downside": "The chip-export legislation becomes law, China retaliates and long-term yields rise further, repeating the sharp drawdown seen earlier in the month."
+    },
+    "citations": [
+     {
+      "title": "Nasdaq 100 Morning Analysis, 24 December 2026",
+      "url": "https://aktiencheck.de/en/artikel/nasdaq-100-analyse-am-morgen-2026-12-24",
+      "date": "2026-12-24"
+     },
+     {
+      "title": "Wall Street closed positive ahead of Christmas break on trade optimism",
+      "url": "https://globalnews.ca/news/12206125/stock-markets-wall-street-christmas/",
+      "date": "2026-12-24"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dxy",
+   "name": "US Dollar Index",
+   "price": 106.059998,
+   "price_date": "2026-12-24",
+   "week_change_pct": -0.216,
+   "signals": {
+    "trend_score": 1.467,
+    "trend_components": {
+     "21": 1.2846,
+     "63": 1.8361,
+     "126": 1.2659,
+     "252": 1.4813
+    },
+    "z21": 1.2846,
+    "range_pos_252d": 0.9462,
+    "sigma_daily": 0.003692,
+    "trend_weight_in_numbers": 0.0
+   },
+   "source": "yahoo:DX-Y.NYB",
+   "forecast": {
+    "next_week": {
+     "target_date": "2027-01-01",
+     "base": 106.059998,
+     "lo": 104.912042,
+     "hi": 107.257369,
+     "steps": 6,
+     "coverage": 0.8
+    },
+    "next_month": {
+     "target_date": "2027-01-22",
+     "base": 106.059998,
+     "lo": 103.967168,
+     "hi": 108.361855,
+     "steps": 21,
+     "coverage": 0.8
+    }
+   },
+   "state": "Hold",
+   "stance": {
+    "state": "Hold",
+    "flip_level": 103.128462,
+    "flip_to": "Flat",
+    "confidence": 0.5688,
+    "confidence_meaning": "historical probability that this stance's one-week claim holds (backtest, pooled)"
+   },
+   "last_week": null,
+   "words": {
+    "technical": "The dollar index shows the strongest trend of the seven markets: all four trend windows are positive (combined trend score +1.47), and price sits at 95% of its 252-day range, close to the top. Daily volatility is low, about 0.4%, which keeps the one-week range narrow at roughly 104.9 to 107.3. The stance is Hold, and it would flip to Flat below 103.13.",
+    "macro": "The dollar recorded its eighth straight week of gains in the week ended December 18, the best run since November 2024. The dollar index edged lower to around 106.2 but remained close to its highest level since February 2025. Traders put the implied probability of a January rate hike at 85% and still price in two further hikes in early 2027.",
+    "long_term": "The dollar has strengthened for most of the second half of the year as the Fed moved toward hikes. The standing picture is an uptrend that depends on rate expectations staying high relative to other central banks.",
+    "eoy_scenarios": {
+     "central": "The dollar stays firm near its highs while the Fed's hiking path remains ahead of other central banks, with only small pullbacks.",
+     "upside": "Hikes beyond what is priced and safe-haven buying during market stress push the index to new multi-year highs.",
+     "downside": "Inflation cools faster than feared, the Fed signals a pause and other central banks tighten, reversing part of the long run of weekly gains."
+    },
+    "citations": [
+     {
+      "title": "Dollar Keeps Surging On High Fed Rate Hike Bets",
+      "url": "https://www.rttnews.com/3724724/dollar-keeps-surging-on-high-fed-rate-hike-bets.aspx",
+      "date": "2026-12-21"
+     },
+     {
+      "title": "US Dollar Index and currency news - Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency",
+      "date": "2026-12-25"
+     }
+    ]
+   }
+  }
+ ],
+ "coherence": {
+  "violations": [
+   {
+    "pair": [
+     "dxy",
+     "gold"
+    ],
+    "expected": "negative",
+    "stances": [
+     "Hold",
+     "Buy"
+    ]
+   }
+  ],
+  "note": "Gold's Buy and the dollar's Hold sit against their usual inverse relationship this week because the two stances read different horizons: gold is at the bottom of its 252-day range after a long drawdown, so even a small dollar dip this week produced a short-term bounce, while the dollar's Hold reflects a still-strong long-term uptrend near its highs. Both are responding to the same hawkish Fed backdrop rather than contradicting each other."
+ },
+ "declines": {
+  "no_read": 0,
+  "no_data": 0
+ },
+ "scorecard": {
+  "params_version": 3,
+  "note": "Headline = parameters v3 only; versions are never pooled (signed 2026-10-05). Each version's own figures: by_version.",
+  "weekly": {
+   "weeks": 11,
+   "directional": {
+    "n": 47,
+    "hit": 22,
+    "rate": 0.4681
+   },
+   "flat": {
+    "n": 19,
+    "hit": 12,
+    "rate": 0.6316
+   },
+   "range_1w": {
+    "n": 66,
+    "hit": 46,
+    "coverage": 0.697
+   },
+   "avg_width_pct": 11.96,
+   "best_read": {
+    "week": "2026-W46",
+    "asset": "silver",
+    "stance": "Wait",
+    "realized_pct": -15.56
+   },
+   "worst_read": {
+    "week": "2026-W44",
+    "asset": "wti",
+    "stance": "Hold",
+    "realized_pct": -12.249
+   }
+  },
+  "rolling_12w": {
+   "weeks": 11,
+   "directional": {
+    "n": 47,
+    "hit": 22,
+    "rate": 0.4681
+   },
+   "flat": {
+    "n": 19,
+    "hit": 12,
+    "rate": 0.6316
+   },
+   "range_1w": {
+    "n": 66,
+    "hit": 46,
+    "coverage": 0.697
+   },
+   "avg_width_pct": 11.96,
+   "best_read": {
+    "week": "2026-W46",
+    "asset": "silver",
+    "stance": "Wait",
+    "realized_pct": -15.56
+   },
+   "worst_read": {
+    "week": "2026-W44",
+    "asset": "wti",
+    "stance": "Hold",
+    "realized_pct": -12.249
+   }
+  },
+  "by_version": {
+   "2": {
+    "weekly": {
+     "weeks": 7,
+     "directional": {
+      "n": 30,
+      "hit": 18,
+      "rate": 0.6
+     },
+     "flat": {
+      "n": 13,
+      "hit": 11,
+      "rate": 0.8462
+     },
+     "range_1w": {
+      "n": 43,
+      "hit": 38,
+      "coverage": 0.8837
+     },
+     "avg_width_pct": 9.79,
+     "best_read": {
+      "week": "2026-W36",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": 9.614
+     },
+     "worst_read": {
+      "week": "2026-W37",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": -4.52
+     }
+    },
+    "rolling_12w": {
+     "weeks": 7,
+     "directional": {
+      "n": 30,
+      "hit": 18,
+      "rate": 0.6
+     },
+     "flat": {
+      "n": 13,
+      "hit": 11,
+      "rate": 0.8462
+     },
+     "range_1w": {
+      "n": 43,
+      "hit": 38,
+      "coverage": 0.8837
+     },
+     "avg_width_pct": 9.79,
+     "best_read": {
+      "week": "2026-W36",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": 9.614
+     },
+     "worst_read": {
+      "week": "2026-W37",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": -4.52
+     }
+    }
+   },
+   "3": {
+    "weekly": {
+     "weeks": 11,
+     "directional": {
+      "n": 47,
+      "hit": 22,
+      "rate": 0.4681
+     },
+     "flat": {
+      "n": 19,
+      "hit": 12,
+      "rate": 0.6316
+     },
+     "range_1w": {
+      "n": 66,
+      "hit": 46,
+      "coverage": 0.697
+     },
+     "avg_width_pct": 11.96,
+     "best_read": {
+      "week": "2026-W46",
+      "asset": "silver",
+      "stance": "Wait",
+      "realized_pct": -15.56
+     },
+     "worst_read": {
+      "week": "2026-W44",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": -12.249
+     }
+    },
+    "rolling_12w": {
+     "weeks": 11,
+     "directional": {
+      "n": 47,
+      "hit": 22,
+      "rate": 0.4681
+     },
+     "flat": {
+      "n": 19,
+      "hit": 12,
+      "rate": 0.6316
+     },
+     "range_1w": {
+      "n": 66,
+      "hit": 46,
+      "coverage": 0.697
+     },
+     "avg_width_pct": 11.96,
+     "best_read": {
+      "week": "2026-W46",
+      "asset": "silver",
+      "stance": "Wait",
+      "realized_pct": -15.56
+     },
+     "worst_read": {
+      "week": "2026-W44",
+      "asset": "wti",
+      "stance": "Hold",
+      "realized_pct": -12.249
+     }
+    }
+   }
+  },
+  "declines_all_time": {
+   "no_read": 8,
+   "no_data": 2
+  }
+ },
+ "calibration": {
+  "pooled": {
+   "n": 66,
+   "coverage": 0.697
+  },
+  "flag": "COVERAGE-DRIFT"
+ },
+ "week_summary": "A quiet, holiday-shortened week: US stocks finished a second straight weekly gain, bitcoin rebounded about 9% from an early-December sell-off, and gold, silver and oil drifted slightly lower while the dollar held near its 21-month high. Pricing for another Fed rate hike in January, at about 85%, is the common thread: it keeps gold and silver near their lows and the dollar near its highs. Volumes were thin, so single-day moves carry less information than usual.",
+ "published_utc": "2026-12-26T10:12:16Z"
+}
