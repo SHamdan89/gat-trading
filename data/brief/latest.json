@@ -1,37 +1,31 @@
 {
- "date": "2026-12-25",
- "generated_utc": "2026-12-25T09:10:00Z",
+ "date": "2026-12-26",
+ "generated_utc": "2026-12-26T06:08:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Micron falls roughly 7-8% after a record quarter, with the stock up about 176% on the year",
-     "why": "A beat with only a marginally better outlook was not enough, which shows the AI memory trade is priced for more than good results.",
+     "headline": "Congress passes the Export Controls Modernization Act, 331-0 in the House, sending it to the White House",
+     "why": "It keeps the ban on the most advanced AI chips going to China for at least 18 months, adds location verification against smuggling and sets up limits on cloud rental of compute, so chip makers and cloud providers face a harder compliance regime unless it is vetoed.",
      "sources": [
       {
-       "title": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025",
-       "url": "https://www.bbntimes.com/global-economy/s-p-500-today-index-closes-up-1-46-at-7-301-33-capping-its-best-three-day-run-since-april-2025"
+       "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill (NPR via OPB)",
+       "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
+      },
+      {
+       "title": "US Congress approves tighter curbs on AI chip exports (Hurriyet Daily News)",
+       "url": "https://www.hurriyetdailynews.com/us-congress-approves-tighter-curbs-on-ai-chip-exports-230864"
       }
      ]
     },
     {
-     "headline": "Bloomberg Intelligence flags OpenAI growing just 1% in November as a sign of token-price pressure on AI labs",
-     "why": "If labs earn less per token than they spend on compute, the out-year revenue estimates for chip and memory makers are the ones at risk, though 2027 orders look covered by long lead times.",
+     "headline": "Memory chip boom is forecast to top $1 trillion in 2026 revenue, with analysts already calling a price peak",
+     "why": "Industry data has memory revenue up 345% this year, while one broker expects NAND prices to peak within six months and DRAM within twelve, so the hardware-cost tailwind for memory makers has a visible expiry date.",
      "sources": [
       {
-       "title": "OpenAI Grew 1% in November, Bloomberg's Singh Says: Pressure Even on the Frontier Labs",
-       "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry"
-      }
-     ]
-    },
-    {
-     "headline": "Congressional negotiators fold three chip export-control bills into the FY2027 defense authorization text",
-     "why": "If the bill passes, limits on advanced AI chip sales move from agency rules into statute, which is much harder for a future administration to loosen.",
-     "sources": [
-      {
-       "title": "Chip Observer: December 2026",
+       "title": "Chip Observer: December 2026 (TechInsights, published Dec 18)",
        "url": "https://techinsights.com/ja/node/62015"
       }
      ]
@@ -42,32 +36,26 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin holds near $46,500, about 63% below its October 2025 peak, with $44,000 the support to watch",
-     "why": "A failure at $45,500-$46,000 opens a move below $44,000, while the first upside test is the $47,500 area and then $50,000.",
+     "headline": "Ether ETFs log three straight inflow days ($118.9M) while Bitcoin ETFs keep bleeding, putting 2026 on track for the first net-outflow year",
+     "why": "US spot Bitcoin funds are down about $7.8B for the year while ether funds are turning positive, which points to rotation inside crypto rather than new money entering the asset class.",
      "sources": [
       {
-       "title": "Bitcoin Price Today: BTC Holds Near $46,500 as ETF Outflows Pause and Extreme Fear Lingers Before Christmas",
-       "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-holds-near-46-500-as-etf-outflows-pause-and-extreme-fear-lingers-before-christmas"
+       "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume (Cointelegraph, Dec 22)",
+       "url": "https://cointelegraph.com/news/ether-etf-three-day-inflow-bitcoin-outflows"
+      },
+      {
+       "title": "Ether ETF inflows fall before the 22 December exit as Bitcoin ETFs near first outflow year (Altcoin Buzz)",
+       "url": "https://www.altcoinbuzz.io/ether-etf-inflows-bitcoin-etf-outflows"
       }
      ]
     },
     {
-     "headline": "US spot bitcoin ETFs post $902 million of net outflows for December 14-18",
-     "why": "Persistent fund selling is the clearest sign that institutional demand is not yet absorbing supply at current prices.",
+     "headline": "Ether ETFs end an 11-week outflow run with $47.7M of inflows while sentiment stays at extreme fear (index reading 13)",
+     "why": "A first positive week in nearly three months is a stabilising sign, but with the sentiment gauge near the floor and bitcoin funds losing $902M the same week, it reads as a pause in selling rather than a turn.",
      "sources": [
       {
-       "title": "Bitcoin BTC price struggles below $46,000 as ETF selling reaches $902 million",
-       "url": "https://coincentral.com/bitcoin-btc-price-struggles-below-46000-as-etf-selling-reaches-902-million/"
-      }
-     ]
-    },
-    {
-     "headline": "Standard Chartered cuts its year-end 2026 bitcoin forecast to $60,000",
-     "why": "Even after the cut the target sits about 28% above the market, so the forecast is a marker of how far sentiment has fallen rather than a signal on direction.",
-     "sources": [
-      {
-       "title": "Bitcoin BTC price struggles below $46,000 as ETF selling reaches $902 million",
-       "url": "https://coincentral.com/bitcoin-btc-price-struggles-below-46000-as-etf-selling-reaches-902-million/"
+       "title": "Crypto Markets Today: Ether ETFs end 11-week outflow run as bitcoin funds lose $902 million (TechBullion, Dec 20)",
+       "url": "https://techbullion.com/crypto-markets-today-ether-etf-inflows-aave-20-december-2026/"
       }
      ]
     }
@@ -77,44 +65,40 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "November core PCE inflation rises to 3.4% year over year, the highest since late 2023; headline eases to 3.8%",
-     "why": "The monthly core gain of 0.2% was in line, but the annual rate is still moving the wrong way, which keeps the Fed on its tightening path.",
+     "headline": "November core PCE inflation hits 3.4%, its highest in three years; headline PCE 3.8%",
+     "why": "With the Fed having hiked in December and signalling at least two more increases, a core reading still rising keeps the 10-year yield above 5% and the tightening path intact into 2027.",
      "sources": [
       {
-       "title": "US PCE inflation eases from 3.9% to 3.8% in November as core rate climbs to 3.4%",
-       "url": "https://stockanalysis.com/news/us-pce-inflation-november-2026/"
+       "title": "Precious metals recover, Wall Street rallies as investors weigh mixed US data (Kitco, Dec 23)",
+       "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       },
       {
-       "title": "US core PCE inflation rises to 3.4%, highest since November 2023",
-       "url": "https://cryptobriefing.com/us-core-pce-inflation-rises-3-4-percent/"
+       "title": "Daily Financial Forex Market Recap, Dec 21 2026 (BabyPips)",
+       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
       }
      ]
     },
     {
-     "headline": "The 10-year Treasury yield sits at 4.98%, just under 5%, after the Fed's December hike to 4.00%-4.25%; markets price about an 85% chance of another in January",
-     "why": "A 10-year yield near 5% tightens financial conditions for every risk asset and makes rate-sensitive holdings like gold and long-duration tech harder to hold.",
+     "headline": "US and China extend their trade truce six months to July 10, 2027, while Beijing is reported to be weighing rare earth export curbs",
+     "why": "The truce removes a near-term tariff risk, but reported rare earth controls aimed at chipmaking gear would be direct retaliation for the new US chip export limits, so supply-chain risk is shifting rather than disappearing.",
      "sources": [
       {
-       "title": "Treasury Yields Hold Steady Near 5% as Holiday-Shortened Week Begins With Key Inflation Report Ahead",
-       "url": "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/"
+       "title": "Gold and silver extend gains as dollar eases, US-China trade truce lifts Christmas Eve markets (Kitco, Dec 24)",
+       "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
       },
       {
-       "title": "US core PCE inflation rises to 3.4%, highest since November 2023",
-       "url": "https://cryptobriefing.com/us-core-pce-inflation-rises-3-4-percent/"
+       "title": "Global FX Market Summary: Sticky Inflation, Rare-Earth Payback, and Hormuz Oil, 23 December 2026 (FinanceFeeds)",
+       "url": "https://financefeeds.com/global-fx-market-summary-sticky-inflation-rare-earth-payback-and-hormuz-oil-markets-on-a-knife-edge-23-december-2026/"
       }
      ]
     },
     {
-     "headline": "Iran widens attacks on tankers while Houthi strikes hit Saudi energy sites; Washington says it has no immediate plan for further strikes",
-     "why": "Attacks on ship-to-ship transfers target the workaround that has kept Gulf exports flowing, which is why oil reacts even when physical supply holds.",
+     "headline": "Year-end positioning: dollar index on course for its best year since 2015, Treasury 2s10s spread squeezed to 18 bps from over 70 bps",
+     "why": "A much flatter yield curve and a roughly 8% dollar gain show 2026 was priced on Fed tightening and oil rather than growth, which is the regime investors carry into 2027 (data as of Dec 18, a day before the lookback window).",
      "sources": [
       {
-       "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
-       "url": "https://nationthailand.com/news/world/40074861"
-      },
-      {
-       "title": "What pushed oil up 3.7% as tanker strikes reached Iraq's Basra port",
-       "url": "https://kalkine.ca/news/mining/what-pushed-oil-up-37-as-tanker-strikes-reached-iraqs-basra-port-and-brent-ended-at-9390-usd"
+       "title": "Take Five: Festive cheer? Or time for a lie-down? (Reuters via Kitco, Dec 18)",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"
       }
      ]
     }
@@ -124,32 +108,44 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Brent settles at $93.90 on December 22, up 3.7% to its highest in nearly three weeks, then slips back near $90.60",
-     "why": "The one-day swing shows how much of the crude price is now headline risk from tanker attacks rather than measured supply loss.",
+     "headline": "Brent settles at $93.90 and WTI at $84.34 on Dec 22, highest closes in nearly three weeks, after tanker attacks near Hormuz",
+     "why": "Iran's Revolutionary Guards reported four tankers on fire and Houthis claimed strikes on Saudi energy sites (both unverified claims), lifting Brent more than $11 from the Dec 15 four-month low; crude then eased toward $81 WTI when the White House signalled no imminent strike on Iran, so headlines are driving two-way swings.",
      "sources": [
       {
-       "title": "What pushed oil up 3.7% as tanker strikes reached Iraq's Basra port",
-       "url": "https://kalkine.ca/news/mining/what-pushed-oil-up-37-as-tanker-strikes-reached-iraqs-basra-port-and-brent-ended-at-9390-usd"
+       "title": "Oil jumps over 3% on Dec 22 as attacks on Gulf tankers mount (Nation Thailand)",
+       "url": "https://www.nationthailand.com/news/world/40074950"
+      },
+      {
+       "title": "Global FX Market Summary: Sticky Inflation, Rare-Earth Payback, and Hormuz Oil, 23 December 2026 (FinanceFeeds)",
+       "url": "https://financefeeds.com/global-fx-market-summary-sticky-inflation-rare-earth-payback-and-hormuz-oil-markets-on-a-knife-edge-23-december-2026/"
       }
      ]
     },
     {
-     "headline": "Brent is up about 49% on the year even as forecasts still call for a global oil surplus in 2027",
-     "why": "The gap between a rising spot price and a bearish forward balance is the key tension: further Gulf disruption is what could break the surplus forecast.",
+     "headline": "Gold rebounds to about $3,643 and silver to about $42.54 by Dec 24, after a three-day slide into the PCE print",
+     "why": "Gold is still on course for its biggest annual drop since 2013 (about 14% lower as of Dec 18) because rate hikes and a strong dollar outweigh safe-haven demand, so bounces keep stalling near $3,630-$3,650.",
      "sources": [
       {
-       "title": "Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks",
-       "url": "https://nationthailand.com/news/world/40074861"
+       "title": "Gold and silver extend gains as dollar eases, US-China trade truce lifts Christmas Eve markets (Kitco, Dec 24)",
+       "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+      },
+      {
+       "title": "Precious metals recover, Wall Street rallies as investors weigh mixed US data (Kitco, Dec 23)",
+       "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
+      },
+      {
+       "title": "Take Five: Festive cheer? Or time for a lie-down? (Reuters via Kitco, Dec 18)",
+       "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/festive-cheer-or-time-lie-down"
       }
      ]
     },
     {
-     "headline": "Gold slips below $3,590 after four straight losing sessions, more than 35% under its late-January record",
-     "why": "Higher rate-hike odds and a firmer dollar are outweighing the war premium, leaving gold on course for its steepest annual drop since 2013.",
+     "headline": "Copper supported after Anglo American confirms an extended suspension at a major Chilean mine",
+     "why": "Losing output from a large Chilean operation tightens near-term supply at a time when thin holiday liquidity can exaggerate the price reaction.",
      "sources": [
       {
-       "title": "Gold Extends Losing Streak on Strong US Data",
-       "url": "https://tradingeconomics.com/commodity/gold/news/612216"
+       "title": "Gold and silver extend gains as dollar eases, US-China trade truce lifts Christmas Eve markets (Kitco, Dec 24)",
+       "url": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
       }
      ]
     }
@@ -159,41 +155,49 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes at 7,378.44 on December 23, holding above 7,200 support and approaching 7,400 resistance",
-     "why": "The index rebounded 5.9% off its December 15 low and held the 7,200 level on the way up; a close above 7,400 would put it within about 5% of its record.",
+     "headline": "S&P 500 rebounds 3.33% in the week to Dec 18 (close 7,301.33) but is still inside a 6,893-7,406 range and below its 50-day average",
+     "why": "The index is above its 20-day average (7,194) and below the 50-day (7,439), so a sustained close over 7,406 is the level that would turn this from a rebound into a breakout, with 6,893 as the line that would open 6,773; it was around 7,351 on Dec 21, still inside the range.",
      "sources": [
       {
-       "title": "How major US stock indexes fared Wednesday 12/23/2026",
-       "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+       "title": "S&P 500 gains 3.33% for the week as tech rebound offsets rate pressure (Journal Arta, Dec 19)",
+       "url": "https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/"
       },
       {
-       "title": "S&P 500 Today: Index Closes Up 1.46% at 7,301.33, Capping Its Best Three-Day Run Since April 2025",
-       "url": "https://www.bbntimes.com/global-economy/s-p-500-today-index-closes-up-1-46-at-7-301-33-capping-its-best-three-day-run-since-april-2025"
+       "title": "Daily Financial Forex Market Recap, Dec 21 2026 (BabyPips)",
+       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
       }
      ]
     },
     {
-     "headline": "Dow Jones Industrial Average closes at 50,106.46 on December 23, back above the 50,000 level",
-     "why": "The index is up 1.1% on the week, so holding the 50,000 level would show the recovery extending beyond a single session.",
+     "headline": "10-year Treasury yield back above 5% (5.02% on Dec 21, about 5.03% on Dec 23) with the dollar index near 106",
+     "why": "Yields back above 5% alongside Fed hike expectations were a headwind for gold on both days, so a close back below that level is what would ease the pressure.",
      "sources": [
       {
-       "title": "How major US stock indexes fared Wednesday 12/23/2026",
-       "url": "https://abcnews.com/Business/wireStory/major-us-stock-indexes-fared-wednesday-12232026-139154854"
+       "title": "Daily Financial Forex Market Recap, Dec 21 2026 (BabyPips)",
+       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
+      },
+      {
+       "title": "Precious metals recover, Wall Street rallies as investors weigh mixed US data (Kitco, Dec 23)",
+       "url": "https://www.kitco.com/news/article/2026-12-23/precious-metals-recover-wall-street-rallies-investors-weigh-mixed-us"
       }
      ]
     },
     {
-     "headline": "The 10-year Treasury yield finishes December 18 at 4.978%, 2.2 basis points short of 5%",
-     "why": "A move through 5% would put long-term borrowing costs at a level that pressures equity valuations and keeps rate-hike bets alive.",
+     "headline": "Bitcoin slips to about $44,810 on Dec 21, roughly 25% below its Nov 20 level of $61,921",
+     "why": "The price is now about 25% below its level a month earlier and fell further after the Dec 20 reading of $46,320, so the structure remains a downtrend with no recovery level reclaimed (Dec 21 figure is an approximate daily close).",
      "sources": [
       {
-       "title": "Treasury Yields Hold Steady Near 5% as Holiday-Shortened Week Begins With Key Inflation Report Ahead",
-       "url": "https://political.org/2026/12/20/treasury-yields-hold-steady-near-5-as-holiday-shortened-week-begins-with-key-inflation-report-ahead/"
+       "title": "Crypto Markets Today: Ether ETFs end 11-week outflow run as bitcoin funds lose $902 million (TechBullion, Dec 20)",
+       "url": "https://techbullion.com/crypto-markets-today-ether-etf-inflows-aave-20-december-2026/"
+      },
+      {
+       "title": "Daily Financial Forex Market Recap, Dec 21 2026 (BabyPips)",
+       "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-21"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-25T06:14:18Z"
+ "published_utc": "2026-12-26T06:09:51Z"
 }
