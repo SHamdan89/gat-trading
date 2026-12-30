@@ -1,36 +1,42 @@
 {
- "date": "2026-12-29",
- "generated_utc": "2026-12-29T06:08:04Z",
+ "date": "2026-12-30",
+ "generated_utc": "2026-12-30T06:20:00Z",
  "lookback_days": 7,
  "sections": [
   {
    "name": "Tech",
    "items": [
     {
-     "headline": "Chip export-control law takes effect Jan. 1 without the president's signature",
-     "why": "Location-tracking for exported chips, higher penalties, a ban on the newest top-tier AI chips for China and a 150-day clock for allies to align on equipment curbs are now statute, so chip policy risk no longer depends on negotiations.",
+     "headline": "Congress sends sweeping AI-chip export curbs to the president, who signals he will sign",
+     "why": "Chip export policy moves from executive discretion into statute, so China revenue for chipmakers now carries legal rather than negotiable risk; the semiconductor index fell 0.9% on the signal.",
      "sources": [
       {
-       "title": "Korea Times: president will not sign chip export control bill, it becomes law without him",
-       "url": "https://www.koreatimes.co.kr/world/20261228/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him"
+       "title": "Bloomberg via Swissinfo: Asian stocks rise on tech rebound, trade truce",
+       "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-on-tech-rebound%2c-trade-truce%3a-markets-wrap/92591270"
       },
       {
-       "title": "CTOL: Congress passes US chip export controls and China warns of retaliation",
-       "url": "https://www.ctol.digital/news/us-chip-export-controls-s6088-semiconductor-stocks-china-retaliation/"
+       "title": "Cointelegraph: Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+       "url": "https://cointelegraph.com/news/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
       }
      ]
     },
     {
-     "headline": "Chip-equipment makers fall roughly 6.5% in early trade after Congress clears the export bill",
-     "why": "Equipment makers get a large share of revenue from China, and the Philadelphia semiconductor index still ended the holiday week down 4.4% while the Dow and S&P 500 rose.",
+     "headline": "Tesla delivers its first Cybercab to a private customer at $29,990 while federal regulators probe its certification",
+     "why": "It is the first retail sale of a car with no steering wheel or pedals, but use is limited to approved robotaxi areas and the safety-agency review could slow any scale-up.",
      "sources": [
       {
-       "title": "CTOL: chip stocks and China's countermeasure warning, Dec 22",
-       "url": "https://www.ctol.digital/news/us-chip-export-controls-s6088-semiconductor-stocks-china-retaliation/"
-      },
+       "title": "TechCrunch: Tesla delivers its first Cybercab to a private customer",
+       "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+      }
+     ]
+    },
+    {
+     "headline": "JPMorgan estimates six tech giants will spend about $930 billion in cash on AI through 2028",
+     "why": "Global AI capex is seen roughly doubling from about $700 billion in 2026 to $1.4 trillion in 2027, with a $595 billion funding gap across 2027-28 for five hyperscalers, which makes bond issuance (about $450 billion projected for 2027) the pressure point.",
+     "sources": [
       {
-       "title": "Kalkine: S&P 500 second straight weekly gain, semiconductor index down 4.4%",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+       "title": "Crypto Briefing: JPMorgan estimates six tech giants will spend about $930 billion on AI through 2028",
+       "url": "https://cryptobriefing.com/jpmorgan-930-billion-big-tech-ai-spending/"
       }
      ]
     }
@@ -40,36 +46,22 @@
    "name": "Crypto",
    "items": [
     {
-     "headline": "Bitcoin rebounds to about $47,000 from an early-December low near $41,000",
-     "why": "The bounce came while Fed and Bank of Japan rate hikes, firmer yields and quantum-computing worries still weigh on the market, and total crypto value of about $1.72 trillion shows how much was lost in the slide.",
+     "headline": "Spot Bitcoin ETFs take in $281.7M on Christmas Eve, but December outflows still total $1.7B after a record $6.2B in November",
+     "why": "The holiday week netted only $7.6M, so fund demand has not turned, and bitcoin at roughly $49,700 was still down about 16.5% on the month.",
      "sources": [
       {
-       "title": "Anadolu Agency: Bitcoin surpasses $47K as battered crypto market finds footing",
-       "url": "https://aa.com.tr/en/economy/bitcoin-surpasses-47k-as-battered-crypto-market-finds-footing/4168092"
-      }
-     ]
-    },
-    {
-     "headline": "US spot Bitcoin ETFs take in $281.7M on Christmas Eve, their best day in over two weeks",
-     "why": "Flows only turned positive for the holiday week (+$7.6M net) after about $294M left on Dec. 21-22, and December is still roughly $1.7B in outflows after a record $6.2B November.",
-     "sources": [
-      {
-       "title": "Cointelegraph: Bitcoin ETFs $281M Christmas inflows reverse weekly losses",
+       "title": "Cointelegraph: Bitcoin ETFs $281M Christmas reverse weekly losses",
        "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
       }
      ]
     },
     {
-     "headline": "Bitcoin briefly tops $50,000 on Dec. 25, then slips back to about $49,400",
-     "why": "Analysts say clearing $50K for good needs several days of ETF inflows in early January and cooler wage growth in the Jan. 8 jobs report, so the level is a test of demand rather than a breakout yet.",
+     "headline": "Bitcoin stalls near $49,000 after touching $50,000 on Christmas Day as futures open interest reaches its highest since October 2025",
+     "why": "Futures open interest of 539,000 BTC alongside flat ETF flows means leverage, not spot buying, is driving the bounce, which leaves price exposed to sharp moves either way.",
      "sources": [
       {
-       "title": "Crypto Briefing: Bitcoin hovers near $50,000 after brief holiday push",
-       "url": "https://cryptobriefing.com/bitcoin-hovers-near-50000-holiday-etf-inflows/"
-      },
-      {
-       "title": "Cointelegraph: Bitcoin ETFs $281M Christmas inflows reverse weekly losses",
-       "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+       "title": "Blockchain.News: Bitcoin nears $50K over Christmas amid ETF pause and futures activity",
+       "url": "https://blockchain.news/news/bitcoin-nears-50k-christmas-etf-futures"
       }
      ]
     }
@@ -79,44 +71,50 @@
    "name": "Macro & Geopolitics",
    "items": [
     {
-     "headline": "Core PCE inflation hits 3.4% year over year, a three-year high; January Fed hike priced near 85%",
-     "why": "With core up 0.2% on the month, Q3 GDP at a 4.3% annualized pace and the policy range already at 4.00%-4.25%, traders see another quarter-point hike in January and better-than-even odds of one more in March.",
+     "headline": "Core PCE inflation rises to 3.4%, a three-year high, and futures price about 85% odds of a January Fed hike",
+     "why": "With the policy rate at 4.00%-4.25% and headline PCE at 3.8%, markets expect tightening to continue into 2027, with better-than-even odds of another hike in March.",
      "sources": [
       {
        "title": "Reuters via Virginia Business: Sticky US inflation keeps Fed on track for 2027 rate hikes",
        "url": "https://virginiabusiness.com/sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes/"
-      },
-      {
-       "title": "investingLive: US November core PCE price index 3.4% y/y vs 3.4% expected",
-       "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/"
-      },
-      {
-       "title": "Stocktwits: PCE comes in hotter than expected, third-quarter GDP 4.3%",
-       "url": "https://stocktwits.com/news-articles/markets/equity/pce-inflation-comes-in-hotter-than-expected-for-november-economist-warns-fed-could-slow-the-economy-unnecessarily/cNdKo8fRaen"
       }
      ]
     },
     {
-     "headline": "US and China extend their trade truce six months, to July 10, 2027",
-     "why": "It removes the Jan. 10 tariff cliff, but the extension excludes export controls and China is reportedly weighing a rare-earth export ban if the chip bill becomes law, so chips are now the live flashpoint.",
+     "headline": "10-year Treasury yield holds above 5% and the dollar index sits near 106.4, up about 7.9% this year",
+     "why": "Rising real borrowing costs and a strong dollar are the common driver behind weak gold, soft crypto and pressure on long-duration tech; Fed minutes are due Wednesday at 2 PM ET.",
      "sources": [
       {
-       "title": "StockAnalysis: US and China push trade truce deadline from January 10 to July 10",
-       "url": "https://stockanalysis.com/news/us-china-extend-trade-truce-july-2027/"
+       "title": "Kalkine: Why is the 10-year Treasury yield holding above 5% as the dollar firms",
+       "url": "https://kalkine.com/news/economic-news/why-is-the-10-year-treasury-yield-holding-above-5-as-the-dollar-firms"
       }
      ]
     },
     {
-     "headline": "Treasury yields hold near 5%: 10-year about 5.03%, 2-year 4.86%, 30-year 5.43%",
-     "why": "The two-week equity rebound has happened with long yields near 5% rather than on falling rates, so Wednesday's Fed minutes are the next test of whether stocks can keep absorbing them.",
+     "headline": "US strikes Cuban military targets while Iran rejects direct talks and tanker attacks near the Strait of Hormuz continue",
+     "why": "Cuba adds only a risk premium (oil spiked about $1 and faded), but Hormuz disruption is the live supply risk, and Iran says it will not negotiate unless sanctions are lifted and the naval blockade ends.",
      "sources": [
       {
-       "title": "Kalkine: S&P 500 rises 0.71% on Christmas Eve, yields and VIX",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session"
+       "title": "Reuters via Business Recorder: Oil futures stabilise after spike from US strike on Cuba",
+       "url": "https://www.brecorder.com/news/40455589"
       },
       {
-       "title": "Kalkine: S&P 500 second straight weekly gain, Fed minutes due Dec. 30",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+       "title": "Ship & Bunker: US bombing of Cuba and further Middle East hostilities fail to ignite oil prices",
+       "url": "https://shipandbunker.com/news/world/308245-us-bombing-of-cuba-and-further-middle-east-hostilities-fail-to-ignite-oil-prices"
+      }
+     ]
+    },
+    {
+     "headline": "US and China extend their trade truce by six months, to July 10, 2027",
+     "why": "It removes a January tariff cliff, but Beijing's warning over chip export controls means the technology dispute remains the open friction.",
+     "sources": [
+      {
+       "title": "Cointelegraph: Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+       "url": "https://cointelegraph.com/news/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce"
+      },
+      {
+       "title": "Bloomberg via Swissinfo: Asian stocks rise on tech rebound, trade truce",
+       "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-on-tech-rebound%2c-trade-truce%3a-markets-wrap/92591270"
       }
      ]
     }
@@ -126,26 +124,42 @@
    "name": "Commodities",
    "items": [
     {
-     "headline": "Gold near $3,648 and silver near $42.80; gold on track for its worst year since 2013",
-     "why": "Gold is down roughly 15.5% and silver about 40% for 2026 because expected Fed hikes (about 83% for January) raise the cost of holding non-yielding metals.",
+     "headline": "Gold falls to about $3,597, near its lowest since September 2025 and down roughly 16% this year",
+     "why": "Persistent inflation and expected Fed hikes raise the opportunity cost of holding a non-yielding asset, and a stronger dollar adds to the pressure.",
      "sources": [
       {
-       "title": "Kalkine: Is gold heading for its weakest year in over a decade",
-       "url": "https://www.kalkine.com/news/general-news/is-gold-heading-for-its-weakest-year-in-over-a-decade-down-about-16-in-2026"
+       "title": "Anadolu Agency: Gold falls below $3,600, heads for worst year since 2013",
+       "url": "https://aa.com.tr/en/economy/gold-falls-below-3-600-heads-for-worst-year-since-2013/4173514"
       }
      ]
     },
     {
-     "headline": "Drone attacks hit about six tankers off Iraq's Basra port between Dec. 22 and 24; Brent holds near $91",
-     "why": "Iraq says the attacks have cost it over $700 million and no one has claimed them, so the Gulf supply-risk premium stays in the oil price even though Iraqi authorities report exports continuing.",
+     "headline": "Silver trades near $42 and gold briefly dipped below $3,570 last week as both metals post a third straight weekly decline",
+     "why": "The $3,570 area is the level buyers defended; a clean break would extend the losing streak, while gold ETF inflows of $536 million in the week to Dec 18 show dip buying so far.",
      "sources": [
       {
-       "title": "Straits: Iraq says three tankers targeted by drones off Basra, Dec 23",
-       "url": "https://straits.live/events/pgsa_2026-12-23-iraq-says-three-tankers-targeted-by-drones-off-basra-no-casualties"
-      },
+       "title": "Money Metals: Gold and silver face year-end pressure, hold above key levels",
+       "url": "https://www.moneymetals.com/news/2026/12/28/gold-and-silver-face-year-end-pressure-005480"
+      }
+     ]
+    },
+    {
+     "headline": "Brent holds near $90 and WTI near $80 as the Cuba spike fades",
+     "why": "Oil is pricing Hormuz risk rather than Caribbean risk, and analysts see little chance of a quick resolution before Q1 2027.",
+     "sources": [
       {
-       "title": "War History: drone attacks another oil tanker near Basra, Dec 24",
-       "url": "https://warhistory.org/maps/iran/2026-12-24/drone-attacks-another-oil-tanker-near-basra-on-the-morning-of-24-december-iraqi-state-television-reports-the-fourth-in-two-days"
+       "title": "Reuters via Business Recorder: Oil futures stabilise after spike from US strike on Cuba",
+       "url": "https://www.brecorder.com/news/40455589"
+      }
+     ]
+    },
+    {
+     "headline": "US Strategic Petroleum Reserve falls to 255.7 million barrels, its lowest since 1982",
+     "why": "The reserve has lost 38% of its crude since the Iran war began, shrinking the government's buffer against another supply shock, with repayments not starting until early 2027.",
+     "sources": [
+      {
+       "title": "Ship & Bunker: US bombing of Cuba and further Middle East hostilities fail to ignite oil prices",
+       "url": "https://shipandbunker.com/news/world/308245-us-bombing-of-cuba-and-further-middle-east-hostilities-fail-to-ignite-oil-prices"
       }
      ]
     }
@@ -155,45 +169,37 @@
    "name": "Market TA",
    "items": [
     {
-     "headline": "S&P 500 closes at 7,430.93, back above both its 50-day (7,406) and 200-day (7,391) averages",
-     "why": "It is the first close above both since Oct. 29 and a 7.8% climb in seven sessions from the Dec. 15 low of 6,893.46, which makes that low the level that must hold, with the Oct. 6 record of 7,818.93 about 5% overhead.",
+     "headline": "S&P 500 closes at 7,431 on Dec 24, back above its 200-day average after 14 straight closes below it",
+     "why": "It was the highest close since Nov 13 and the first above the 200-day since late October, turning that average from resistance into the level bulls must now defend.",
      "sources": [
       {
-       "title": "TheStreet: the Santa rally kicks off with two breadth records",
-       "url": "https://pro.thestreet.com/stock-market-today/the-santa-rally-kicks-off-with-two-breadth-records"
-      },
-      {
-       "title": "Kalkine: S&P 500 rises 0.71% on Christmas Eve",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session"
+       "title": "TheStreet Pro: The S&P 500 is back above its 200-DMA after 14 days below",
+       "url": "https://pro.thestreet.com/stock-market-today/the-sp-500-is-back-above-its-200-dma-after-14-days-below-the-nasdaq-has-usually-been-the-bigger-winner"
       }
      ]
     },
     {
-     "headline": "Breadth hits records on Dec. 24 as VIX drops to 14.83, its lowest close since Sept. 22",
-     "why": "More than 300 S&P 500 stocks rose for a seventh straight day, the longest run in data back to 1996, and 438 rose against 60 that fell, so the advance is broad rather than carried by a few megacaps.",
+     "headline": "S&P 500 holds above its 50-day (7,399) and 200-day (7,395) averages on Dec 28, closing at 7,419 after an intraday low of 7,379",
+     "why": "The index undercut both averages early and recovered by the close, so the 7,395-7,399 band is the line to watch; the VIX at 15.44 shows no stress.",
      "sources": [
       {
-       "title": "TheStreet: the Santa rally kicks off with two breadth records",
-       "url": "https://pro.thestreet.com/stock-market-today/the-santa-rally-kicks-off-with-two-breadth-records"
+       "title": "TheStreet Pro: S&P 500 slips after a US strike on Cuba but holds its 200-day average",
+       "url": "https://pro.thestreet.com/stock-market-today/sp-500-slips-after-a-us-strike-on-cuba-but-holds-its-200-day-average"
       }
      ]
     },
     {
-     "headline": "Nasdaq Composite at 25,187, still 8.7% below its Oct. 6 record as semiconductors lag",
-     "why": "The Dow gained 1.95% on the week to 50,539 while the semiconductor index fell 4.4%, so the rebound is rotating away from chips instead of rebuilding the leadership that set the October highs.",
+     "headline": "Semiconductors lag the rebound: the Philadelphia chip index fell 0.9% on Dec 24 while the S&P 500 hit its highest level since Nov 13",
+     "why": "The index rally is being led by non-chip sectors, so a durable break higher likely needs semiconductors to stop diverging.",
      "sources": [
       {
-       "title": "Kalkine: S&P 500 rises 0.71% on Christmas Eve",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-rise-071-to-743093-in-the-christmas-eve-half-day-session"
-      },
-      {
-       "title": "Kalkine: S&P 500 second straight weekly gain, semiconductor index down 4.4%",
-       "url": "https://kalkine.com/news/general-news/why-did-the-sp-500-post-a-second-straight-weekly-gain-of-178-before-christmas"
+       "title": "Bloomberg via Swissinfo: Asian stocks rise on tech rebound, trade truce",
+       "url": "https://www.swissinfo.ch/eng/asian-stocks-rise-on-tech-rebound%2c-trade-truce%3a-markets-wrap/92591270"
       }
      ]
     }
    ]
   }
  ],
- "published_utc": "2026-12-29T06:09:22Z"
+ "published_utc": "2026-12-30T06:14:57Z"
 }
