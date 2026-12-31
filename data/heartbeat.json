@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "run_utc": "2026-12-31T19:00:57Z",
- "fetch_utc": "2026-12-31T19:00:57Z",
- "payload_sha256": "820f009c73d92823f3a75ec955330b665c89b1503810e3ebf41204d82fd96d18",
+ "run_utc": "2026-12-31T20:01:02Z",
+ "fetch_utc": "2026-12-31T20:01:01Z",
+ "payload_sha256": "a79452c3bb4b243b02d9885c9de01f7cb97bc1ee54a657127468fadfaa1c99b6",
  "upstream": {
   "coingecko": {
-   "stamp": "2026-12-31T18:59:51Z",
+   "stamp": "2026-12-31T19:59:57Z",
    "observations": 9,
    "unparsed": 0,
    "expected_live": true
@@ -17,13 +17,13 @@
    "expected_live": false
   },
   "gold-api": {
-   "stamp": "2026-12-31T19:00:01Z",
+   "stamp": "2026-12-31T20:00:00Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2026-12-31T19:00:54Z",
+   "stamp": "2026-12-31T20:00:58Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
