@@ -1,47 +1,47 @@
 {
- "updated_utc": "2026-12-26T02:08:17Z",
+ "updated_utc": "2027-01-02T02:08:45Z",
  "note": "Measures the FROZEN formula's trailing coverage. Never re-fits. Headline = parameters v3 only; versions are never pooled.",
  "params_version": 3,
- "trailing_weeks": 11,
+ "trailing_weeks": 12,
  "per_asset": {
   "btc": {
+   "n": 12,
+   "coverage": 0.75
+  },
+  "dxy": {
+   "n": 9,
+   "coverage": 0.8889
+  },
+  "gold": {
+   "n": 10,
+   "coverage": 0.5
+  },
+  "ndx": {
    "n": 11,
    "coverage": 0.7273
   },
-  "dxy": {
-   "n": 8,
-   "coverage": 0.875
-  },
-  "gold": {
-   "n": 9,
-   "coverage": 0.4444
-  },
-  "ndx": {
-   "n": 10,
-   "coverage": 0.7
-  },
   "silver": {
-   "n": 10,
-   "coverage": 0.7
+   "n": 11,
+   "coverage": 0.7273
   },
   "spx": {
-   "n": 8,
-   "coverage": 0.625
+   "n": 9,
+   "coverage": 0.6667
   },
   "wti": {
-   "n": 10,
-   "coverage": 0.8
+   "n": 11,
+   "coverage": 0.8182
   }
  },
  "pooled": {
-  "n": 66,
-  "coverage": 0.697
+  "n": 73,
+  "coverage": 0.726
  },
  "band": [
   0.7,
   0.9
  ],
- "flag": "COVERAGE-DRIFT",
+ "flag": "OK",
  "by_version": {
   "2": {
    "trailing_weeks": 7,
@@ -82,43 +82,42 @@
    "flag": "OK"
   },
   "3": {
-   "trailing_weeks": 11,
+   "trailing_weeks": 12,
    "per_asset": {
     "btc": {
+     "n": 12,
+     "coverage": 0.75
+    },
+    "dxy": {
+     "n": 9,
+     "coverage": 0.8889
+    },
+    "gold": {
+     "n": 10,
+     "coverage": 0.5
+    },
+    "ndx": {
      "n": 11,
      "coverage": 0.7273
     },
-    "dxy": {
-     "n": 8,
-     "coverage": 0.875
-    },
-    "gold": {
-     "n": 9,
-     "coverage": 0.4444
-    },
-    "ndx": {
-     "n": 10,
-     "coverage": 0.7
-    },
     "silver": {
-     "n": 10,
-     "coverage": 0.7
+     "n": 11,
+     "coverage": 0.7273
     },
     "spx": {
-     "n": 8,
-     "coverage": 0.625
+     "n": 9,
+     "coverage": 0.6667
     },
     "wti": {
-     "n": 10,
-     "coverage": 0.8
+     "n": 11,
+     "coverage": 0.8182
     }
    },
    "pooled": {
-    "n": 66,
-    "coverage": 0.697
+    "n": 73,
+    "coverage": 0.726
    },
-   "flag": "COVERAGE-DRIFT"
+   "flag": "OK"
   }
- },
- "action": "Raise for review. The frozen formula's trailing coverage left its band; re-fitting is NOT the fix and needs his sign-off."
+ }
 }
