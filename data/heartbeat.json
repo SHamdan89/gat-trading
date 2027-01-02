@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "run_utc": "2027-01-02T15:01:00Z",
- "fetch_utc": "2027-01-02T15:00:59Z",
- "payload_sha256": "ce13acb295a5fc8e38d866b9ec50f899d2ecca08eabe29136f06afd1f63793bb",
+ "run_utc": "2027-01-02T16:01:15Z",
+ "fetch_utc": "2027-01-02T16:01:14Z",
+ "payload_sha256": "b3cef77b032b1a0c3edb619fe09afce9613cb1d242197fcd5315681bb5bca869",
  "upstream": {
   "coingecko": {
    "stamp": "2027-01-02T14:35:54Z",
@@ -17,13 +17,13 @@
    "expected_live": false
   },
   "gold-api": {
-   "stamp": "2027-01-02T15:00:05Z",
+   "stamp": "2027-01-02T16:00:05Z",
    "observations": 1,
    "unparsed": 0,
    "expected_live": true
   },
   "yahoo": {
-   "stamp": "2027-01-02T15:00:41Z",
+   "stamp": "2027-01-02T16:00:46Z",
    "observations": 38,
    "unparsed": 0,
    "expected_live": true
@@ -32,7 +32,13 @@
  "assets": 49,
  "feed_errors": 0,
  "pull_rc": 0,
- "status": "ok",
- "alarms": [],
+ "status": "ALARM",
+ "alarms": [
+  {
+   "alarm": "upstream_frozen",
+   "provider": "coingecko",
+   "detail": "coingecko should update continuously but its stamp has not advanced since the previous run (2027-01-02T14:35:54Z)"
+  }
+ ],
  "note": "Emitted by every run, including failed ones. status ok means this run saw the feed advance; ALARM means it did not, and the prices on the page may be older than they look."
 }
